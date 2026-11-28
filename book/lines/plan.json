@@ -507,7 +507,8 @@
       "az_s01",
       "s00b1",
       "ihra_s02"
-     ]
+     ],
+     "moved": "street_antisemitism"
     },
     {
      "id": "criticism_antisemitic",
@@ -516,7 +517,8 @@
      "scenes": [
       "s00b1",
       "df_s07"
-     ]
+     ],
+     "moved": "street_antisemitism"
     },
     {
      "id": "zionism_is_judaism",
@@ -525,7 +527,8 @@
      "scenes": [
       "s00c",
       "s00b3"
-     ]
+     ],
+     "moved": "street_antisemitism"
     },
     {
      "id": "free_palestine_code",
@@ -533,7 +536,8 @@
      "verdict": "Misleading",
      "scenes": [
       "cmt_s09"
-     ]
+     ],
+     "moved": "street_antisemitism"
     },
     {
      "id": "bds_antisemitic",
@@ -541,7 +545,8 @@
      "verdict": "Depends on what's said",
      "scenes": [
       "gx_s03"
-     ]
+     ],
+     "moved": "street_antisemitism"
     }
    ]
   },
@@ -741,7 +746,8 @@
   },
   {
    "claim": "Never Again applies only to Jews.",
-   "why_it_matters": "Audit item #61, a live 2026 argument over the phrase's universal or particular meaning; not covered."
+   "why_it_matters": "Audit item #61, a live 2026 argument over the phrase's universal or particular meaning; not covered.",
+   "covered_by": "st_never_again_all"
   },
   {
    "claim": "Gaza's civilians are fair targets because they elected Hamas.",
