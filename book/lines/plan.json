@@ -151,7 +151,8 @@
       "iaa_s12",
       "gzr_s06",
       "s20"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "beheaded_babies",
@@ -160,7 +161,8 @@
      "scenes": [
       "o7_s06",
       "o7_s08"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "right_to_defend",
@@ -170,7 +172,8 @@
       "sk_s03",
       "s20",
       "hma_src_s15"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "most_moral_army",
@@ -179,7 +182,8 @@
      "scenes": [
       "s19h",
       "u82_s05"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "human_shields",
@@ -188,7 +192,8 @@
      "scenes": [
       "hs_s01",
       "hma_src_s15"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "death_toll_fake",
@@ -198,7 +203,8 @@
       "tl_s01",
       "gzr_s03",
       "s19j"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "no_famine",
@@ -207,7 +213,8 @@
      "scenes": [
       "gzr_s01",
       "s19k"
-     ]
+     ],
+     "moved": "street_gaza"
     },
     {
      "id": "genocide_ruled",
@@ -216,7 +223,8 @@
      "scenes": [
       "arm_s05",
       "pr_s03"
-     ]
+     ],
+     "moved": "street_gaza"
     }
    ]
   },
@@ -675,19 +683,23 @@
   },
   {
    "claim": "Hamas committed mass rape on October 7, or the rape reports were invented.",
-   "why_it_matters": "Both versions are heavily repeated; no scene covers the UN (Patten) report, the Israeli and media investigations, or the disputes over specific accounts."
+   "why_it_matters": "Both versions are heavily repeated; no scene covers the UN (Patten) report, the Israeli and media investigations, or the disputes over specific accounts.",
+   "covered_by": "st_oct7_rape"
   },
   {
    "claim": "UNRWA is Hamas, and its staff took part in October 7.",
-   "why_it_matters": "Drove funding cuts by the US and others; UNRWA appears in scenes but the staff-participation allegations and the Colonna review are not checked."
+   "why_it_matters": "Drove funding cuts by the US and others; UNRWA appears in scenes but the staff-participation allegations and the Colonna review are not checked.",
+   "covered_by": "st_unrwa"
   },
   {
    "claim": "From the river to the sea is a call for genocide.",
-   "why_it_matters": "One of the most argued-over slogans online, used both as a rallying cry and as evidence of intent; no scene traces its history or competing uses (including Likud's 1977 platform)."
+   "why_it_matters": "One of the most argued-over slogans online, used both as a rallying cry and as evidence of intent; no scene traces its history or competing uses (including Likud's 1977 platform).",
+   "covered_by": "st_river_sea"
   },
   {
    "claim": "Hamas is ISIS.",
-   "why_it_matters": "A central Israeli government message after October 7; no scene compares the two organizations' ideology, aims, and documented rivalry."
+   "why_it_matters": "A central Israeli government message after October 7; no scene compares the two organizations' ideology, aims, and documented rivalry.",
+   "covered_by": "st_hamas_isis"
   },
   {
    "claim": "Israel is the only progressive state in the region; look at gay rights in Tel Aviv.",
@@ -707,7 +719,8 @@
   },
   {
    "claim": "Gaza's civilians are fair targets because they elected Hamas.",
-   "why_it_matters": "A common justification line; hma_src_s04 covers the 2006 election and hma_src_s15 the proportionality rule, but no scene checks the claim's demographic premise (no vote since 2006, about half of Gaza under 18) together with the law."
+   "why_it_matters": "A common justification line; hma_src_s04 covers the 2006 election and hma_src_s15 the proportionality rule, but no scene checks the claim's demographic premise (no vote since 2006, about half of Gaza under 18) together with the law.",
+   "covered_by": "st_civilians_elected"
   }
  ]
 }
