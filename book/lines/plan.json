@@ -525,7 +525,8 @@
      "scenes": [
       "kh_s01",
       "s00b2"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "jews_absent",
@@ -533,7 +534,8 @@
      "verdict": "False, aimed the other way",
      "scenes": [
       "ah_s01"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "rothschild_project",
@@ -543,7 +545,8 @@
       "bc_s04",
       "s04c",
       "gf_s01"
-     ]
+     ],
+     "moved": "street_jews_old"
     },
     {
      "id": "rothschild_money_quote",
@@ -552,7 +555,8 @@
      "scenes": [
       "s01",
       "bc_s04"
-     ]
+     ],
+     "moved": "street_jews_old"
     },
     {
      "id": "six_million_made_up",
@@ -561,7 +565,8 @@
      "scenes": [
       "hol_s05",
       "hol_s04"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "zionists_nazis",
@@ -570,7 +575,8 @@
      "scenes": [
       "hv_s01",
       "lh_s01"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "one_lobby_rules",
@@ -580,7 +586,8 @@
       "arm_s07",
       "s19g",
       "gx_s01"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "epstein_mossad",
@@ -590,7 +597,8 @@
       "epn_s05",
       "epx_s07",
       "cia_s14"
-     ]
+     ],
+     "moved": "street_jews_new"
     },
     {
      "id": "word_invented_to_silence",
@@ -598,7 +606,8 @@
      "verdict": "False, aimed the other way",
      "scenes": [
       "s00b0"
-     ]
+     ],
+     "moved": "street_jews_old"
     },
     {
      "id": "bolshevik_capital_crime",
@@ -606,7 +615,8 @@
      "verdict": "False, aimed the other way",
      "scenes": [
       "s00b0"
-     ]
+     ],
+     "moved": "street_jews_old"
     },
     {
      "id": "trotsky_racist",
@@ -614,13 +624,15 @@
      "verdict": "False",
      "scenes": [
       "s00b0"
-     ]
+     ],
+     "moved": "street_jews_old"
     },
     {
      "id": "protocols",
      "claim": "The Protocols of the Elders of Zion reveal a Jewish plan for world control.",
      "verdict": "False, aimed the other way",
-     "scenes": []
+     "scenes": [],
+     "moved": "street_jews_old"
     }
    ]
   }
@@ -628,31 +640,38 @@
  "uncovered": [
   {
    "claim": "Jews control the media, Hollywood and the banks.",
-   "why_it_matters": "One of the most repeated antisemitic tropes online; no scene checks it directly. The nearest scenes cover named media owners (Maxwell, Axel Springer, Fox) and the Federal Reserve myth, not the generalized claim."
+   "why_it_matters": "One of the most repeated antisemitic tropes online; no scene checks it directly. The nearest scenes cover named media owners (Maxwell, Axel Springer, Fox) and the Federal Reserve myth, not the generalized claim.",
+   "covered_by": "st_media_banks"
   },
   {
    "claim": "The Jews killed Jesus.",
-   "why_it_matters": "The deicide charge is the oldest root of Christian antisemitism and resurfaces in Gaza-war comment sections; no scene addresses it."
+   "why_it_matters": "The deicide charge is the oldest root of Christian antisemitism and resurfaces in Gaza-war comment sections; no scene addresses it.",
+   "covered_by": "st_killed_jesus"
   },
   {
    "claim": "Israel or Mossad was behind 9/11.",
-   "why_it_matters": "Widely shared conspiracy; fis_s10b covers the pre-9/11 art-student affair but does not check the 9/11 foreknowledge or dancing-Israelis claims themselves."
+   "why_it_matters": "Widely shared conspiracy; fis_s10b covers the pre-9/11 art-student affair but does not check the 9/11 foreknowledge or dancing-Israelis claims themselves.",
+   "covered_by": "st_911"
   },
   {
    "claim": "The IDF harvests Palestinians' organs.",
-   "why_it_matters": "A recurring blood-libel-style claim with a specific documented history (the 2009 Aftonbladet story, the Abu Kabir institute admissions) that needs careful separating; not covered."
+   "why_it_matters": "A recurring blood-libel-style claim with a specific documented history (the 2009 Aftonbladet story, the Abu Kabir institute admissions) that needs careful separating; not covered.",
+   "covered_by": "st_organs"
   },
   {
    "claim": "American Jews have dual loyalty to Israel.",
-   "why_it_matters": "A classic trope often blended with legitimate lobbying questions; cm_s07 covers the Omar controversy but not the trope itself as a claim about a people."
+   "why_it_matters": "A classic trope often blended with legitimate lobbying questions; cm_s07 covers the Omar controversy but not the trope itself as a claim about a people.",
+   "covered_by": "st_dual_loyalty"
   },
   {
    "claim": "The Holocaust didn't happen, or the gas chambers are a myth.",
-   "why_it_matters": "hol_s05 checks the six million figure, but outright denial of the camps and gas chambers has no dedicated scene."
+   "why_it_matters": "hol_s05 checks the six million figure, but outright denial of the camps and gas chambers has no dedicated scene.",
+   "covered_by": "st_holocaust_denial"
   },
   {
    "claim": "Israelis are the new Nazis.",
-   "why_it_matters": "Holocaust inversion is a widely repeated line on the other side; az_s01 mentions the IHRA example but no scene checks the comparison itself."
+   "why_it_matters": "Holocaust inversion is a widely repeated line on the other side; az_s01 mentions the IHRA example but no scene checks the comparison itself.",
+   "covered_by": "st_new_nazis"
   },
   {
    "claim": "Hamas committed mass rape on October 7, or the rape reports were invented.",
