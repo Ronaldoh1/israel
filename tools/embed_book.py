@@ -120,7 +120,9 @@ if os.path.exists(plan_p):
     secs = []
     for ti, th in enumerate(plan['themes']):
         h = '<p class="first">' + th.get('intro', '') + '</p>'
+        if all(c.get('moved') for c in th['claims']): continue  # theme now told in full in a street chapter
         for c in th['claims']:
+            if c.get('moved'): continue
             body = read(os.path.join(ROOT, 'book', 'lines', 'entries', c['id'] + '.html'))
             if not body: continue
             more = []; prep = False
@@ -133,7 +135,7 @@ if os.path.exists(plan_p):
                   % (c['id'], c['claim'], VCLS.get(c['verdict'], 'd'), c['verdict'], body, ' · '.join(more)))
         secs.append({'s': 'lines_%d' % (ti + 1), 'h': th['title'], 'html': h})
     base_chapters.append({'id': 'base_lines', 'label': 'Chapter %d' % (len(base_chapters) + 1), 'title': "The Lines You've Heard", 'span': 'A field guide to the claims repeated most online',
-        'intro': "<p>You now have the ground under the story. This chapter is a field guide to the lines you will meet in comment sections, posts and arguments. Each one is checked briefly against the record, with a verdict and a pointer to the volume that holds the full account. The same standard applies to every line, including the ones aimed at Jews.</p>",
+        'intro': "<p>You now have the ground under the story. This chapter is a field guide to the lines you will meet in comment sections, posts and arguments. Each one is checked briefly against the record, with a verdict and a pointer to the volume that holds the full account; lines already checked at full length in the street chapters before this one are not repeated here. The same standard applies to every line, including the ones aimed at Jews.</p>",
         'outro': '', 'sections': secs})
 base_chapters[-1]['outro'] = read(os.path.join(ROOT, 'book', 'part1', 'ch01', '_outro.html'))
 base_chapters[-1]['outroTitle'] = 'What the Baseline establishes'
