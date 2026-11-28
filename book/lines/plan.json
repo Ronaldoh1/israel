@@ -240,7 +240,8 @@
       "iaa_s04",
       "iaa_s06",
       "s12"
-     ]
+     ],
+     "moved": "street_peace"
     },
     {
      "id": "left_gaza_got_rockets",
@@ -248,7 +249,8 @@
      "verdict": "Half true",
      "scenes": [
       "dis_s01"
-     ]
+     ],
+     "moved": "street_peace"
     },
     {
      "id": "no_occupation",
@@ -258,7 +260,8 @@
       "icj_s01",
       "pr_s03",
       "un_s01"
-     ]
+     ],
+     "moved": "street_peace"
     },
     {
      "id": "rejected_every_offer",
@@ -268,7 +271,8 @@
       "sq_s05",
       "cd_s01",
       "lau_s01"
-     ]
+     ],
+     "moved": "street_peace"
     },
     {
      "id": "peace_up_to_palestinians",
@@ -278,7 +282,8 @@
       "ts_s02",
       "hma_s01",
       "s17"
-     ]
+     ],
+     "moved": "street_peace"
     },
     {
      "id": "greater_israel",
@@ -288,7 +293,8 @@
       "gia_src_s02",
       "gia_s01",
       "gia_src_s10"
-     ]
+     ],
+     "moved": "street_peace"
     }
    ]
   },
@@ -303,7 +309,8 @@
      "scenes": [
       "sk_s02",
       "s19d"
-     ]
+     ],
+     "moved": "street_rights"
     },
     {
      "id": "arab_citizens_equal",
@@ -313,7 +320,8 @@
       "mg_s01",
       "nsl_s01",
       "ap_s01"
-     ]
+     ],
+     "moved": "street_rights"
     },
     {
      "id": "apartheid",
@@ -321,7 +329,8 @@
      "verdict": "Depends on what's said",
      "scenes": [
       "pr_s03"
-     ]
+     ],
+     "moved": "street_rights"
     },
     {
      "id": "schools_teach_hate",
@@ -329,7 +338,8 @@
      "verdict": "Half true",
      "scenes": [
       "sk_s05"
-     ]
+     ],
+     "moved": "street_rights"
     },
     {
      "id": "israel_created_hamas",
@@ -339,7 +349,8 @@
       "sq_s02",
       "hma_src_s13",
       "s15"
-     ]
+     ],
+     "moved": "street_rights"
     },
     {
      "id": "netanyahu_funded_hamas",
@@ -349,7 +360,8 @@
       "o7_s03",
       "hma_s01",
       "qih_src_s03"
-     ]
+     ],
+     "moved": "street_rights"
     }
    ]
   },
@@ -703,15 +715,18 @@
   },
   {
    "claim": "Israel is the only progressive state in the region; look at gay rights in Tel Aviv.",
-   "why_it_matters": "The progressive half of a framing-study message, and the pinkwashing counter-argument, are both uncovered; sk_s02 handles only the democracy half."
+   "why_it_matters": "The progressive half of a framing-study message, and the pinkwashing counter-argument, are both uncovered; sk_s02 handles only the democracy half.",
+   "covered_by": "st_pinkwashing"
   },
   {
    "claim": "Israel started the 1956 Suez war together with Britain and France.",
-   "why_it_matters": "Audit item #22 and a Myths and Facts chapter; Suez appears only in passing (egi_src_s02, me_s08), with no scene on the Sèvres protocol and who struck first."
+   "why_it_matters": "Audit item #22 and a Myths and Facts chapter; Suez appears only in passing (egi_src_s02, me_s08), with no scene on the Sèvres protocol and who struck first.",
+   "covered_by": "st_suez"
   },
   {
    "claim": "Smotrich showed a Greater Israel map that includes Jordan, Lebanon and Syria.",
-   "why_it_matters": "Audit item #35, researched but not built; it must be kept distinct from Netanyahu's 2023 UN map (gia_s01), which the book does cover."
+   "why_it_matters": "Audit item #35, researched but not built; it must be kept distinct from Netanyahu's 2023 UN map (gia_s01), which the book does cover.",
+   "covered_by": "st_smotrich_map"
   },
   {
    "claim": "Never Again applies only to Jews.",
