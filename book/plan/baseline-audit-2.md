@@ -88,3 +88,12 @@ All of it is written at the Road to 1948 standard: inline sources that resolve, 
 7. **Clock the Pattern**, as the close.
 
 Estimate: 70 to 90 new sections and about 120,000 to 150,000 more words, bringing Volume I to about the size of Volume II. It will be built in stages, each audited and shipped as it is finished.
+
+## Stage 7 — Clock the Pattern (v188, done)
+- New final chapter base_pattern "Clock the Pattern", after street_close; carries the volume outro.
+- ch01_pat_one_event: nine classrooms on the same years (Israel x2, UAE, Saudi, Jordan, India ISC, France, Germany, England) + the PRIME book both ministries banned.
+- ch01_pat_edited: McGraw-Hill Global Politics maps, March 2016 (Inside Higher Ed, Education Week, Forward, Arab America); new research book/research/ch01_pattern.json.
+- ch01_pat_limits: three objections (one-way pressure; all narrative; proves a plan) and five questions for any telling.
+- Gap stated: McGraw-Hill never published its review, so whether the campaign drove the result is open.
+- _intro.html now twenty-five chapters. ch01_pen_israel_books reconciled with the joint study's extreme-characterization counts (20/7/6) and map omissions (76%/58%).
+- Volume I rebuild: all seven stages complete.
