@@ -21,7 +21,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "THE FOUNDING, DRAWN WHOLE"
 SUBHEAD (yellow-gold italic serif): "Every founder, fund, state and document, 1694 to 1967."
 
-GIANT GOLD FOIL NUMBER: "1,540" with an sky-blue small-caps label "DOCUMENTED TIES, EACH ONE WITH ITS SOURCE".
+GIANT GOLD FOIL NUMBER: "1,540" with a sky-blue small-caps label "DOCUMENTED TIES, EACH ONE WITH ITS SOURCE".
 
 PANEL (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, small gold diamond bullets, white text, thin gold rules between rows), header in sky-blue spaced caps "WHAT'S ON IT":
 ◆ 863 nodes: 365 people, 144 institutions, 102 governments, 101 events, 94 documents, 36 companies, 21 places
@@ -56,7 +56,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "TAKE A PIECE AWAY. WATCH THE ODDS."
 SUBHEAD (yellow-gold italic serif): "How the map works out the chance of a state in 1948."
 
-GIANT GOLD FOIL NUMBER: "93%" with an sky-blue small-caps label "THE FULL RECORD, NOTHING REMOVED".
+GIANT GOLD FOIL NUMBER: "93%" with a sky-blue small-caps label "THE FULL RECORD, NOTHING REMOVED".
 
 PANEL (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, numbered gold foil steps 1–5, white text, thin gold rules between rows), header in sky-blue spaced caps "THE ARITHMETIC, STEP BY STEP":
 1  Every supporting tie before 1949 goes into one of six needs: money, land and settlers, arms, diplomacy and law, organization, recognition.
@@ -92,7 +92,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "WHO BUILT IT, PAID FOR IT, PROTECTED IT"
 SUBHEAD (yellow-gold italic serif): "Only documented acts. A name in a file is not a tie."
 
-GIANT GOLD FOIL NUMBER: "1,092" with an sky-blue small-caps label "TIES, EACH ONE GRADED AND SOURCED".
+GIANT GOLD FOIL NUMBER: "1,092" with a sky-blue small-caps label "TIES, EACH ONE GRADED AND SOURCED".
 
 PANEL ONE (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, small gold diamond bullets, white text), header in sky-blue spaced caps "WHAT'S ON IT":
 ◆ 570 nodes: 231 people, 104 companies, 99 documents, 42 institutions, 40 governments and agencies, 27 programs, 20 properties
@@ -130,7 +130,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "WHAT DID IT RUN ON?"
 SUBHEAD (yellow-gold italic serif): "Remove one piece: does it still run, 1991 to 2019?"
 
-GIANT GOLD FOIL NUMBER: "94%" with an sky-blue small-caps label "RUNS AS DOCUMENTED, ON THE FULL RECORD".
+GIANT GOLD FOIL NUMBER: "94%" with a sky-blue small-caps label "RUNS AS DOCUMENTED, ON THE FULL RECORD".
 
 PANEL (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, numbered gold foil steps 1–5, white text, thin gold rules between rows), header in sky-blue spaced caps "THE ARITHMETIC, STEP BY STEP":
 1  The operation is Epstein, Maxwell and the 29 companies, trusts, properties and aircraft they owned; 267 outside ties support it, in seven channels.
@@ -166,7 +166,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "THE WRITERS, THE MONEY, THE OFFICES"
 SUBHEAD (yellow-gold italic serif): "Eight volumes, one map: from the blog posts to the contracts."
 
-GIANT GOLD FOIL NUMBER: "387" with an sky-blue small-caps label "DOCUMENTED TIES, EACH ONE WITH ITS SOURCE".
+GIANT GOLD FOIL NUMBER: "387" with a sky-blue small-caps label "DOCUMENTED TIES, EACH ONE WITH ITS SOURCE".
 
 PANEL (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, small gold diamond bullets, white text, thin gold rules between rows), header in sky-blue spaced caps "WHAT'S ON IT":
 ◆ 216 nodes: 57 people, 55 companies, 40 governments and agencies, 38 texts and documents, 25 institutions
@@ -201,7 +201,7 @@ LABEL TAG: a navy glass pill with a yellow-gold foil edge, white small caps: "TH
 HEADLINE (huge, heavy condensed sans like Montserrat Black, white with a thin yellow-gold foil edge and a soft drop shadow): "NO ODDS HERE. JUST REACH."
 SUBHEAD (yellow-gold italic serif): "This map doesn't compute a percentage. It shows what still connects."
 
-GIANT GOLD FOIL NUMBER: "493" with an sky-blue small-caps label "CLOSED LOOPS: TIES THAT LEAD BACK TO WHERE THEY STARTED".
+GIANT GOLD FOIL NUMBER: "493" with a sky-blue small-caps label "CLOSED LOOPS: TIES THAT LEAD BACK TO WHERE THEY STARTED".
 
 PANEL (translucent navy glass framed by a thin double gold rule with small gold corner ornaments, numbered gold foil steps 1–5, white text, thin gold rules between rows), header in sky-blue spaced caps "WHAT IT MEASURES":
 1  Remove a node: see which of its connections still reach the people above it by another route.
