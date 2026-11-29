@@ -43,3 +43,28 @@ New sources: book/research/rd_audit.json. They are also added to the simulation'
 2. **Appendix Two, "The Other Homelands"**, has ten sections of 300 to 470 words: Argentina, El Arish, East Africa, Birobidzhan, Madagascar, Alaska, Sosúa and Suriname. These are thin against the volume's standard and could each be doubled.
 3. **The same weak sources in other volumes.** The Divine 3+1 (dv2) still uses the blog and forum sources replaced here. The Cold War volume (cw2_angleton) cites the same JPS espionage article. Both need the same check.
 4. **Five Wikipedia keys point to wikiwand mirrors.** They live in the simulation's own data and would be fixed there.
+
+## 5. Pass 2, across the library (29 November 2026, v190)
+
+The same check was run on every volume's book text. All citations in all 48 volumes resolve.
+
+| Problem | Where | Fix |
+|---|---|---|
+| An AI-generated encyclopedia (Grokipedia) cited for Betar's size and its link to Likud | Volume II, rd2 s06a2 | Replaced with Wikipedia and the Encyclopaedia Judaica (70,000 in 1934; nearly 90,000 in 1938); the Smotrich map now cited to Haaretz |
+| Angleton "met future Israeli intelligence leaders in wartime Rome" and "passed CIA source identities to the Mossad", cited to four sources that do not say so | The Cold War Architecture, cw2_angleton | Rewritten from Kollek's own account (Jerusalem Post, 1991) and Wikipedia; both charges stated as untraced and not used |
+| A personal WordPress blog as the main source for the NUMEC case (9 citations) | The Cold War Architecture, fis_s07a, cw4_dimona_december | Replaced with Wikipedia's "Apollo affair" and the FAS report on the 1978 GAO study; corrected: Senator Specter made the 2009 request at the lawyer's prompting; the GAO report is dated December 1978; Shapiro's death date dropped as unsourced |
+| Forum and blog sources (metabunk, jwatte) | The Divine 3+1, dv2 | Removed or replaced (Wikipedia on Nathan Rothschild) |
+| Medium post for Luntz's 2009 dictionary | Volume I, s00a | Cited to the dictionary itself |
+| Newsletter posts for the ancient record, the Mizrahi exodus, the aid share, the TikTok rule, Rabbi Sacks and King Abdullah | Volume I and Volume II | Replaced with the Mesha and Merneptah inscriptions, CRS, TikTok's own newsroom (2 Oct 2024), the Rabbi Sacks Legacy site and the Jerusalem Post (26 Jul 2021); the Sacks quotation, which had been cut short, is now given in full |
+| A genetics blog in a library archive, alongside the study itself | Volume I | The study alone is cited |
+| 28 Wikiwand mirror links | Library-wide | Pointed at Wikipedia |
+
+New sources: book/research/lib_audit2.json and cw2_audit.json.
+
+Kept, and why:
+- Newsletters by named scholars or reporters, cited for their own analysis or reporting: Alan Dowty, Mouin Rabbani, Ariel Hessayon, Lahav Harkov, Jack Poulson, Austin Kocher, ITEP and Alex Stein's summary of Morris.
+- Curtis Yarvin's own 2010 Moron Lab essay, a primary source.
+- Vincent Lê's essay, used in the Dark Enlightenment volumes for quotations of Yarvin's 2007–08 posts. It is labeled as quoting them. A later upgrade would cite the archived posts directly.
+
+Still open:
+- The simulation's own entity notes, which the books do not print, still cite Grokipedia, metabunk, ohuiginn and jwatte in a few places, mostly in the City of London, Fox News, Qatar and espionage scenes. That needs a separate pass on the simulation.
