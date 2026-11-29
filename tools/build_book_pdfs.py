@@ -124,8 +124,32 @@ PREP_JS = r"""
 
 def esc(s): return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 
+# the printed page also draws on the simulation: each section's 'what you were told / what the record shows' box and
+# entity list come from its scene, and note labels from CITE_LABELS. Fold those into the cache key so a change there reprints.
+try:
+    _SCENES = {x.get('id'): x for x in json.loads(re.search(r'id="scenedata"[^>]*>(.*?)</script>', src, re.S).group(1))}
+except Exception:
+    _SCENES = {}
+try:
+    _LABELS = json.loads(re.search(r'window\.CITE_LABELS = (\{.*?\});\n', src, re.S).group(1))
+except Exception:
+    _LABELS = {}
+try:
+    _CITD = json.loads(re.search(r'id="citationdata"[^>]*>(.*?)</script>', src, re.S).group(1))
+except Exception:
+    _CITD = {}
+def sim_part(b):
+    ids, keys = set(), set()
+    for c in b.get('chapters', []):
+        for x in c.get('sections', []):
+            ids.add(x.get('s')); ids.add(x.get('scene'))
+            keys |= set(re.findall(r'\[cite:([A-Za-z0-9_]+)\]', x.get('html') or ''))
+        keys |= set(re.findall(r'\[cite:([A-Za-z0-9_]+)\]', (c.get('intro') or '') + (c.get('outro') or '')))
+    sc = [_SCENES[i] for i in sorted(i for i in ids if i in _SCENES)]
+    return json.dumps([sc, {k: [_CITD.get(k), _LABELS.get(k)] for k in sorted(keys)}], sort_keys=True, ensure_ascii=False)
+
 def book_hash(b):
-    return hashlib.sha256((VERSION + PRINT_CSS + PREP_JS + json.dumps(b, sort_keys=True, ensure_ascii=False)).encode('utf-8')).hexdigest()
+    return hashlib.sha256((VERSION + PRINT_CSS + PREP_JS + json.dumps(b, sort_keys=True, ensure_ascii=False) + sim_part(b)).encode('utf-8')).hexdigest()
 
 def text_hash(b):
     """The fingerprint printed in the book: the SHA-256 of the book's own text, independent of layout."""
