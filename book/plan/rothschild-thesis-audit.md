@@ -108,6 +108,43 @@ Ron adopted the thesis: "Without the Rothschild family's wealth and connections,
 7. **Still unknown:** whether a Rothschild house underwrote the 1927 Palestine loan, and any documented Rothschild tie to American actors beyond Belmont.
 8. **The Case (cs2) does not carry the thesis yet.**
 
+## Counting every pound (v193, 1 December 2026)
+
+Ron asked whether the count takes in all Rothschild money, direct and indirect: schools, trips, gifts.
+
+**Already on the map before this pass:**
+- Edmond's lifetime total ($146 million; the colonies, the JCA transfer, Hebrew University, Rutenberg and Carmel all sit inside it at $0).
+- James Armand's stake in Rutenberg's company.
+- The Vienna house's 1926 gifts ($26,700).
+- The 1929 Paris relief fund (Robert £5,000, Édouard £3,000).
+- Edmond's 1931 answer to Weizmann's appeal for the Agency.
+- The Evelina school and the 1854 hospital, kept as context: Old Yishuv, before the movement.
+- The Suez and 1855 Turkish loans, kept out as state loans.
+
+**Added (tools/patch_roth_money_ties.py, display ties only; the model is unchanged):**
+- PICA to the Hebrew University and to the Technion (Encyclopaedia Judaica).
+- Edmond's £8,000 to the Hebrew school system in 1927 (JTA).
+- Sources attached to the 1929 relief ties, the 1931 Agency tie and the Vienna gifts.
+
+**Sensitivity.** No source states PICA's spending for 1934–48, so the tests were rerun with the Rothschild money doubled and tripled:
+
+| Removed | As recorded | ×2 | ×3 |
+|---|---|---|---|
+| Money ties | 79% | 75% | 72% |
+| Family | 63% | 60% | 58% |
+| Plus tied institutions | 27% | 25% | 24% |
+| Plus everyone tied | 12% | 12% | 11% |
+
+The thesis rests on connections, not on the sum.
+
+**Books:**
+- rd7_thesis: "And the money" now cites JTA 1934 and lists the other branches' gifts and PICA's indirect spending; a new subsection, "Counting every pound", carries the table above.
+- Volume I's Rothschild-project page: one sentence added.
+
+**Still a gap:** PICA's 1934–48 spending. PICA's 1947 memorandum to UNSCOP is the likely source.
+
+The map's verified ties now number 1,342 (they were 1,339 on the 29 November cards).
+
 ## Still open
 
 - **Six or nine channels.** The map's own explainer says it counts six things a state needed. Appendix One describes nine (the six plus people, legitimacy and land held), and the model computes nine. The card prompts of 29 November follow the explainer ("six"). The two should be reconciled in one place.
