@@ -59,6 +59,22 @@ Ron's clarification: count all Rothschild money of any type (gifts, investments,
 - **Rothschild loans to Britain (Suez 1875 and earlier state loans) are on the map but left out of the founding money**, because they went to the British state, not the project. Counting them as indirect fuel would require a documented link between a loan and British Zionist policy, and none was found. By 1915 Britain's large external war finance ran through J.P. Morgan: a $500 million Allied loan and about $3 billion of purchases (Wikipedia, J. P. Morgan Jr.). The Rothschild Archive records Natty advising Lloyd George on the currency in August 1914 and dying in 1915.
 - **Verdict unchanged.** Taken at its widest, the family is the largest single private factor on the map, worth about 30 points and about 15 years. The founding becomes unlikely only when the family is removed together with one of the two empires.
 
+## Wealth and connections (Ron, 30 November 2026)
+
+Ron's framing: "Wealth and connections makes more sense. Money doesn't move alone or only within the family." The map already runs this as a ladder of tests:
+
+| Test | What goes | On time | Ever |
+|---|---|---|---|
+| roth | Family and houses, with all their ties (the documented reading) | 63% | 67% |
+| roth_cascade | Plus everything left with no documented route to the core | 63% | 67% |
+| roth_pre | Plus the whole pre-1897 network (Herzl stays) | 44% | 54% |
+| roth_decl | Plus the Declaration and Mandate, if it could not be issued without its addressee | 28% | 43% |
+| roth_web_inst | Plus every institution and wealth vehicle tied to them, including the British Parliament and the Ottoman state (the people stay) | 27% | 42% |
+| roth_herzl_pre | Plus Herzl and the pre-1897 network | 21% | 38% |
+| roth_web | Plus everyone directly tied: Herzl, Weizmann, Balfour, the Jewish Agency, Parliament | 12% | 32% |
+
+Only the top rows are documented. Each lower row adds an assumption that the connected people or institutions would not have acted without the family. Several of them had their own routes to power: Weizmann met Balfour in 1906, and Herzl went to the Sultan and the Kaiser without the family. roth_web_inst also removes two whole states, so part of its drop is the Britain effect, not the family's.
+
 ## Still open
 
 - **Six or nine channels.** The map's own explainer says it counts six things a state needed. Appendix One describes nine (the six plus people, legitimacy and land held), and the model computes nine. The card prompts of 29 November follow the explainer ("six"). The two should be reconciled in one place.
