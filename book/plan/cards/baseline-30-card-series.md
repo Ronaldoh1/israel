@@ -297,13 +297,13 @@ TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px 
 
 HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""THE ONLY DEMOCRACY""
 
-TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel is the only democracy in the Middle East." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for citizens: free elections, a free press, courts; Arab citizens vote and sit in the Knesset" ★ "V-Dem 2024: still the region's only electoral democracy — but demoted from "liberal democracy" for the first time in about 50 years" ★ "Freedom House score: 80 in 2017, 73 now" ★ "About 5.5 million of 15.5 million people under Israel's control cannot vote for the government that rules them"
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel is the only democracy in the Middle East." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for citizens: free elections, a free press, courts; Arab citizens vote and sit in the Knesset" ★ "About 5.5 million Palestinians under Israel's control cannot vote for the government that rules them" ★ "Not their choice: Israeli military rule since 1967, which the World Court found unlawful in 2024" ★ "And no state of their own: the Knesset voted 99–9 against one (2024); Netanyahu: "there will be no Palestinian state" (2025)"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: TRUE FOR CITIZENS — MISLEADING FOR EVERYONE IT GOVERNS".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — A DEMOCRACY FOR CITIZENS, MILITARY RULE FOR MILLIONS".
 
-ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "5.5 MILLION" with a white small-caps label "people under Israeli control without a vote".
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "5.5 MILLION" with a white small-caps label "Palestinians under Israeli rule without a vote".
 
-SOURCE LINE in small cyan text: "Sources in the book: V-Dem 2024 · Freedom House · Israel Democracy Institute"
+SOURCE LINE in small cyan text: "Sources in the book: V-Dem 2024 · Freedom House · ICJ advisory opinion 2024 · Knesset vote, Feb 2024"
 
 CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
 
