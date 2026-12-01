@@ -1,0 +1,441 @@
+# The Baseline (Volume I): 20-card promo series
+
+Theme: **Oxblood Archive**. Navy and yellow-gold, oxblood "told" columns to match the book's cloth, Israeli flag behind the book on every card. Card 1 is the large-cover hero; cards 2–20 use the small thumbnail with two columns. Every figure is from Volume I (checked 1 December 2026). CTA: www.1948scam.com, TikTok @chosenron13, Instagram @chosen.ron13.
+
+## Card 1 — The book (hero)
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+HERO, upper half: a large photoreal hardcover of the book, about 900px tall, centred and turned slightly toward the viewer, lit with warm cinematic light and a soft reflection beneath it, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre), large and billowing, that fills the space behind the book and fades into the navy at the edges, with faint gold light rays behind the star. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. The gold lettering on the cover catches the light.
+
+LABEL TAG above the book: a gold-edged navy pill with white small caps "THE ISRAEL ARCHITECTURE · VOLUME I · 1 / 20".
+
+HEADLINE under the book: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge: "YOU WERE TAUGHT ONE STORY." Subhead in gold-foil italic serif: "Here is the documented record."
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You were taught the true story of an ancient people returning home." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then in white: "You were taught one framing of a documented modern political project — and the record behind it is cited, dated and checkable."
+
+STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,256" SOURCES · "671" PAGES.
+
+CALLOUT under the strip: an oxblood bar with white heavy caps "EVERY CLAIM CHECKED — FROM EVERY SIDE".
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 2 — A LAND WITHOUT A PEOPLE?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "2 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "A LAND WITHOUT A PEOPLE?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "It was a land without a people for a people without a land." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Ottoman census 1871–72: 381,954 residents — about 85% Muslim, 11% Christian, 4% Jewish" ★ "British census 1922: 757,182 people, about 11% Jewish" ★ "UN estimate, end of 1946: about 1,846,000 — 65% Arab, 33% Jewish" ★ "The slogan began with British Christian writers (1843, 1853), not the Zionist movement"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE LAND WAS POPULATED".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "381,954" with a white small-caps label "residents counted, 1871–72".
+
+SOURCE LINE in small cyan text: "Sources in the book: Ottoman census 1871–72 · British census 1922 · UN special committee 1947"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 3 — THERE WAS NEVER A PALESTINE
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "3 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""THERE WAS NEVER A PALESTINE""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Palestine never existed. There was never a country called Palestine." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True part: no independent Palestinian state existed before 1948" ★ "The name appears in Herodotus, 5th century BCE" ★ "Rome renamed Judaea "Syria Palaestina" in 135 CE; the caliphs ran a province called Jund Filastin" ★ "1922–1948: a legal entity with its own citizenship, passports, currency and stamps"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — BUILT ON ONE TRUE TECHNICALITY".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1922–1948" with a white small-caps label "Palestinian passports, currency and stamps".
+
+SOURCE LINE in small cyan text: "Sources in the book: Herodotus · Roman provincial records · League of Nations Mandate"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 4 — GONE FOR 2,000 YEARS?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "4 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "GONE FOR 2,000 YEARS?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Jews were gone from the land for 2,000 years until Zionism." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True part: after the Bar Kokhba revolt (132–135 CE) Rome killed, enslaved or expelled much of Judaea's Jewish population" ★ "A smaller Jewish community stayed without a break, centred on Galilee" ★ "From the 1500s: communities in Jerusalem, Hebron, Tiberias and Safed (the Old Yishuv)" ★ "Ottoman census 1871–72: Jews about 4% — before the first Zionist settlers"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — A MINORITY STAYED".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "4%" with a white small-caps label "Jewish share of the population, 1871–72".
+
+SOURCE LINE in small cyan text: "Sources in the book: Ottoman census 1871–72 · histories of the Old Yishuv"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 5 — THOUSANDS OF YEARS OF WAR
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "5 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""THOUSANDS OF YEARS OF WAR""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Jews and Muslims have been fighting over that land for thousands of years." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The fight over the land is about a century old: two modern national movements and the British Mandate" ★ "Islam is 14 centuries old; for most of them Jews and Muslims lived under the same rulers" ★ "Jewish life in Muslim Spain, Baghdad, Cairo, Morocco and Yemen for over a thousand years" ★ "Unequal and sometimes violent (Granada, 1066) — but not a war over the land"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE CONFLICT IS MODERN".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "~100 YEARS" with a white small-caps label "how old the conflict over the land is".
+
+SOURCE LINE in small cyan text: "Sources in the book: histories of the Ottoman millet system and the Mandate"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 6 — ZIONISM = JUDAISM?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "6 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "ZIONISM = JUDAISM?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Zionism is Judaism, so opposing Zionism means opposing Jews." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Judaism: an ancient religion. Zionism: a political movement founded at Basel in August 1897" ★ "Jewish opposition from the start: Reform Judaism's Pittsburgh Platform (1885), the Jewish Labor Bund (1897)" ★ "Today: Satmar, Mizrahi scholars, Jewish Voice for Peace (anti-Zionist since 2019)" ★ "About 90% of American Jews back Israel as a Jewish, democratic state; 37% call themselves Zionist"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — A MOVEMENT IS NOT A FAITH".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1897" with a white small-caps label "the year political Zionism was founded".
+
+SOURCE LINE in small cyan text: "Sources in the book: Herzl's diary · Pittsburgh Platform 1885 · polling of American Jews"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 7 — WHERE "ANTISEMITISM" CAME FROM
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "7 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "WHERE "ANTISEMITISM" CAME FROM"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "The word "antisemitism" was invented to silence people who expose Jewish crimes." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ ""Semitic" was coined in 1781 for a family of languages, not a people" ★ "1860: a Jewish scholar, Moritz Steinschneider, first wrote "antisemitic" — to rebut race theory" ★ "1879: Wilhelm Marr named his own anti-Jewish League of Antisemites with it" ★ "The haters' word for themselves; today's real debate is over how the IHRA definition is used"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE HATERS NAMED THEMSELVES".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1879" with a white small-caps label "Marr founds the League of Antisemites".
+
+SOURCE LINE in small cyan text: "Sources in the book: Steinschneider 1860 · Marr 1879 · IHRA 2016 · Jerusalem Declaration 2021"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 8 — BECAUSE OF THE HOLOCAUST?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "8 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "BECAUSE OF THE HOLOCAUST?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel was created because of the Holocaust." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The plan came first: Herzl's The Jewish State, 1896" ★ "Britain's pledge of a "national home": November 1917" ★ "League of Nations Mandate: July 1922 — 11 to 37 years before Hitler took power" ★ "The Holocaust changed the pace and the politics: the Biltmore Program (1942) and the survivors' camps"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: HALF TRUE — IT SPED THE PLAN, IT DID NOT CREATE IT".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "37 YEARS" with a white small-caps label "from Herzl's plan to Hitler taking power".
+
+SOURCE LINE in small cyan text: "Sources in the book: Herzl 1896 · Balfour Declaration 1917 · Mandate 1922 · Biltmore Program 1942"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 9 — ISRAEL SAID YES, THE ARABS SAID NO
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "9 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""ISRAEL SAID YES, THE ARABS SAID NO""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel accepted the UN partition plan; the Arabs rejected it and started the war." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True: Resolution 181 passed 33–13 on 29 Nov 1947; the Jewish Agency accepted, the Arab leadership rejected" ★ "The plan gave the Jewish state about 55% of the land when Jews were about a third of the people" ★ "Jewish-owned land: about 7% of the country" ★ "War began as a civil war from 1 Dec 1947, with attacks by both sides — 5½ months before Arab armies invaded"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: FIRST HALF ACCURATE, SECOND HALF COMPRESSED".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "55% vs 7%" with a white small-caps label "land offered vs land owned".
+
+SOURCE LINE in small cyan text: "Sources in the book: UN Resolution 181 · land surveys of Mandate Palestine"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 10 — THEY LEFT ON ARAB ORDERS
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "10 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""THEY LEFT ON ARAB ORDERS""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Palestinians left in 1948 because Arab leaders told them to." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "No general Arab order to leave has ever been found in the 1948 radio monitoring records" ★ "Israel's own archives (Benny Morris, 1988): attack, expulsion and fear were the main causes" ★ "About 500 villages emptied; 700,000–750,000 people displaced" ★ "Lydda and Ramla, July 1948: Yitzhak Rabin signed the expulsion order. Kernel: some local evacuation orders"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE AS A GENERAL EXPLANATION".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "700,000–750,000" with a white small-caps label "Palestinians displaced, 1947–49".
+
+SOURCE LINE in small cyan text: "Sources in the book: Childers, The Spectator 1961 · Morris 1988 · Israeli state archives"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 11 — DAVID VS GOLIATH, 1948?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "11 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "DAVID VS GOLIATH, 1948?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Tiny Israel won the 1948 war against impossible odds." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for the opening weeks: Arab armies were stronger in artillery and tanks" ★ "US assessment, 1 July 1948: about 90,000 Israeli forces" ★ "After the June truce, Czechoslovak arms changed the balance" ★ "For most of the war Israel led in soldiers, equipment, logistics and organization"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: TRUE ONLY FOR THE OPENING WEEKS".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "90,000" with a white small-caps label "Israeli forces, US estimate, July 1948".
+
+SOURCE LINE in small cyan text: "Sources in the book: US government assessment 1 July 1948 · histories of the 1948 war"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 12 — HISTORIANS AGREE ON 1948
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "12 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""HISTORIANS AGREE ON 1948""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Historians agree on what happened in 1948." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Until the 1980s the dominant Israeli account: Palestinians left on their own or at Arab leaders' urging" ★ "Declassified Israeli archives led Benny Morris to document expulsions, massacres and blocked return" ★ "Morris and Ilan Pappé still disagree on how far it was planned; Efraim Karsh rejects the expulsion account" ★ "Some files, including on Deir Yassin, remain classified"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE RECORD IS STILL ARGUED".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1980s" with a white small-caps label "when Israel's archives opened".
+
+SOURCE LINE in small cyan text: "Sources in the book: Morris · Pappé · Khalidi · Karsh · Israeli military archives"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 13 — A "FAIR EXCHANGE"?
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "13 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "A "FAIR EXCHANGE"?"
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "The Nakba and the Jewish exodus from Arab lands were a clean population exchange that cancels out." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The Nakba: about 700,000–750,000 people, in one war, 1947–49" ★ "The Jewish exodus: a comparably large, contested number, over about 24 years, from many countries" ★ "Its causes varied: persecution and violence, Israeli recruitment drives, emigration" ★ "Both are real; an "exchange" erases how differently each happened"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — TWO DIFFERENT HISTORIES".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "2 YEARS vs 24" with a white small-caps label "how long each displacement took".
+
+SOURCE LINE in small cyan text: "Sources in the book: histories of the Nakba and of Jews from Arab lands"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 14 — THE ONLY DEMOCRACY
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "14 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""THE ONLY DEMOCRACY""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel is the only democracy in the Middle East." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for citizens: free elections, a free press, courts; Arab citizens vote and sit in the Knesset" ★ "V-Dem 2024: still the region's only electoral democracy — but demoted from "liberal democracy" for the first time in about 50 years" ★ "Freedom House score: 80 in 2017, 73 now" ★ "About 5.5 million of 15.5 million people under Israel's control cannot vote for the government that rules them"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: TRUE FOR CITIZENS — MISLEADING FOR EVERYONE IT GOVERNS".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "5.5 MILLION" with a white small-caps label "people under Israeli control without a vote".
+
+SOURCE LINE in small cyan text: "Sources in the book: V-Dem 2024 · Freedom House · Israel Democracy Institute"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 15 — WE GAVE THEM GAZA
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "15 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""WE GAVE THEM GAZA""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel gave Gaza back in 2005 and got rockets in return." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True: 15–23 Aug 2005, all 21 settlements and about 8,000 settlers were evacuated" ★ "Israel kept Gaza's airspace, coastline and most crossings" ★ "Unilateral, not negotiated; the UN and the World Court still treat Gaza as occupied" ★ "Hamas won the January 2006 election and took Gaza by force in June 2007"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: HALF TRUE".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "21" with a white small-caps label "settlements evacuated in 2005".
+
+SOURCE LINE in small cyan text: "Sources in the book: Disengagement records · UN · ICJ advisory opinion 2024"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 16 — NO OCCUPATION, JUST DISPUTED LAND
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "16 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""NO OCCUPATION, JUST DISPUTED LAND""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "There is no occupation; the West Bank is disputed territory." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "World Court, 19 July 2024: Israel's presence is unlawful and must end "as rapidly as possible"" ★ "Several findings passed 14 votes to 1" ★ "UN Security Council Resolution 2334 (2016): settlements have "no legal validity"" ★ ""Disputed" is the Israeli government's position, not the finding of any court"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE IN INTERNATIONAL LAW".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "14–1" with a white small-caps label "World Court votes on key findings, 2024".
+
+SOURCE LINE in small cyan text: "Sources in the book: ICJ advisory opinion 2024 · UNSC Resolution 2334"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 17 — AIPAC IS JUST A LOBBY
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "17 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""AIPAC IS JUST A LOBBY""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "AIPAC is just an ordinary lobby like any other." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Born in 1951 inside the American Zionist Council; named AIPAC by 1959" ★ "1962: the Justice Department ordered the Council to register as a foreign agent after $5.1 million from the Jewish Agency" ★ "Revenue: $156.4 million in fiscal 2024" ★ "No candidate money until 2021; $104.3 million spent by its two committees in the 2026 cycle by early August"
+
+VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) with navy text instead of white, bar with white heavy caps "VERDICT: MISLEADING — LEGAL, BUT NOT ORDINARY".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "$104.3M" with a white small-caps label "AIPAC committees, 2026 cycle (to early Aug)".
+
+SOURCE LINE in small cyan text: "Sources in the book: Justice Department 1962 · AIPAC tax filings · FEC"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 18 — IT'S ALL ORGANIC
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "18 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""IT'S ALL ORGANIC""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Pro-Israel posts online are just ordinary people; nobody is paid." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Foreign-agent filing, 26 Sept 2025: Israel's Foreign Ministry funded up to $900,000 for 14–18 US influencers" ★ "Reported pay: up to $4,250 a post" ★ "New York Times: about $2 million for fake accounts aimed at Congress; Meta removed 542 accounts; the ministry denied it" ★ "Most pro-Israel posts are not paid — and campaigns also run the other way (an Iran-linked network)"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — SOME OF IT IS PAID, AND IT IS ON FILE".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "$900,000" with a white small-caps label "influencer program, June–Nov 2025".
+
+SOURCE LINE in small cyan text: "Sources in the book: FARA filing 26 Sept 2025 · New York Times · Meta"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 19 — KHAZARS, NOT JEWS
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "19 / 20".
+
+HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""KHAZARS, NOT JEWS""
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Ashkenazi Jews are really Khazars with no tie to the land." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The Khazars were real: a Turkic people whose rulers adopted Judaism around the 8th century" ★ "2013 study: 1,774 samples from 106 populations found no Khazar signal" ★ "2010 study in Nature: most Jewish communities cluster with Middle Eastern populations" ★ "Ashkenazi ancestry mixes Middle Eastern and European — and genetics settles no one's rights"
+
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE STUDIES DON'T SUPPORT IT".
+
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1,774" with a white small-caps label "genetic samples tested".
+
+SOURCE LINE in small cyan text: "Sources in the book: Human Biology 2013 · Nature 2010"
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
+
+## Card 20 — Check it yourself (closing)
+
+```
+Ultra-premium vertical social card, 1080×1920px (9:16), cinematic editorial poster quality, theme "Oxblood Archive". Palette: deep navy background (#0B1638 fading to #13245C) with a faint engraved-paper texture and a thin gold double-rule border; oxblood red (#A3281E) for the "What they told you" column and the verdict bar; brilliant white (#FFFFFF) for body text; yellow-gold foil (#F2C230) with real metallic sheen for headlines, big numbers and the record column; sky-cyan (#5EC8FF) for small labels only. Rich, deeply saturated — NOT pastel, NOT faded, NOT vintage. No green anywhere. High contrast, glossy depth, subtle film grain, soft cinematic vignette.
+
+TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px tall, angled slightly with a soft shadow, standing in front of a rippling satin Israeli flag (white field, two horizontal royal-blue #0038B8 stripes near the top and bottom edges, and a blue Star of David made of two interlaced outlined triangles in the centre) that fans out behind it and fades into the navy. The cover must match the website exactly: deep oxblood cloth (#6A2E22) hardcover with soft gold (#E8CC88) lettering in an elegant book serif; a thin gold hairline frame inset from the edges; at the top, small caps "THE ISRAEL ARCHITECTURE"; a short gold rule; a gold line-drawn Seed of Life emblem (seven overlapping circles inside two concentric circles); the title "The Baseline"; the subtitle "The Ground Before the Flag"; and "Volume I" at the bottom. To the right of the book: a gold-edged navy pill "THE BASELINE · VOLUME I" and a small cyan counter "20 / 20".
+
+HEADLINE: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge: "CHECK IT YOURSELF."
+
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You already know this story." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The land, the names and the peoples before 1948" ★ "Who wrote the textbooks, and what they left out" ★ "87 claims from the street — from every side — checked one by one" ★ "Each one marked true, false, half true or misleading, with its sources"
+
+STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,256" SOURCES · "671" PAGES.
+
+CALLOUT: a gold-foil bar with navy heavy caps "FREE TO READ · FREE TO DOWNLOAD AS A PDF".
+
+CTA BLOCK, bottom quarter, in this order: (1) a full-width oxblood bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
+
+All text spelled exactly as written, razor-sharp and fully legible, high contrast, body text no smaller than a comfortable phone-reading size. No gray or faded text. No people, no faces, no logos; the only flag is the Israeli flag described. If space is tight, tighten line spacing in the record column before shrinking any text, and never drop the URL.
+```
