@@ -75,6 +75,20 @@ Ron's framing: "Wealth and connections makes more sense. Money doesn't move alon
 
 Only the top rows are documented. Each lower row adds an assumption that the connected people or institutions would not have acted without the family. Several of them had their own routes to power: Weizmann met Balfour in 1906, and Herzl went to the Sultan and the Kaiser without the family. roth_web_inst also removes two whole states, so part of its drop is the Britain effect, not the family's.
 
+### Full network, by degree (from network.json, 3,360 ties)
+
+| Removed | Nodes | On time | Ever |
+|---|---|---|---|
+| Family and houses | 48 | 63% | 67% |
+| Plus every documented direct tie to a government, institution, company or colony (people stay) | 75 | 27% | 42% |
+| Plus every documented direct tie, people included (Herzl, Weizmann, Balfour, Belmont…) | 84 | 12% | 32% |
+| Plus co-mention-only ties (France, Vatican, City of London, Exim, WZO, Mandate…) | 101 | 7% | 28% |
+| Two steps out (US government, Truman, UN, War Cabinet, Lloyd George, Churchill…) | 248 | 0% | 0% |
+
+- **Documented direct ties.** Governments: the British Government (funding), Parliament (membership), the Ottoman Empire (agreement, funding). Companies: Creditanstalt (founding), J. L. & S. I. Joseph, Torlonia, Carmel Wine. Across the Atlantic: August Belmont (appointed the family's agent). Plus Herzl, Weizmann, Balfour, Allenby, Rutenberg, the Jewish Agency, JCA and PICA.
+- **What is not on the map.** No documented direct Rothschild tie to the US government, Truman, the UN vote or the American fund drives. The France, Vatican, City of London and Exim links are co-mentions, not documented relationships.
+- **The 0% at two steps** removes a third of the map, both empires included. It measures the world, not the family.
+
 ## Still open
 
 - **Six or nine channels.** The map's own explainer says it counts six things a state needed. Appendix One describes nine (the six plus people, legitimacy and land held), and the model computes nine. The card prompts of 29 November follow the explainer ("six"). The two should be reconciled in one place.
