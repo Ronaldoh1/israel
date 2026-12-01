@@ -259,7 +259,7 @@ int main(void) {
 //   (every power kept)
 // no great power .........  1%
 ''',
- ['The map counts what a state needed and multiplies the parts, so the absence of any one of them is fatal. On the full record the chance of a state in 1948 is about 93 percent. Take away all the money or all the armed groups and it is zero; take away the Rothschilds and it falls to about a third; take away British backing or the United States and it falls further.',
+ ['The map counts what a state needed and multiplies the parts, so the absence of any one of them is fatal. On the full record the chance of a state in 1948 is about 93 percent. Take away all the money or all the armed groups and it is zero; take away the Rothschild family and it falls to about 63 percent; take away British backing or the United States and it falls to about a third.',
   'It also limits the case: without the immigrants, with every power kept, the chance is 17 percent. The powers did not found the state alone; the people who came through the door they held open were needed too.'],
  ['zionism_founding_1897', 'balfour_letter', 'pp_mandate_text']) + f"""
 <p>The tests are live on the {MAP}, under Tests, where each can be run and read in full.</p>"""
