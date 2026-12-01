@@ -167,7 +167,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel was created because of the Holocaust." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The plan came first: Herzl's The Jewish State, 1896" ★ "Britain's pledge of a "national home": November 1917" ★ "League of Nations Mandate: July 1922 — 11 to 37 years before Hitler took power" ★ "The Holocaust changed the pace and the politics: the Biltmore Program (1942) and the survivors' camps"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: HALF TRUE — IT SPED THE PLAN, IT DID NOT CREATE IT".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE PLAN CAME FIRST; THE HOLOCAUST SPED IT".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "37 YEARS" with a white small-caps label "from Herzl's plan to Hitler taking power".
 
@@ -189,7 +189,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel accepted the UN partition plan; the Arabs rejected it and started the war." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True: Resolution 181 passed 33–13 on 29 Nov 1947; the Jewish Agency accepted, the Arab leadership rejected" ★ "The plan gave the Jewish state about 55% of the land when Jews were about a third of the people" ★ "Jewish-owned land: about 7% of the country" ★ "War began as a civil war from 1 Dec 1947, with attacks by both sides — 5½ months before Arab armies invaded"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: FIRST HALF ACCURATE, SECOND HALF COMPRESSED".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — IT BEGAN AS A CIVIL WAR, BOTH SIDES ATTACKING".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "55% vs 7%" with a white small-caps label "land offered vs land owned".
 
@@ -233,7 +233,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Tiny Israel won the 1948 war against impossible odds." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for the opening weeks: Arab armies were stronger in artillery and tanks" ★ "US assessment, 1 July 1948: about 90,000 Israeli forces" ★ "After the June truce, Czechoslovak arms changed the balance" ★ "For most of the war Israel led in soldiers, equipment, logistics and organization"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: TRUE ONLY FOR THE OPENING WEEKS".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE FOR MOST OF THE WAR".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "90,000" with a white small-caps label "Israeli forces, US estimate, July 1948".
 
@@ -319,11 +319,11 @@ TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px 
 
 HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: ""WE GAVE THEM GAZA""
 
-TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel gave Gaza back in 2005 and got rockets in return." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True: 15–23 Aug 2005, all 21 settlements and about 8,000 settlers were evacuated" ★ "Israel kept Gaza's airspace, coastline and most crossings" ★ "Unilateral, not negotiated; the UN and the World Court still treat Gaza as occupied" ★ "Hamas won the January 2006 election and took Gaza by force in June 2007"
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel gave Gaza back in 2005 and got rockets in return." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Gaza was never Israel's to give: it was territory occupied in 1967, not Israeli land" ★ "2005: Israel removed its 21 settlements and about 8,000 settlers" ★ "But it kept control of Gaza's airspace, coastline and most crossings" ★ "Unilateral, not negotiated; the UN and the World Court still treat Gaza as occupied"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: HALF TRUE".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — NOT ISRAEL'S TO GIVE, AND CONTROL NEVER ENDED".
 
-ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "21" with a white small-caps label "settlements evacuated in 2005".
+ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1967" with a white small-caps label "Gaza under Israeli occupation since".
 
 SOURCE LINE in small cyan text: "Sources in the book: Disengagement records · UN · ICJ advisory opinion 2024"
 
@@ -365,7 +365,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "AIPAC is just an ordinary lobby like any other." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Born in 1951 inside the American Zionist Council; named AIPAC by 1959" ★ "1962: the Justice Department ordered the Council to register as a foreign agent after $5.1 million from the Jewish Agency" ★ "Revenue: $156.4 million in fiscal 2024" ★ "No candidate money until 2021; $104.3 million spent by its two committees in the 2026 cycle by early August"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: MISLEADING — LEGAL, BUT NOT ORDINARY".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — LEGAL, BUT NOT ORDINARY".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "$104.3M" with a white small-caps label "AIPAC committees, 2026 cycle (to early Aug)".
 
@@ -475,7 +475,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "The Palestinians rejected every peace offer they were given." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Real rejections: the Arab leadership rejected the 1947 partition plan" ★ "1949: Israel offered to take back 100,000 refugees only within a final peace — then withdrew the offer" ★ "Camp David 2000: Clinton blamed Arafat; his own aide Robert Malley says the errors were shared and nothing was put in writing" ★ "Feb 2024: the Knesset voted 99–9 against recognising a Palestinian state"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: MISLEADING — REFUSALS RAN BOTH WAYS".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — REFUSALS RAN BOTH WAYS".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "99–9" with a white small-caps label "Knesset vote against a Palestinian state, 2024".
 
@@ -497,7 +497,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Why don't Arab countries just take the Palestinian refugees?" RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Jordan did: its 1954 law gave most Palestinian refugees citizenship; it hosts over 2 million" ★ "Lebanon did not: about 400,000 refugees, barred from dozens of jobs and from owning property" ★ "The Arab League's stated reason: citizenship would dissolve the refugees' claim to return" ★ "The question assumes they should resettle elsewhere — the very point in dispute"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: MISLEADING — ONE STATE DID, OTHERS REFUSED".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — ONE STATE DID, OTHERS REFUSED".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "2 MILLION+" with a white small-caps label "registered Palestinian refugees in Jordan".
 
@@ -541,7 +541,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Aid to Israel all gets spent in America anyway." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The 2016 deal: $38 billion for 2019–2028, increasingly spent on American goods" ★ "For four decades Israel alone could spend about 26% of its aid on its own arms industry" ★ "It gets each year's aid as a lump sum within 30 days, in an interest-bearing account" ★ "About 80% of the roughly $23 billion since Oct 2023 went to US weapons makers"
 
-VERDICT BAR across the full width under the columns: a royal-blue (#1E4FD8) bar with white heavy caps "VERDICT: TRUE, WITH LIMITS".
+VERDICT BAR across the full width under the columns: a royal-blue (#1E4FD8) bar with white heavy caps "VERDICT: TRUE — ON TERMS NO OTHER COUNTRY GETS".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "$38 BILLION" with a white small-caps label "US military aid pledged, 2019–2028".
 
@@ -563,7 +563,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Anti-Zionism is antisemitism." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The IHRA definition (2016): 7 of its 11 examples concern Israel; adopted 1,334 times worldwide" ★ "The Jerusalem Declaration (2021, about 200 scholars): anti-Zionism is not antisemitic on its face" ★ "IHRA's own lead drafter, Kenneth Stern, says it has been weaponised against critics of Israel" ★ "The test is the target: a state and a movement — or Jewish people"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: DEPENDS ON WHAT IS SAID".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE AS A RULE — THE TEST IS THE TARGET".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "7 of 11" with a white small-caps label "IHRA examples that concern Israel".
 
@@ -585,7 +585,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel's real plan is a Greater Israel from the Nile to the Euphrates." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The phrase comes from Genesis 15:18 — no government document adopts it" ★ "Likud's founding platform (1977): "between the Sea and the Jordan there will only be Israeli sovereignty"" ★ "March 2023: Smotrich spoke in Paris behind a map that included Jordan" ★ "Aug 2025: asked if he felt tied to a Greater Israel vision, Netanyahu answered "very much""
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E8A317) bar with navy heavy caps "VERDICT: OVERSTATED — WITH A REAL KERNEL".
+VERDICT BAR across the full width under the columns: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE AS A SLOGAN — THE AMBITION IS ON RECORD".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "1977" with a white small-caps label "Likud platform claims the river to the sea".
 
@@ -649,7 +649,7 @@ TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px 
 
 HEADLINE: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge: "CHECK IT YOURSELF."
 
-TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You already know this story." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The land, the names and the peoples before 1948" ★ "Who wrote the textbooks, and what they left out" ★ "87 claims from the street — from every side — checked one by one" ★ "Each one marked true, false, half true or misleading, with its sources"
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You already know this story." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The land, the names and the peoples before 1948" ★ "Who wrote the textbooks, and what they left out" ★ "87 claims from the street — from every side — checked one by one" ★ "Each one marked true, false or misleading, with its sources"
 
 STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,256" SOURCES · "671" PAGES.
 

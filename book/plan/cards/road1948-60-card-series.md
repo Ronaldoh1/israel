@@ -57,7 +57,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The City of London is a sovereign city-state; even the monarch must ask the Lord Mayor's permission to enter." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "It is a local authority with privileges older than Magna Carta — not a sovereign state" ★ "Businesses vote in its elections: about 32,000 business votes to 9,000 residents (2013)" ★ "Its Remembrancer sits in the House of Commons, the only non-member allowed on the floor" ★ "The Temple Bar ceremony is a courtesy custom, not a legal requirement"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: FALSE — BUT IT IS A REAL ANOMALY".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BUT IT IS A REAL ANOMALY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "32,000" with a navy small-caps label "business votes in City elections, 2013".
 
@@ -255,7 +255,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Zionist land purchases before 1948 were sporadic and small-scale." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Jewish National Fund bought land to hold forever, never to resell" ★ "200 dunams in 1903; 22,363 in 1920; 516,000 in 1940" ★ "About 936,000 dunams by 1947–48 — over half of all Jewish-held land" ★ "Still, all Jewish holdings were only about 7% of the country"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: FALSE — A 47-YEAR LAND MACHINE".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 47-YEAR LAND MACHINE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "936,000" with a navy small-caps label "dunams held by the JNF, 1947–48".
 
@@ -321,7 +321,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The British government sold Palestinian land to outside Zionist buyers." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Sales were private: buying companies paid mostly absentee owners" ★ "The largest seller was a Lebanese Christian family, not the British state" ★ "Britain passed five tenant-protection laws (1920–40); loopholes defeated them all" ★ "1938: Britain gave Zionist officials access to Arab land records"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: FALSE — BUT BRITAIN REGULATED AND HELPED".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BRITAIN REGULATED THE SALES AND OPENED THE RECORDS".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "5" with a navy small-caps label "tenant-protection laws that failed".
 
@@ -563,7 +563,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Either "a land without a people" — or "Palestinians owned 94% of the land."" RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1931: Jews 17%, Muslims 73%, Christians 9% — the land was full" ★ "376,415 Jewish immigrants arrived 1920–46" ★ "Partition gave the Jewish state about 56% when Jews owned under 7%" ★ "The 94% figure counts state and public land as Arab-owned"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: BOTH SLOGANS BEND THE NUMBERS".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH SLOGANS ARE FALSE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "56% vs 7%" with a navy small-caps label "land allotted vs land owned, 1947".
 
@@ -849,7 +849,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Truman recognized Israel out of moral conviction." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Clark Clifford advised him in domestic-political terms — he said so in his 1991 memoir" ★ "Secretary of State George Marshall opposed recognition" ★ "Truman's old business partner Eddie Jacobson won Weizmann a key meeting" ★ "Recognition came eleven minutes after the declaration"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: INCOMPLETE — POLITICS WEIGHED HEAVILY".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: MISLEADING — THE 1948 ELECTION WEIGHED HEAVILY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "11 MINUTES" with a navy small-caps label "from declaration to US recognition".
 
@@ -1113,7 +1113,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Truman's support was conviction and politics — no case of money changing a specific decision." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Historian John Judis documents a case in mid-1948" ★ "Truman wanted Israel to stop taking land beyond the partition lines" ★ "His broke campaign needed $100,000 from Abraham Feinberg and Ed Kaufmann" ★ "He backed away from pressing the point"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: A HISTORIAN DOCUMENTS ONE CASE".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A HISTORIAN DOCUMENTS A CASE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$100,000" with a navy small-caps label "for Truman's 1948 whistle-stop tour".
 
@@ -1157,7 +1157,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Either "international law guarantees every refugee's descendant a return" or "the resolution means nothing."" RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Resolution 194 (11 Dec 1948): refugees "should be permitted" to return, or be compensated" ★ "The UN has reaffirmed it every year since 1949" ★ "Israel reads it as conditional on peace; Palestinians as a right" ★ "Israel's UN admission came with a pledge to honour UN resolutions"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: BOTH SIDES OVERSTATE IT".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH CLAIMS ARE FALSE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "194" with a navy small-caps label "the resolution both sides cite".
 
@@ -1267,7 +1267,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The State of Israel was bound to happen." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The book's network map links 863 people, groups and documents by 1,543 sourced ties" ★ "With the full record, the model gives a state on time in 1948 about 93% of the time" ★ "Remove Britain: about 32%. Remove the United States: about 29%" ★ "Remove all the money: 0%. Remove the Rothschild family: about 63%"
 
-VERDICT BAR across the full width under the columns: a rich amber-gold (#E0A21A) bar with navy heavy caps "VERDICT: LIKELY ONLY BECAUSE OF A FEW LOAD-BEARING TIES".
+VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT HUNG ON TWO EMPIRES".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "93% → 29%" with a navy small-caps label "the chance without the United States".
 
