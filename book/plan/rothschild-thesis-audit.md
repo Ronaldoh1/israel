@@ -38,6 +38,27 @@ The appendix of Volume II and The Case still carried figures from the map before
 
 Volume I (the street chapter on the Rothschild project) already gave 63% and 69%. No change was needed.
 
+## Widest reading: every branch, every kind of money (30 November 2026)
+
+Ron's clarification: count all Rothschild money of any type (gifts, investments, loans, bonds) across all branches, not one actor.
+
+- **The family test already covers every branch.** It removes 48 nodes: the Frankfurt, London, Paris, Vienna and Naples houses, the banks themselves (M A Rothschild, N M Rothschild & Sons, de Rothschild Frères, S M von Rothschild, C M Rothschild), and every family member on the map, Walter (the Balfour addressee), Edmond, James Armand, Natty, Lionel, Dorothy and Louis among them.
+- **Every Rothschild money tie on the map is 13 ties.** They are Edmond's colonies, PICA ($146 million in 1948 dollars), the JCA transfer, Hebrew University, Carmel wine, James Armand's stake in Rutenberg's electric company, and Louis von Rothschild's Keren Hayesod gift.
+- **Live results:**
+
+| Removed | On time | Ever | Years lost |
+|---|---|---|---|
+| All 13 Rothschild money ties only | 79% | 79% | 7 |
+| All branches, people and banks | 63% | 67% | 16 |
+| All branches plus every money tie and what it built | 66% | 69% | 14 |
+| All branches and money, plus the United States | 15% | 40% | 22 |
+| All branches and money, plus Britain | 16% | 35% | 36 |
+
+  The 63–66% spread is model noise from removing the same ties two ways.
+- **No Rothschild loan or bond to the movement is on the record before 1948.** The Jewish Colonial Trust raised £395,000 of an £8 million target, from more than 100,000 small shareholders (Jewish Virtual Library; Jewish Encyclopedia). The book already documents the family's refusal of Herzl. The 1927 Palestine Government loan (£4.475 million, guaranteed by the British Treasury) names no underwriter in JTA's report. Whether a Rothschild house underwrote it is unchecked.
+- **Rothschild loans to Britain (Suez 1875 and earlier state loans) are on the map but left out of the founding money**, because they went to the British state, not the project. Counting them as indirect fuel would require a documented link between a loan and British Zionist policy, and none was found. By 1915 Britain's large external war finance ran through J.P. Morgan: a $500 million Allied loan and about $3 billion of purchases (Wikipedia, J. P. Morgan Jr.). The Rothschild Archive records Natty advising Lloyd George on the currency in August 1914 and dying in 1915.
+- **Verdict unchanged.** Taken at its widest, the family is the largest single private factor on the map, worth about 30 points and about 15 years. The founding becomes unlikely only when the family is removed together with one of the two empires.
+
 ## Still open
 
 - **Six or nine channels.** The map's own explainer says it counts six things a state needed. Appendix One describes nine (the six plus people, legitimacy and land held), and the model computes nine. The card prompts of 29 November follow the explainer ("six"). The two should be reconciled in one place.
