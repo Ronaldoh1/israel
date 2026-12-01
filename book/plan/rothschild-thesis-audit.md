@@ -89,6 +89,25 @@ Only the top rows are documented. Each lower row adds an assumption that the con
 - **What is not on the map.** No documented direct Rothschild tie to the US government, Truman, the UN vote or the American fund drives. The France, Vatican, City of London and Exim links are co-mentions, not documented relationships.
 - **The 0% at two steps** removes a third of the map, both empires included. It measures the world, not the family.
 
+## Adopted and applied (v192, 30 November 2026)
+
+Ron adopted the thesis: "Without the Rothschild family's wealth and connections, across every branch, the founding of Israel would have come far later and far less surely; on the widest documented reading, it becomes unlikely."
+
+- **Volume II, Appendix One.** New section "The Thesis: Wealth and Connections" (rd7_thesis), placed after The Tests. It covers where the family stood (governments, banking on both sides of the Atlantic, the founding circle, the money), gives the test ladder, separates the documented from the assumed, and states what was checked and not found.
+- **Volume II, opening.** States the thesis and links to the section.
+- **Volume I, "The Rothschilds paid for Zionism".** "What the second volume found" now gives the ladder and the thesis. The verdict stays false: the movement was not the family's project.
+- **New sources:** book/research/thesis_audit.json (Weizmann, the Jewish Colonial Trust, the 1927 loan, J.P. Morgan, the Rothschild Archive, Creditanstalt).
+
+### Gaps found while applying it
+1. **Weak sources in rd2.** liquisearch, a Wikipedia mirror, was cited three times in rd2_addressee and s06; it now cites Wikipedia. Mental Floss was cited for Walter's bird sale; it is now removed, and the claim was already marked unconfirmed.
+2. **A wrong claim in rd2_addressee.** "In September 1915 he was made a scientific adviser to the Ministry of Munitions" was not supported. It now reads: Lloyd George, as Minister of Munitions, encouraged the acetone work, and Weizmann directed the Admiralty laboratories from 1916 to 1919.
+3. **A date conflict on Edmond's start.** Volume I says 1883 (Encyclopaedia Judaica); the map and Volume II say 1882 (Rishon's appeal). The thesis says "the early 1880s". One date should be chosen, with the reason.
+4. **Ties on the map with no source key.** Natty's 1902 letter to Herzl ("view with horror") and the 1855 Turkish loan carry no src. Both are left out of the thesis until sourced.
+5. **Ties on the map whose source key is missing from the citation data:** lse_opda (Creditanstalt; the book now cites Wikipedia), jvl_rutenberg and wiki_rutenberg2 (Rutenberg; not used in the thesis).
+6. **Calculations the map's Tests panel can't reproduce.** Co-mention ties (7%) and two steps out (0%) were run here only. They stay out of the books unless added to the map as tests.
+7. **Still unknown:** whether a Rothschild house underwrote the 1927 Palestine loan, and any documented Rothschild tie to American actors beyond Belmont.
+8. **The Case (cs2) does not carry the thesis yet.**
+
 ## Still open
 
 - **Six or nine channels.** The map's own explainer says it counts six things a state needed. Appendix One describes nine (the six plus people, legitimacy and land held), and the model computes nine. The card prompts of 29 November follow the explainer ("six"). The two should be reconciled in one place.
