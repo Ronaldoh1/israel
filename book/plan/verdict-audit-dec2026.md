@@ -1,0 +1,71 @@
+# Verdict audit: Volumes I and II (1 December 2026)
+
+Ron's instruction: no "half true" verdicts. Every verdict must be decisive and reached with all things considered: the whole record weighed, not split down the middle.
+
+## Volume I: 87 street claims
+
+Thirty-nine verdicts were rewritten to lead with a clear call. The supporting text that follows each verdict was kept, so every call still shows its reasons. Nothing in the record changed; only how the conclusion is stated.
+
+| Section | Was | Now |
+|---|---|---|
+| Abraham Accords | half true | false |
+| Accepted / rejected | first half accurate, second compressed | misleading |
+| Aid keeps Israel alive | false in peacetime; less clear in a long war | misleading |
+| Aid spent in the US | true, with limits | true, on terms no other country gets |
+| $60bn aid stolen | corruption documented; number not established | false as stated |
+| AIPAC buys Congress | depends | misleading |
+| Anti-Zionism is antisemitism | depends | false as a rule |
+| Apartheid | depends | supported by the weight of the legal record, though no court has ruled on the crime itself |
+| Army exists because of Hamas | false on the order of events; disputed… | false |
+| BDS | both slogans too simple | both slogans are false |
+| Beheaded babies | unsupported and walked back… | false as stated, and walked back |
+| Egypt's wall | true fact, false conclusion | false |
+| Epstein–Mossad | unsupported; question open | unsupported |
+| "Free Palestine" | false as a rule; true of some | false as a rule |
+| Greater Israel | overstated, with a kernel | false as a slogan; the ambition is on record |
+| Hamas is ISIS | false as identity; partly true… | false as an identity |
+| Human shields | first half supported; conclusion doesn't follow | misleading |
+| Indigenous / colonizers | half true, half false | false |
+| Iran the real enemy | half true | misleading |
+| Israel created Hamas | half true | false as worded (the documented fostering of its precursor stays in the text) |
+| Jerusalem capital | true in Israeli law… | false in international law; true only in Israeli law |
+| Netanyahu and Qatari money | true, with limits | true |
+| Never Again | both readings documented | false |
+| Israelis the new Nazis | false as an equation… | false as an equation |
+| 7 October sexual violence | long two-sided head | the denial is false; documented by UN bodies; full scale not yet established |
+| Organs | unsupported; a narrower scandal is real | false |
+| PA payments | true until 2025; disputed since | true for decades, through at least 2025; whether it ended since is disputed (status as of 1 Dec 2026) |
+| Pinkwashing | the rights are real; the argument is the dispute | misleading |
+| Right to defend | both halves have a basis | true, within the laws of war |
+| River to the sea | depends on who says it | false as a rule |
+| Rothschild project | false, with a kernel | false |
+| Schoolbooks | half true | misleading |
+| Stolen symbols | mostly false | false, apart from Rome's renaming of Judaea |
+| Tiny Israel 1948 | true only for the opening weeks | false for most of the war |
+| UN biased | half true | misleading |
+| UNRWA | first half false… | false about the agency; true of a small number of staff |
+| Warns civilians | true of earlier wars… | misleading as a description of the war since 2023 |
+| Gaza given back (earlier today) | half true | false: not Israel's to give, and control never ended |
+| Holocaust origin (earlier today) | half true | false as an account of where the state came from |
+| Only democracy (earlier today) | true for citizens… | misleading: military rule and the refused state are Israeli decisions |
+
+**PA payments, checked live.** The external audit (Alvarez & Marsal, June–July 2026) found the new needs-based system works as designed. It flagged about NIS 320 million in old-system payments made between February and December 2025, and its auditors lacked full access. The State Department said in April 2026 that the reform "has not been implemented," and Israel rejects it. Hence the dated "disputed" wording.
+
+## Volume II: told-vs-record boxes
+
+The 122 boxes were scanned for absolute language and checked against their book sections. Five were found to overstate, and all were fixed.
+
+- **Scofield (s05):** "substantially absent … manufactured" is now Darby (1830s), then the Bible conferences, then Scofield taking the reading into the mainstream, as the book section already says.
+- **Truman (s08):** "orchestrated by Clifford" is now "Clifford argued it in 1948-election terms, as his own 1991 memoir acknowledges."
+- **The warnings (s07j):** "most thoroughly documented … overridden by a political calculation" is now "the President's political advisers argued the other way, and the President set the warnings aside."
+- **King David (s07e4, v196):** "two decades later" is now 1977.
+- **AIPAC (s07g, v196):** "1963" is now Kenen's 1951 committee, separate from 1954, named AIPAC by 1959.
+
+The Volume I boxes were scanned the same way, and none needed changes.
+
+**Build note.** An apostrophe inserted into a single-quoted script string stopped the scene boxes rendering, and the first reprint came out short (594 and 948 pages). The apostrophe is now escaped, the bad cached PDFs were deleted, and the books reprinted at 672 and 1,218 pages with all figures.
+
+## Cards
+- **Both series:** no "half true" or amber verdicts. Every verdict bar now carries a small "ALL THINGS CONSIDERED" label.
+- **Volume I cards 15–30:** regenerated from the audited verdicts.
+- **Volume II card 14 (Scofield):** rewritten to match the corrected box.

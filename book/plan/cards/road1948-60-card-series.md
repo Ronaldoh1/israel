@@ -35,7 +35,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Nathan Rothschild raced the news of Waterloo to London and made the family fortune on British bonds." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The family's own archive finds nothing to show Nathan was first in London with the news" ★ "The archive judges any gain "very considerably less than a million pounds" ★ "The tale began in an 1846 pamphlet signed "Satan," written to stir hostility toward Jews" ★ "The real record: a £5 million loan for Prussia (1818) and £4 million for the Suez shares (1875)"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A LEGEND FROM AN 1846 PAMPHLET".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A LEGEND FROM AN 1846 PAMPHLET".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "£4 MILLION" with a navy small-caps label "advanced for Britain's Suez shares, 1875".
 
@@ -57,7 +57,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The City of London is a sovereign city-state; even the monarch must ask the Lord Mayor's permission to enter." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "It is a local authority with privileges older than Magna Carta — not a sovereign state" ★ "Businesses vote in its elections: about 32,000 business votes to 9,000 residents (2013)" ★ "Its Remembrancer sits in the House of Commons, the only non-member allowed on the floor" ★ "The Temple Bar ceremony is a courtesy custom, not a legal requirement"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BUT IT IS A REAL ANOMALY".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BUT IT IS A REAL ANOMALY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "32,000" with a navy small-caps label "business votes in City elections, 2013".
 
@@ -79,7 +79,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The City of London, Vatican City and Washington DC are three city-states that secretly govern finance, religion and the military." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The City: a local authority with medieval privileges, not a state" ★ "Vatican City: sovereign only since the 1929 Lateran Treaty with Mussolini's Italy" ★ "Washington DC: governed by Congress; residents got local government only in 1973 and still have no vote in Congress" ★ "No treaty, charter or shared body ties the three together"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THREE SEPARATE ANOMALIES, NO EMPIRE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THREE SEPARATE ANOMALIES, NO EMPIRE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "0" with a navy small-caps label "documented links between the three".
 
@@ -101,7 +101,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Christian support for a Jewish state arose after 1948, as a reaction to the Holocaust." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1839: Lord Shaftesbury pressed Britain to sponsor Jewish settlement in Palestine" ★ "1840: Foreign Secretary Palmerston asked the Ottomans to encourage it" ★ "1891: the Blackstone Memorial, signed by 400+ Americans incl. Rockefeller and J. P. Morgan" ★ "A Christian political base for a Jewish state existed before most Jews supported one"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT CAME 100 YEARS EARLIER".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT CAME 100 YEARS EARLIER".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1839" with a navy small-caps label "first British push for Jewish restoration".
 
@@ -123,7 +123,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Jewish purchasers bought empty or unused land in Palestine from willing local owners." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Ottoman Land Code of 1858 made land titles registered — and sellable" ★ "Many farmers did not register; deeds went to village heads, merchants and absentee families" ★ "The largest sale: the Sursock family of Beirut's land in the Jezreel Valley, 1920s" ★ "The land was farmed; its tenants were evicted, with compensation set by the buyer"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — FARMED LAND, SOLD OVER THE FARMERS' HEADS".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — FARMED LAND, SOLD OVER THE FARMERS' HEADS".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1858" with a navy small-caps label "the land law that made deeds sellable".
 
@@ -145,7 +145,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Zionism sprang fully formed from Herzl's mind in 1896." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1840s–1862: rabbis Alkalai and Kalischer urged settling the land as a step to redemption" ★ "1862: Moses Hess, Rome and Jerusalem; 1882: Pinsker, Auto-Emancipation" ★ "1882–84: the BILU pioneers and the Lovers of Zion societies" ★ "1890: Nathan Birnbaum coined the word "Zionism"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — HE ORGANIZED IT, HE DID NOT INVENT IT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — HE ORGANIZED IT, HE DID NOT INVENT IT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1890" with a navy small-caps label "the word "Zionism" is coined".
 
@@ -167,7 +167,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Rothschilds funded Zionism from the beginning; Herzl's movement was their project." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "From 1882 Edmond de Rothschild funded about thirty colonies, incl. Rishon LeZion and Zikhron Ya'akov" ★ "July 1896: he turned Herzl's political plan down" ★ "Herzl's diary: he had to "salvage everything" from "Rothschild's negative attitude" ★ "The Basel Congress of 1897 met without him"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — COLONIES YES, HERZL'S MOVEMENT NO".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — COLONIES YES, HERZL'S MOVEMENT NO".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "~30" with a navy small-caps label "colonies Edmond funded before 1897".
 
@@ -189,7 +189,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Zionist movement created the international power structures that later supported Israel." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "When Basel met in 1897, the City of London, the Rothschild houses and the colonies already existed" ★ "A Protestant lobby had wanted a Jewish Palestine for sixty years" ★ "The Vatican would refuse Herzl in 1904 and oppose statehood in 1948" ★ "Zionism did not build the board — it entered a game already set"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE REVERSE IS DOCUMENTED".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE REVERSE IS DOCUMENTED".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1897" with a navy small-caps label "the movement enters an existing board".
 
@@ -211,7 +211,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "All Jews embraced Zionism from the start." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "American Reform Judaism had rejected Jewish nationhood in 1885" ★ "The Jewish Labor Bund was founded the same season, in 1897, against emigration" ★ "Ahad Ha'am argued for a cultural centre, not a state" ★ "Orthodox rabbis opposed it as forcing God's hand"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CONTESTED FROM DAY ONE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CONTESTED FROM DAY ONE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "4" with a navy small-caps label "Jewish camps opposed or contesting it in 1897".
 
@@ -233,7 +233,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Zionism was funded by a handful of wealthy patrons like Rothschild." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1899: the Jewish Colonial Trust — a bank chartered in London" ★ "Built on £1 shares, payable in instalments, for ordinary people" ★ "Over 100,000 applied for shares; it raised far less than its £2 million target" ★ "The model ran for fifty years: the JNF blue box, then the Keren Hayesod"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WAS BUILT ON SMALL MONEY".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WAS BUILT ON SMALL MONEY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "£1" with a navy small-caps label "the price of one share".
 
@@ -255,7 +255,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Zionist land purchases before 1948 were sporadic and small-scale." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Jewish National Fund bought land to hold forever, never to resell" ★ "200 dunams in 1903; 22,363 in 1920; 516,000 in 1940" ★ "About 936,000 dunams by 1947–48 — over half of all Jewish-held land" ★ "Still, all Jewish holdings were only about 7% of the country"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 47-YEAR LAND MACHINE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 47-YEAR LAND MACHINE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "936,000" with a navy small-caps label "dunams held by the JNF, 1947–48".
 
@@ -277,7 +277,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "There was never a real alternative to Palestine; Uganda was a footnote." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1903: Britain offered land in East Africa; the Congress voted 295–178 to study it" ★ "The Russian delegates walked out" ★ "1905: the Seventh Congress rejected it, and a faction split away" ★ "That faction searched the world for other land, and failed"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WAS VOTED ON TWICE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WAS VOTED ON TWICE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "295–178" with a navy small-caps label "the 1903 vote to study East Africa".
 
@@ -297,13 +297,13 @@ TOP BAND (navy, upper fifth of the card): on the left, a small photoreal hardcov
 
 HEADLINE on the parchment just under the navy band: huge heavy condensed sans (Montserrat Black) in deep navy with a thin gold-foil edge: "PLAIN SCRIPTURE"
 
-TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Christian support for Israel comes from ancient scripture read plainly." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The modern framing arrived with one book: the Scofield Reference Bible, 1909" ★ "Oxford University Press published its dispensationalist notes" ★ "Before Scofield, this reading was largely absent from Protestant teaching" ★ "It built the political base of American Christian Zionism"
+TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Christian support for Israel comes from ancient scripture read plainly." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The verses are ancient; the reading that ties them to a modern Jewish state is not" ★ "It came from John Nelson Darby in the 1830s and spread in America through Bible conferences" ★ "1909: the Scofield Reference Bible printed it under the text, published by Oxford University Press" ★ "Scofield carried it into the evangelical mainstream — the base of American Christian Zionism"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 1909 PUBLISHING EVENT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A MODERN READING, MAINSTREAMED IN 1909".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1909" with a navy small-caps label "the Scofield Reference Bible".
 
-SOURCE LINE in small crimson text: "Sources in the book: Scofield Reference Bible · histories of dispensationalism"
+SOURCE LINE in small crimson text: "Sources in the book: Scofield Reference Bible · Darby · Niagara Bible Conference 1878"
 
 CTA BLOCK, bottom quarter, on a navy panel, in this order: (1) a full-width crimson bar with white heavy caps "READ THE RECORD — FREE PDF DOWNLOAD"; (2) the hero URL "www.1948scam.com" in thick gold-foil letters with metallic shine on a navy pill with a glowing gold outline — the second-largest text on the card; (3) a small white line "Every chapter downloadable as a PDF · every claim linked to its source"; (4) two social pills side by side, white text on royal-blue pills with gold edges: TikTok "@chosenron13" and Instagram "@chosen.ron13".
 
@@ -321,7 +321,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The British government sold Palestinian land to outside Zionist buyers." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Sales were private: buying companies paid mostly absentee owners" ★ "The largest seller was a Lebanese Christian family, not the British state" ★ "Britain passed five tenant-protection laws (1920–40); loopholes defeated them all" ★ "1938: Britain gave Zionist officials access to Arab land records"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BRITAIN REGULATED THE SALES AND OPENED THE RECORDS".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BRITAIN REGULATED THE SALES AND OPENED THE RECORDS".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "5" with a navy small-caps label "tenant-protection laws that failed".
 
@@ -343,7 +343,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "American support for Zionism only became organized after 1948, or after the Holocaust." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1912: Hadassah, a national women's fundraising body" ★ "A Supreme Court Justice, Louis Brandeis, led — with access to President Wilson" ★ "1918: the Zionist Organization of America formed, with 147,000+ members" ★ "All thirty years before statehood"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ORGANIZED BY 1918".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ORGANIZED BY 1918".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "147,000" with a navy small-caps label "ZOA members by 1918".
 
@@ -365,7 +365,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Federal Reserve was founded by, or to serve, the same network that funded Zionism." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Paul Warburg's work on the Federal Reserve is real" ★ "No primary source ties it to Zionist money or planning" ★ "His brother Felix and father-in-law Jacob Schiff opposed Zionism at the time" ★ "The claim traces to a 1950s tract by Eustace Mullins"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — COINCIDENCE, NOT CONNECTION".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — COINCIDENCE, NOT CONNECTION".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "0" with a navy small-caps label "documents linking the Fed to Zionism".
 
@@ -387,7 +387,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Balfour Declaration was a moral gesture toward the Jewish people." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Britain made three conflicting promises: to the Arabs (1915), to France (1916), to the Zionists (1917)" ★ "Strategists valued Palestine as a buffer for the Suez Canal" ★ "Edwin Montagu, the only Jewish Cabinet member, opposed it" ★ "It was addressed to Walter Rothschild, after months of drafting with Zionist leaders"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IMPERIAL STRATEGY FIRST".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IMPERIAL STRATEGY FIRST".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "3" with a navy small-caps label "promises Britain made for one land".
 
@@ -409,7 +409,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "At the peace conference the Arabs agreed to a Jewish homeland, and the powers followed the inhabitants' wishes." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Faisal signed with Weizmann in 1919 — but added a condition in Arabic: Arab independence first" ★ "The Zionist Organization submitted it without the condition; the condition failed" ★ "The US King–Crane Commission got 1,875 petitions, 72% against the Zionist plan" ★ "Its report was shelved and not published until 1922"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A CONDITIONAL SIGNATURE, A BURIED REPORT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A CONDITIONAL SIGNATURE, A BURIED REPORT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "72%" with a navy small-caps label "petitions against the plan, 1919".
 
@@ -431,7 +431,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Balfour Declaration was a lawful grant by the rightful authority over Palestine." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "On 2 November 1917 Palestine was still Ottoman; Britain took Jerusalem on 9 December" ★ "It was a policy letter with no legal force over land Britain did not govern" ★ "Force came later: San Remo (1920) and the League of Nations Mandate (1922)" ★ "Balfour wrote in 1919 that Britain would not even consult the inhabitants"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — LAW CAME AFTER, FROM THE VICTORS".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — LAW CAME AFTER, FROM THE VICTORS".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "2 NOV 1917" with a navy small-caps label "Palestine still under Ottoman rule".
 
@@ -453,7 +453,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Balfour promise held steady from 1917 until Britain reversed it in 1939." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1922: the Churchill White Paper narrowed the promise within five years" ★ "Transjordan was cut out — roughly three-quarters of the Mandate area" ★ "Still, the Jewish population grew from about 80,000 to 380,000 by 1936" ★ "1939 was the second reversal, not the first"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — FIRST NARROWED IN 1922".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — FIRST NARROWED IN 1922".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "~3/4" with a navy small-caps label "of the Mandate cut out as Transjordan".
 
@@ -475,7 +475,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Palestine was empty desert until Jewish pioneers made it bloom." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1922: the census counted 757,182 people" ★ "The Mandate issued about 70,000 Palestinian passports" ★ "The Palestine pound circulated from 1927, alongside its own stamps" ★ "It was a governed, named country for 26 years"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A COUNTED, GOVERNED COUNTRY".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A COUNTED, GOVERNED COUNTRY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "757,182" with a navy small-caps label "people counted, 1922 census".
 
@@ -497,7 +497,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "US government support for a Jewish homeland began with Truman's recognition in 1948." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1922: the Lodge–Fish resolution endorsed the Balfour Declaration" ★ "It passed over objections from the State Department and The New York Times" ★ "President Harding signed it on 21 September 1922" ★ "It was lobbied for by American Zionist leaders"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CONGRESS ENDORSED IT IN 1922".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CONGRESS ENDORSED IT IN 1922".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1922" with a navy small-caps label "Congress endorses Balfour".
 
@@ -519,7 +519,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Labor Zionism was a socialist movement committed to class solidarity across national lines." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1920: the Histadrut — the General Federation of Hebrew Workers — open to Jews only" ★ "It campaigned for "Hebrew labor": Jewish employers hiring only Jews" ★ "It built a state-in-waiting: a bank, a builder, a health fund" ★ "Arab workers could join as full members only in 1959"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A NATIONAL PROJECT FIRST".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A NATIONAL PROJECT FIRST".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1959" with a navy small-caps label "Arab workers admitted as full members".
 
@@ -541,7 +541,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Mandate development was neutral modernization that benefited everyone." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1921: Rutenberg got a 70-year electricity monopoly for the Jaffa district" ★ "Churchill and High Commissioner Samuel backed him; the Lords voted against" ★ "The Mandate itself let the Jewish Agency build public works" ★ "The irrigation rights he won ended up serving only Jewish settlers"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE GRID FOLLOWED THE PROJECT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE GRID FOLLOWED THE PROJECT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "70 YEARS" with a navy small-caps label "the electricity monopoly granted in 1921".
 
@@ -563,7 +563,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Either "a land without a people" — or "Palestinians owned 94% of the land." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1931: Jews 17%, Muslims 73%, Christians 9% — the land was full" ★ "376,415 Jewish immigrants arrived 1920–46" ★ "Partition gave the Jewish state about 56% when Jews owned under 7%" ★ "The 94% figure counts state and public land as Arab-owned"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH SLOGANS ARE FALSE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH SLOGANS ARE FALSE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "56% vs 7%" with a navy small-caps label "land allotted vs land owned, 1947".
 
@@ -585,7 +585,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Jewish opposition to Zionism before 1948 was marginal, peaceful, and faded on its own." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Jacob de Haan spoke for Jerusalem's old Orthodox community against the Zionist Organization" ★ "He met Arab leaders and planned to lobby London with an anti-Zionist delegation" ★ "30 June 1924: he was shot dead leaving a synagogue" ★ "In 1985 Avraham Tehomi said he did it on Haganah orders"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ITS SPOKESMAN WAS KILLED".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ITS SPOKESMAN WAS KILLED".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1924" with a navy small-caps label "the first political assassination in the community".
 
@@ -607,7 +607,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Arab-Jewish violence in Mandate Palestine began with the organized Arab Revolt of 1936." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "August 1929: violence over the Western Wall spread from Jerusalem to Hebron and Safed" ★ "In Hebron, 67 Jews were killed, eight of them American yeshiva students" ★ "Hebron's ancient Jewish community was gone for nearly four decades" ★ "It made the political name of the Mufti, Hajj Amin al-Husseini"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A TURNING POINT IN 1929".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A TURNING POINT IN 1929".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "67" with a navy small-caps label "Jews killed in Hebron, August 1929".
 
@@ -629,7 +629,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Zionist movement and Nazi Germany were pure adversaries from 1933." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "25 Aug 1933: the Haavara transfer agreement with the Reich Economics Ministry" ★ "Emigrants' assets bought German goods shipped to Palestine" ★ "About 60,000 German Jews reached Palestine through it; it broke the anti-Nazi boycott" ★ "Jabotinsky and Rabbi Stephen Wise opposed it; the 1935 Congress kept it"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A DOCUMENTED DEAL, FIERCELY OPPOSED".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A DOCUMENTED DEAL, FIERCELY OPPOSED".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "60,000" with a navy small-caps label "German Jews who reached Palestine via Haavara".
 
@@ -651,7 +651,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Haganah was the only Jewish force, acting under one political direction." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Three forces operated at once: Haganah, Irgun and Lehi" ★ "1944–45: the Haganah moved against the other two in the "Hunting Season" ★ "Only on 26 May 1948 were they ordered merged into one army" ★ "The merger was not peaceful"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THREE RIVAL FORCES".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THREE RIVAL FORCES".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "3" with a navy small-caps label "armed organizations before 1948".
 
@@ -673,7 +673,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The idea of removing Arabs from a Jewish state began with Israeli extremists after 1948." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1937: Britain's Peel Commission recommended moving about 225,000 Arabs out" ★ "It said the exchange should be compulsory "in the last resort" ★ "Ben-Gurion's letters and diary discussed compulsory transfer" ★ "The 1937 Zionist Congress did not reject the clause"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IN WRITING BY 1937".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IN WRITING BY 1937".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "225,000" with a navy small-caps label "Arabs Peel proposed to move, 1937".
 
@@ -695,7 +695,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The world did what it could for Jewish refugees before the Holocaust." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Évian, July 1938: 32 countries expressed sympathy and declined" ★ "Britain: "not a country of immigration"; the US offered only its existing quota" ★ "Palestine was kept off the agenda at Britain's insistence" ★ "Only the Dominican Republic offered to take many"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE DOORS CLOSED".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE DOORS CLOSED".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "32" with a navy small-caps label "countries at Évian that said no".
 
@@ -717,7 +717,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The Jewish fighting force of 1948 was self-made, built in defiance of Britain." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1938: British officer Orde Wingate trained Haganah men in "Special Night Squads" ★ "Moshe Dayan and Yigal Allon served in them" ★ "1941: Britain helped form the Palmach" ★ "1944: the British Army formed a Jewish Brigade"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BRITAIN HELPED TRAIN IT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — BRITAIN HELPED TRAIN IT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1938" with a navy small-caps label "Wingate's Night Squads begin".
 
@@ -739,7 +739,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Every Zionist faction stood with the Allies against Nazism and opposed terrorism." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "A document of 11 Jan 1941 records Lehi offering to fight on Germany's side for a Jewish state" ★ "No German reply is on record" ★ "6 Nov 1944: Lehi assassinated Britain's Lord Moyne in Cairo" ★ "The mainstream leadership denounced Lehi and Irgun as "traitors"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ONE FACTION MADE THE OFFER".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ONE FACTION MADE THE OFFER".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1941" with a navy small-caps label "Lehi's offer to Germany".
 
@@ -761,7 +761,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The US government never noticed or questioned foreign-directed Zionist operations at home." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1938: Congress passed the Foreign Agents Registration Act" ★ "1944: Peter Bergson's Irgun-linked committee registered; the FBI watched it" ★ "1962: the Justice Department ordered the American Zionist Council to register" ★ "It had received $5.1 million from the Jewish Agency"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WATCHED, UNEVENLY".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT WATCHED, UNEVENLY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$5.1M" with a navy small-caps label "Jewish Agency money to the AZC, 1955–62".
 
@@ -783,7 +783,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Israel's founding was the gradual fulfilment of Balfour's 1917 promise." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Balfour promised a "national home," not a state — deliberately vague" ★ "The vagueness held for 25 years" ★ "May 1942: the Biltmore Program in New York first demanded a "Jewish Commonwealth" ★ "It answered Britain's 1939 White Paper limiting immigration"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE STATE GOAL CAME IN 1942".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE STATE GOAL CAME IN 1942".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1942" with a navy small-caps label "first official demand for a state".
 
@@ -805,7 +805,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "American political support for Israel developed organically after 1948." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1943: the American Zionist Emergency Council, led by Rabbis Silver and Wise" ★ "A public-pressure lobbying machine with local committees in many cities" ★ "1944: Palestine entered both parties' platforms" ★ "It ran through to independence"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A LOBBY BUILT IT FROM 1943".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A LOBBY BUILT IT FROM 1943".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1944" with a navy small-caps label "both party platforms back the goal".
 
@@ -827,7 +827,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "US support for Israel's creation was consistent and unbroken from Roosevelt to Truman." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "14 Feb 1945: Roosevelt met Saudi King Ibn Saud aboard the USS Quincy" ★ "He promised no action on Palestine without consulting the Arabs" ★ "A letter of 5 April 1945 put it in writing" ★ "Roosevelt died a week later; the promise was not kept"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A WRITTEN PROMISE WAS BROKEN".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A WRITTEN PROMISE WAS BROKEN".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "5 APRIL 1945" with a navy small-caps label "Roosevelt's written assurance".
 
@@ -849,7 +849,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Truman recognized Israel out of moral conviction." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Clark Clifford advised him in domestic-political terms — he said so in his 1991 memoir" ★ "Secretary of State George Marshall opposed recognition" ★ "Truman's old business partner Eddie Jacobson won Weizmann a key meeting" ★ "Recognition came eleven minutes after the declaration"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: MISLEADING — THE 1948 ELECTION WEIGHED HEAVILY".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: MISLEADING — THE 1948 ELECTION WEIGHED HEAVILY".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "11 MINUTES" with a navy small-caps label "from declaration to US recognition".
 
@@ -871,7 +871,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The weapons for Israel's founding war arrived only after May 1948." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "July 1945: Ben-Gurion met US businessmen in Rudolf Sonneborn's Manhattan apartment" ★ "The Sonneborn Institute and "Materials for Palestine" followed" ★ "A transatlantic supply network, nearly three years before independence" ★ "Kept apart from the Jewish Agency because the exports were illegal under US law"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE NETWORK STARTED IN 1945".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE NETWORK STARTED IN 1945".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1945" with a navy small-caps label "the secret Sonneborn meeting".
 
@@ -893,7 +893,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The King David Hotel bombing was a minor incident without lasting significance." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Irgun bombed the British administrative wing of the hotel" ★ "It killed 91 people" ★ "The Irgun's commander, Menachem Begin, became prime minister in 1977" ★ "It hardened British resolve to leave Palestine"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — 91 DEAD, A TURNING POINT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — 91 DEAD, A TURNING POINT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "91" with a navy small-caps label "killed at the King David Hotel".
 
@@ -915,7 +915,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Israel was created by American support, with the Soviet bloc hostile from the start." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "May 1947: the Soviet envoy Gromyko backed partition at the UN" ★ "The Soviet bloc voted yes in November 1947" ★ "17 May 1948: the USSR gave the first full (de jure) recognition" ★ "Czechoslovakia, a Soviet ally, supplied the arms"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — MOSCOW SAID YES FIRST".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — MOSCOW SAID YES FIRST".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "17 MAY 1948" with a navy small-caps label "first de jure recognition: the USSR".
 
@@ -937,7 +937,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "UNSCOP heard both sides equally before its neutral recommendation." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The 11-nation committee was boycotted by the Palestinian Arab leadership" ★ "It heard testimony almost only from the Zionist side" ★ "Ben-Gurion told it a Jewish state was the only acceptable outcome" ★ "Its September 1947 report became the basis of the partition vote"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — AN EMPTY CHAIR".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — AN EMPTY CHAIR".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "11" with a navy small-caps label "nations on the committee".
 
@@ -959,7 +959,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The strategic costs of partition weren't understood until much later." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "22 Sept 1947: the State Department's Middle East chief called partition "not workable" ★ "Eighteen days later the Joint Chiefs warned the same" ★ "The Defense Secretary argued it publicly; the oil company lobbied the White House" ★ "The warnings were written, dated, read to the President — and set aside"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — WARNED IN WRITING".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — WARNED IN WRITING".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "18 DAYS" with a navy small-caps label "between two written warnings".
 
@@ -981,7 +981,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "No one in America questioned the lobbying for a foreign state before AIPAC." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1942: the American Council for Judaism — Judaism is a religion, not a nationality" ★ "1944: the American Jewish Committee proposed a trusteeship instead" ★ "1948: Kermit Roosevelt Jr. published "A Lesson in Pressure Politics" ★ "The objections were made, published — and outweighed"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THEY OBJECTED, AND LOST".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THEY OBJECTED, AND LOST".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1942" with a navy small-caps label "the American Council for Judaism".
 
@@ -1003,7 +1003,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The UN peacefully and democratically created Israel by international consensus." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "It needed two-thirds; the vote was postponed three days" ★ "Haiti, Liberia and the Philippines moved to yes during the pause" ★ "The country's Arab majority had no vote in the room" ★ "It passed 33–13 with 10 abstentions"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A CONTESTED COUNT UNDER PRESSURE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A CONTESTED COUNT UNDER PRESSURE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "33–13" with a navy small-caps label "the partition vote, 29 Nov 1947".
 
@@ -1025,7 +1025,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The new state was built and defended primarily on its own resources." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Agency's treasurer failed to raise $7 million in the US" ★ "Golda Meyerson (Meir) toured instead; Chicago's federation took a $5 million loan for her" ★ "She came back on 19 March 1948 with a reported $50 million" ★ "Ben-Gurion: "the money which made the state possible"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — AMERICAN DONORS PAID".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — AMERICAN DONORS PAID".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$50 MILLION" with a navy small-caps label "raised by Golda Meir in ten weeks".
 
@@ -1047,7 +1047,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The United States armed Israel from its founding." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The US kept an arms embargo in 1948" ★ "The first Czech contract was signed 14 January 1948, before the state existed" ★ "About 25 fighter planes and 35,000 rifles came from Czechoslovakia" ★ "Ben-Gurion: "Czechoslovak arms saved the State of Israel"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE SOVIET BLOC DID".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE SOVIET BLOC DID".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$14.5M" with a navy small-caps label "Czech arms receipts, 1948".
 
@@ -1069,7 +1069,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Palestinians left in 1948 voluntarily, before any Jewish forces acted." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "10 March 1948: the Haganah issued Plan Dalet" ★ "Its text: where villages resisted, destroy them and expel the population" ★ "The document itself is not disputed" ★ "Historians dispute its intent: master plan (Khalidi, Pappé) or military plan (Morris)"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE PLAN'S TEXT IS ON RECORD".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE PLAN'S TEXT IS ON RECORD".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "10 MARCH 1948" with a navy small-caps label "Plan Dalet issued".
 
@@ -1091,7 +1091,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Congress voted to recognize Israel." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Recognition is the President's power alone (Constitution, Article II)" ★ "The Supreme Court confirmed it in Zivotofsky v. Kerry (2015)" ★ "Truman recognized Israel eleven minutes after its declaration" ★ "Against the written advice of State, the Joint Chiefs, Defense and the CIA"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ONE MAN, ELEVEN MINUTES".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — ONE MAN, ELEVEN MINUTES".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "11 MINUTES" with a navy small-caps label "declaration to recognition".
 
@@ -1113,7 +1113,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Truman's support was conviction and politics — no case of money changing a specific decision." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Historian John Judis documents a case in mid-1948" ★ "Truman wanted Israel to stop taking land beyond the partition lines" ★ "His broke campaign needed $100,000 from Abraham Feinberg and Ed Kaufmann" ★ "He backed away from pressing the point"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A HISTORIAN DOCUMENTS A CASE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A HISTORIAN DOCUMENTS A CASE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$100,000" with a navy small-caps label "for Truman's 1948 whistle-stop tour".
 
@@ -1135,7 +1135,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Palestinians who stayed in Israel in 1948 kept their homes and land as full citizens." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The Absentees' Property Law of March 1950 handed "absentee" property to a state custodian" ★ "It covered Arabs who had only moved between villages inside Israel" ★ "About 200,000 "present absentees" — citizens who voted, but could not reclaim homes" ★ "Military rule over Arab citizens lasted until 1966"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CITIZENS DECLARED "ABSENT".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — CITIZENS DECLARED "ABSENT".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "200,000" with a navy small-caps label "present absentees" (2001 estimate)".
 
@@ -1157,7 +1157,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Either "international law guarantees every refugee's descendant a return" or "the resolution means nothing." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Resolution 194 (11 Dec 1948): refugees "should be permitted" to return, or be compensated" ★ "The UN has reaffirmed it every year since 1949" ★ "Israel reads it as conditional on peace; Palestinians as a right" ★ "Israel's UN admission came with a pledge to honour UN resolutions"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH CLAIMS ARE FALSE".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: BOTH CLAIMS ARE FALSE".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "194" with a navy small-caps label "the resolution both sides cite".
 
@@ -1179,7 +1179,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Israel's founding generation treated all Jewish immigrants equally." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1948–54: families, mostly Yemenite, say babies were taken from camps and clinics" ★ "They were told the children had died, with no bodies or certificates" ★ "Three inquiries said most died of disease" ★ "Feb 2021: the government set aside NIS 162 million and said it "regrets" the events"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE STATE EXPRESSED "REGRET".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — THE STATE EXPRESSED "REGRET".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "NIS 162M" with a navy small-caps label "compensation approved, 2021".
 
@@ -1201,7 +1201,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "AIPAC emerged suddenly in the 1950s with no earlier institutional history." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1943: the American Zionist Emergency Council; renamed American Zionist Council in 1949" ★ "1951: I. L. Kenen set up a lobbying committee inside it" ★ "It became a separate lobby in 1954 and took the name AIPAC by 1959" ★ "1962: the Justice Department ordered the AZC to register as a foreign agent"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A DIRECT LINE FROM 1943".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A DIRECT LINE FROM 1943".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "1943" with a navy small-caps label "the lobby's first ancestor".
 
@@ -1223,7 +1223,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The pre-state movement ran on a few wealthy patrons — or on secret government money." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Keren Hayesod raised $20.1 million in 1921–29; $11 million from the US" ★ "The United Jewish Appeal raised over $124 million in 1939–45" ★ "1948: $150 million from more than a million donors in 4,950 communities" ★ "Mass private giving, increasingly American"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — MASS PRIVATE GIVING".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — MASS PRIVATE GIVING".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "$150 MILLION" with a navy small-caps label "UJA campaign, 1948".
 
@@ -1245,7 +1245,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Israel's creation was a sudden response to the Holocaust and a postwar UN decision." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "1897 Basel · 1899 the bank · 1901 the land fund · 1917 Balfour" ★ "1920 Keren Hayesod · 1922 the Mandate and Congress's endorsement" ★ "1942 Biltmore · 1943 the lobby · 1945 the arms network" ★ "1948: Golda's $50 million, Czech arms — and a state"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 51-YEAR BUILD".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — A 51-YEAR BUILD".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "51 YEARS" with a navy small-caps label "from Basel to the state".
 
@@ -1267,7 +1267,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "The State of Israel was bound to happen." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "The book's network map links 863 people, groups and documents by 1,543 sourced ties" ★ "With the full record, the model gives a state on time in 1948 about 93% of the time" ★ "Remove Britain: about 32%. Remove the United States: about 29%" ★ "Remove all the money: 0%. Remove the Rothschild family: about 63%"
 
-VERDICT BAR across the full width under the columns: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT HUNG ON TWO EMPIRES".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a crimson (#A0182E) bar with white heavy caps "VERDICT: FALSE — IT HUNG ON TWO EMPIRES".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "93% → 29%" with a navy small-caps label "the chance without the United States".
 
@@ -1289,7 +1289,7 @@ HEADLINE on the parchment just under the navy band: huge heavy condensed sans (M
 
 TWO COLUMNS on the parchment, each in a cream panel with a thin gold border and a soft shadow. LEFT column (about 40% width): a crimson header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large navy italic serif inside oversized gold quotation marks: "Either "the Rothschilds made Israel" — or "they had nothing to do with it." RIGHT column (about 60% width): a navy header bar with gold heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in navy, each led by a small gold star: ★ "Edmond's money came first: the colonies from 1882, when almost no one else paid" ★ "Remove every Rothschild money tie: about 79%. The whole family: about 63%" ★ "Add the governments, banks and institutions tied to them: about 27%" ★ "Add everyone tied to them: about 12% — the largest private factor, not the only one"
 
-VERDICT BAR across the full width under the columns: a royal-blue (#1E4FD8) bar with white heavy caps "VERDICT: THE IGNITION, NOT THE FUEL TANK".
+VERDICT BAR across the full width under the columns, with a small crimson small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a royal-blue (#1E4FD8) bar with white heavy caps "VERDICT: THE IGNITION, NOT THE FUEL TANK".
 
 ANCHOR STAT just below the verdict bar: a giant gold-foil number "63% → 12%" with a navy small-caps label "the family, then its whole network".
 
