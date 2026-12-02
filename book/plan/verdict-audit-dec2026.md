@@ -81,3 +81,9 @@ Volume II already carries the book in full (its own section in From the Land); i
 - **Thousands of years of war:** Khalidi's six 'declarations of war' from 1917, labelled as his reading, with Anderson and Morris on the book.
 - **Why Britain came:** Balfour's 1919 memo ('not even go through the form of consulting'), King–Crane's 50,000 soldiers, the Mandate's articles with 'Arab' and 'Palestinian' absent, and the 1922 'eventual Jewish state' dinner.
 - **Land without a people:** Yusuf Diya al-Khalidi's 1899 letter, Herzl's reply, the 1895 diary and the 1901 land-company charter.
+
+## Standing frame (2 Dec 2026, Ron's position)
+
+- 'Antisemitism' was coined in Germany (1879) for hatred of Germany's Jews, a European community speaking German and Yiddish; it was never about the Semitic-speaking Jews of Palestine. Applied to criticism of a state, it works as a shield. (Volume I, 'A misnomer turned into a shield'; card 26.)
+- The Rothschilds were a European family: Ashkenazi Jews of Frankfurt, German-speaking, power built in European banking and governments; not from the land; ancestry does not settle identity. (Volume I Rothschild section and Volume II Appendix One, 'A European family'.)
+- Verdicts are definitive and reached all things considered.
