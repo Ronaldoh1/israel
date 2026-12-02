@@ -72,3 +72,10 @@ The Volume I boxes were scanned the same way, and none needed changes.
 - **Volume I card 17 (AIPAC):** rewritten. Verdict now FALSE — NOT AN ORDINARY LOBBY; bullets cover pre-2021 pro-Israel PAC money ($71.3M, 1990–2020), the foundation's trips (about half the 2024 House since 2012), earmarking ($1M+ to Jeffries) and the super PAC.
 - **Volume I card 19 (Khazars):** rewritten. Verdict now FALSE — THE CONVERSION IS ON RECORD; THE KHAZAR DESCENT IS NOT. Book section adds where Khazaria was and its fall (Sviatoslav, 965–969), the documented west-to-east route (Speyer 1084, Kalisz 1264), Stampfer's doubt about the conversion, Erfurt DNA (Cell 2022) and Khazar-grave DNA (2023). The Semitic section adds the line of Shem read from Genesis (labelled as a reading) and where the name Ashkenaz comes from (Genesis 10:3, Japheth's line; applied to Germany by medieval rabbis).
 - **Volume II card 14 (Scofield):** rewritten to match the corrected box.
+
+## Khalidi's The Hundred Years' War on Palestine, added to Volume I
+
+Volume II already carries the book in full (its own section in From the Land); it was left as is. Volume I gained three passages, sourced to the book and its reception:
+- **Thousands of years of war:** Khalidi's six 'declarations of war' from 1917, labelled as his reading, with Anderson and Morris on the book.
+- **Why Britain came:** Balfour's 1919 memo ('not even go through the form of consulting'), King–Crane's 50,000 soldiers, the Mandate's articles with 'Arab' and 'Palestinian' absent, and the 1922 'eventual Jewish state' dinner.
+- **Land without a people:** Yusuf Diya al-Khalidi's 1899 letter, Herzl's reply, the 1895 diary and the 1901 land-company charter.
