@@ -11,7 +11,7 @@ Thirty-nine verdicts were rewritten to lead with a clear call. The supporting te
 | Abraham Accords | half true | false |
 | Accepted / rejected | first half accurate, second compressed | misleading |
 | Aid keeps Israel alive | false in peacetime; less clear in a long war | misleading |
-| Aid spent in the US | true, with limits | true, on terms no other country gets |
+| Aid spent in the US | true, with limits | false (2 Dec): not all of it (26% offshore for decades); spent with arms makers; jobs per $1M 6.9 military vs 14.3 health, 15.2 education; $425bn since 1949 vs 26.7M uninsured |
 | $60bn aid stolen | corruption documented; number not established | false as stated |
 | AIPAC buys Congress | depends | misleading |
 | AIPAC just a lobby (later today) | misleading | false: a network with channels no other lobby has (charity-paid trips, earmarking, super PAC, and pre-2021 pro-Israel PAC and donor money) |

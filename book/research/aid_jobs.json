@@ -1,0 +1,18 @@
+{
+ "volume": "baseline",
+ "verified": "2026-12-02",
+ "entries": [
+  {
+   "id": "aid_jobs",
+   "stage": "ch01",
+   "topic": "Jobs created per $1 million of military spending vs health care and education",
+   "sources": [
+    {"key": "aj_brown_jobs2017", "url": "https://www.brown.edu/news/2017-05-25/JobsCoW", "label": "Brown University, Costs of War: Heidi Garrett-Peltier, 'Job Opportunity Cost of War', 25 May 2017"},
+    {"key": "aj_cow_jobs2019", "url": "https://watson.brown.edu/costsofwar/files/cow/imce/papers/2019/March%202019%20Job%20Opportunity%20Cost%20of%20War.pdf", "label": "Heidi Garrett-Peltier (PERI, UMass Amherst), 'Job Opportunity Cost of War', Costs of War, March 2019"}
+   ],
+   "claims": [
+    {"text": "$1 million of military spending creates about 6.9 direct and indirect jobs; health care 14.3; education 15.2; clean energy and infrastructure 9.8.", "strength": "study", "sources": ["aj_brown_jobs2017", "aj_cow_jobs2019"]}
+   ]
+  }
+ ]
+}
