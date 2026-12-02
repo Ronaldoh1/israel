@@ -1,0 +1,24 @@
+{
+ "volume": "baseline",
+ "verified": "2026-12-02",
+ "entries": [
+  {
+   "id": "refugees_hosts",
+   "stage": "ch01",
+   "topic": "Countries that took in Palestinian refugees: Syria's 1956 law; Latin America (El Salvador, Chile, Brazil)",
+   "sources": [
+    {"key": "rh_hrw_hosts", "url": "https://www.hrw.org/news/2002/04/23/treatment-and-rights-arab-host-states", "label": "Human Rights Watch, 'Treatment and Rights in Arab Host States', 23 April 2002"},
+    {"key": "rh_wiki_salvador", "url": "https://en.wikipedia.org/wiki/Palestinian_Salvadorans", "label": "Wikipedia, 'Palestinian Salvadorans'"},
+    {"key": "rh_mee_salvador", "url": "https://www.middleeasteye.net/discover/el-salvador-palestinian-community-peddlers-presidents", "label": "Middle East Eye, 'From peddlers to presidents: Inside El Salvador's Palestinian community'"},
+    {"key": "rh_wiki_chile", "url": "https://en.wikipedia.org/wiki/Palestinians_in_Chile", "label": "Wikipedia, 'Palestinians in Chile'"},
+    {"key": "rh_unhcr_chile_brazil", "url": "https://unhcr.org/node/6163", "label": "UNHCR, 'Chile and Brazil to receive Palestinian refugees'"}
+   ],
+   "claims": [
+    {"text": "Syria's 1956 law treats Palestinians as Syrians in employment, work, commerce and national obligations, without citizenship.", "strength": "secondary", "sources": ["rh_hrw_hosts"]},
+    {"text": "El Salvador: 90,000-100,000 citizens of Palestinian descent, mostly Christians from Bethlehem; arrivals from the late 19th century, thousands more during the 1948 war; Presidents Antonio Saca and Nayib Bukele.", "strength": "secondary", "sources": ["rh_wiki_salvador", "rh_mee_salvador"]},
+    {"text": "Chile: about 450,000-500,000 of Palestinian descent, the largest community outside the Arab world; waves under Ottoman rule, around WWI and after 1948.", "strength": "secondary", "sources": ["rh_wiki_chile"]},
+    {"text": "Brazil and Chile each resettled about 100 Palestinian refugees stranded in desert camps after fleeing Iraq (2007-08).", "strength": "secondary", "sources": ["rh_unhcr_chile_brazil", "rh_wiki_chile"]}
+   ]
+  }
+ ]
+}
