@@ -36,6 +36,7 @@ Thirty-nine verdicts were rewritten to lead with a clear call. The supporting te
 | 7 October sexual violence | long two-sided head | the denial is false; documented by UN bodies; full scale not yet established |
 | Organs | unsupported; a narrower scandal is real | false |
 | PA payments | true until 2025; disputed since | true for decades, through at least 2025; whether it ended since is disputed (status as of 1 Dec 2026) |
+| Rejected every offer (later today) | misleading | false: PLO accepted Israel in 1988 and 1993; Israel never answered the 2002 Arab Peace Initiative; the 1947 'offer' divided the majority's own land |
 | Pinkwashing | the rights are real; the argument is the dispute | misleading |
 | Right to defend | both halves have a basis | true, within the laws of war |
 | River to the sea | depends on who says it | false as a rule |
