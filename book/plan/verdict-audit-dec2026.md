@@ -70,4 +70,5 @@ The Volume I boxes were scanned the same way, and none needed changes.
 - **Both series:** no "half true" or amber verdicts. Every verdict bar now carries a small "ALL THINGS CONSIDERED" label.
 - **Volume I cards 15–30:** regenerated from the audited verdicts.
 - **Volume I card 17 (AIPAC):** rewritten. Verdict now FALSE — NOT AN ORDINARY LOBBY; bullets cover pre-2021 pro-Israel PAC money ($71.3M, 1990–2020), the foundation's trips (about half the 2024 House since 2012), earmarking ($1M+ to Jeffries) and the super PAC.
+- **Volume I card 19 (Khazars):** rewritten. Verdict now FALSE — THE CONVERSION IS ON RECORD; THE KHAZAR DESCENT IS NOT. Book section adds where Khazaria was and its fall (Sviatoslav, 965–969), the documented west-to-east route (Speyer 1084, Kalisz 1264), Stampfer's doubt about the conversion, Erfurt DNA (Cell 2022) and Khazar-grave DNA (2023). The Semitic section adds the line of Shem read from Genesis (labelled as a reading) and where the name Ashkenaz comes from (Genesis 10:3, Japheth's line; applied to Germany by medieval rabbis).
 - **Volume II card 14 (Scofield):** rewritten to match the corrected box.

@@ -1,0 +1,30 @@
+{
+ "volume": "baseline",
+ "verified": "2026-12-01",
+ "entries": [
+  {
+   "id": "khazar_lineage",
+   "stage": "ch01",
+   "topic": "Khazaria's extent and fall; the Ashkenazi route west to east; the names Shem, Israel and Ashkenaz in Genesis; Erfurt ancient DNA",
+   "sources": [
+    {"key": "kl_wiki_khazars", "url": "https://en.wikipedia.org/wiki/Khazars", "label": "Wikipedia, 'Khazars'"},
+    {"key": "kl_wiki_khazar_hypothesis", "url": "https://en.wikipedia.org/wiki/Khazar_hypothesis_of_Ashkenazi_ancestry", "label": "Wikipedia, 'Khazar hypothesis of Ashkenazi ancestry'"},
+    {"key": "kl_cell_erfurt2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36455558/", "label": "Waldman et al., 'Genome-wide data from medieval German Jews show that the Ashkenazi founder event pre-dated the 14th century', Cell, Dec 2022"},
+    {"key": "kl_uu_erfurt", "url": "https://www.uu.nl/en/news/medieval-and-contemporary-ashkenazi-jews-are-genetically-virtually-identical-and-thats-surprising", "label": "Utrecht University, 'Medieval and contemporary Ashkenazi Jews are genetically virtually identical'"},
+    {"key": "kl_halsall_speyer", "url": "https://fordham.edu/halsall/source/1084landjews.asp", "label": "Medieval Sourcebook (Fordham), Charter of Bishop Rüdiger of Speyer, 1084"},
+    {"key": "kl_wiki_kalisz", "url": "https://en.wikipedia.org/wiki/Statute_of_Kalisz", "label": "Wikipedia, 'Statute of Kalisz'"},
+    {"key": "kl_forward_ashkenaz", "url": "https://forward.com/culture/13681/the-origins-of-ashkenaz-02111", "label": "The Forward (Philologos), 'The Origins of Ashkenaz'"},
+    {"key": "kl_bible_gen11", "url": "https://www.biblegateway.com/passage/?search=Genesis+11&version=NRSV", "label": "Genesis 11 (NRSV)"},
+    {"key": "kl_bible_gen32", "url": "https://www.biblegateway.com/passage/?search=Genesis+32&version=NRSV", "label": "Genesis 32 (NRSV)"},
+    {"key": "kl_bible_ruth4", "url": "https://www.biblegateway.com/passage/?search=Ruth+4&version=NRSV", "label": "Ruth 4 (NRSV)"}
+   ],
+   "claims": [
+    {"text": "Khazar Khaganate: Volga-Don steppes to eastern Crimea, c. 650-965; capital Atil from c. 750. Sviatoslav of Kiev took Sarkel in 965 and Atil by 968-969; a joint Rus-Byzantine attack on a Khazar remnant in 1016; Khazars fade from the record after 1106.", "strength": "secondary", "sources": ["kl_wiki_khazars"]},
+    {"text": "Waldman et al. 2022 (Cell): 33 Ashkenazi Jews from a 14th-century Erfurt cemetery; close to modern Ashkenazi Jews; founder event pre-dated the 14th century; ancestry modelled from Middle Eastern, Southern European and Eastern European sources.", "strength": "primary", "sources": ["kl_cell_erfurt2022", "kl_uu_erfurt"]},
+    {"text": "Bishop Rüdiger of Speyer invited Jews to settle in 1084; Bolesław the Pious granted the Statute of Kalisz in 1264.", "strength": "primary", "sources": ["kl_halsall_speyer", "kl_wiki_kalisz"]},
+    {"text": "Genesis 10:3: Ashkenaz son of Gomer son of Japheth; probably the Assyrians' Ishkuza (Scythians); rabbis associated it with Germany; Rashi (11th c.) called German 'the language of Ashkenaz'.", "strength": "secondary", "sources": ["kl_forward_ashkenaz", "genesis_10_11_bible"]},
+    {"text": "Shaul Stampfer (2013) argued the Khazar conversion may never have happened; scholarship generally rejects a Khazar contribution to Ashkenazi ancestry; ancient genomes from the Khazar core (2023) show no recent shared ancestry with Jews.", "strength": "secondary", "sources": ["kl_wiki_khazar_hypothesis"]}
+   ]
+  }
+ ]
+}
