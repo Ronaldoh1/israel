@@ -15,7 +15,7 @@ Thirty-nine verdicts were rewritten to lead with a clear call. The supporting te
 | $60bn aid stolen | corruption documented; number not established | false as stated |
 | AIPAC buys Congress | depends | misleading |
 | AIPAC just a lobby (later today) | misleading | false: a network with channels no other lobby has (charity-paid trips, earmarking, super PAC, and pre-2021 pro-Israel PAC and donor money) |
-| Anti-Zionism is antisemitism | depends | false as a rule |
+| Anti-Zionism is antisemitism | depends | false (2 Dec): Zionism is a political movement; opposing it is politics; the target test stays |
 | Apartheid | depends | supported by the weight of the legal record, though no court has ruled on the crime itself |
 | Army exists because of Hamas | false on the order of events; disputed… | false |
 | BDS | both slogans too simple | both slogans are false |
