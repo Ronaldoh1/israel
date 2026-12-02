@@ -14,6 +14,7 @@ Thirty-nine verdicts were rewritten to lead with a clear call. The supporting te
 | Aid spent in the US | true, with limits | true, on terms no other country gets |
 | $60bn aid stolen | corruption documented; number not established | false as stated |
 | AIPAC buys Congress | depends | misleading |
+| AIPAC just a lobby (later today) | misleading | false: a network with channels no other lobby has (charity-paid trips, earmarking, super PAC, and pre-2021 pro-Israel PAC and donor money) |
 | Anti-Zionism is antisemitism | depends | false as a rule |
 | Apartheid | depends | supported by the weight of the legal record, though no court has ruled on the crime itself |
 | Army exists because of Hamas | false on the order of events; disputed… | false |
@@ -68,4 +69,5 @@ The Volume I boxes were scanned the same way, and none needed changes.
 ## Cards
 - **Both series:** no "half true" or amber verdicts. Every verdict bar now carries a small "ALL THINGS CONSIDERED" label.
 - **Volume I cards 15–30:** regenerated from the audited verdicts.
+- **Volume I card 17 (AIPAC):** rewritten. Verdict now FALSE — NOT AN ORDINARY LOBBY; bullets cover pre-2021 pro-Israel PAC money ($71.3M, 1990–2020), the foundation's trips (about half the 2024 House since 2012), earmarking ($1M+ to Jeffries) and the super PAC.
 - **Volume II card 14 (Scofield):** rewritten to match the corrected box.
