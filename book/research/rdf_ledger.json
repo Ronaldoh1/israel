@@ -1,0 +1,32 @@
+{
+ "volume": "road1948",
+ "verified": "2026-12-03",
+ "entries": [
+  {
+   "id": "rdf_ledger",
+   "stage": "rdf",
+   "topic": "The ledger: Rothschild money before 1948 against US government spending for Israel, for its peace partners, and on wars against its rivals; expected savings from the network map",
+   "sources": [
+    {"key": "lg_crs_egypt2020", "url": "https://www.everycrsreport.com/files/2020-05-27_RL33003_e42b422c63cfee10e5053b8b5dcbe18af9c5762e.html", "label": "Congressional Research Service, RL33003, Egypt: Background and U.S. Relations (27 May 2020), with year-by-year aid table"},
+    {"key": "lg_crs_jordan2026", "url": "https://www.everycrsreport.com/files/2026-01-08_RL33546_d8d7b4a88456a9ca97bf4953209beb6489482040.html", "label": "Congressional Research Service, RL33546, Jordan: Background and U.S. Relations (8 Jan 2026)"},
+    {"key": "lg_stripes_iran47", "url": "https://www.stripes.com/theaters/middle_east/2026-10-28/pentagon-estimate-iran-war-cost-47b-23289282.html", "label": "Stars and Stripes, 'Pentagon puts cost of Iran war at $47 billion' (28 Oct 2026)"},
+    {"key": "lg_rollcall_iran436", "url": "https://rollcall.com/2026/09/18/pentagons-latest-iran-war-cost-estimate-43-6-billion/", "label": "Roll Call, 'Pentagon's latest Iran war cost estimate: $43.6 billion' (18 Sep 2026)"},
+    {"key": "lg_cnbc_cbo38", "url": "https://www.cnbc.com/2026/09/15/cbo-iran-war-cost-pentagon-weapons.html", "label": "CNBC, 'Iran war has cost Pentagon $38 billion, CBO estimates' (15 Sep 2026)"},
+    {"key": "lg_cow_iraqsyria", "url": "https://costsofwar.watson.brown.edu/paper/blood-and-treasure-united-states-budgetary-costs-and-human-costs-20-years-war-iraq-and-syria", "label": "Costs of War, Brown University, 'Blood and Treasure: United States Budgetary Costs and Human Costs of 20 Years of War in Iraq and Syria' (15 Mar 2023)"},
+    {"key": "lg_nbc_gulf", "url": "https://www.nbcnews.com/storyline/isis-terror/splitting-check-when-allies-helped-pay-middle-east-war-n203756", "label": "NBC News, 'Splitting the Check: When Allies Helped Pay for Middle East War'"},
+    {"key": "lg_gao_gulf", "url": "https://gao.gov/products/t-nsiad-91-52", "label": "US General Accounting Office, testimony T-NSIAD-91-52, Operation Desert Storm costs and allied contributions (1991)"},
+    {"key": "lg_nhhc_lebanon", "url": "https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/middle-east/lebanon.html", "label": "Naval History and Heritage Command, 'Lebanon—They Came in Peace'"},
+    {"key": "lg_osh_lebanon", "url": "https://history.state.gov/milestones/1981-1988/lebanon", "label": "US Department of State, Office of the Historian, 'The Reagan Administration and Lebanon, 1981–1984'"}
+   ],
+   "claims": [
+    "Egypt aid FY1979-FY2026: $87.6B at the time, about $193.7B in Oct 2026 dollars (CRS table to FY2018; $1.3B a year military only for FY2019-FY2026; conversion in book/plan/aid_tally/regional_egypt.py)",
+    "CRS: the 1979 treaty itself includes no US aid obligation; since 2012 certification of treaty compliance required",
+    "Jordan FY1951-FY2025: about $33.8B at the time; FY2023-29 MOU at least $1.45B a year; CRS does not tie it to the 1994 peace",
+    "Pentagon: Iran war cost $47.1B as of 16 Oct 2026 (munitions ~$29B, equipment $6.1B, operations $11.9B; excludes base damage); $43.6B through 3 Sep; CBO $38B in September",
+    "Gulf War $61.1B, allies paid more than 80 percent",
+    "Iraq and Syria wars: $2.89T including veterans' care to 2050, about $1.79T spent by 2023",
+    "Marines in Beirut 1982-84; 241 Americans killed 23 Oct 1983; no cost found"
+   ]
+  }
+ ]
+}
