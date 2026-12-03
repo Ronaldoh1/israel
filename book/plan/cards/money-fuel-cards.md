@@ -52,7 +52,7 @@ Gold-star bullets in white:
 
 Crimson callout bar, white heavy caps: "EARLY MONEY BUILT THE GROUND EVERYTHING ELSE STOOD ON"
 
-Strip of two glossy tiles with gold foil numbers and white labels: tile 1 "79%" / "Chance of a state in 1948 without his money"; tile 2 "13%" / "Chance with ONLY his money".
+Strip of two glossy tiles with gold foil numbers and white labels: tile 1 "69%" / "Chance of a state in 1948 without his wealth: money and dealings together"; tile 2 "13%" / "Chance with ONLY his money".
 Small white line beneath the strip: "Every other Rothschild branch, checked: about $1 million in documented gifts before 1948, in today's dollars."
 
 CTA block, bottom quarter: full-width crimson bar, white heavy caps "SEE THE RECORD YOURSELF"; hero URL in thick gold foil lettering with metallic shine on a dark-green pill with glowing gold outline, the second-largest text on the card: "www.1948scam.com"; smaller white text "Open The Road to 1948 Network Map → Tests"; social pills side by side: "TikTok @chosenron13" and "Instagram @chosen.ron13".
@@ -185,13 +185,13 @@ Giant gold foil numbers side by side with a crimson arrow between them: "93%" �
 Cyan small caps under them: "FULL RECORD → ALL MONEY REMOVED"
 
 Strip of four glossy dark-green tiles, gold foil numbers, white labels:
-"79%" / "Rothschild money removed"
-"91%" / "American money removed"
-"13%" / "Only Rothschild money left"
-"28%" / "Only the movement's own money left"
+"79%" / "Rothschild money alone removed"
+"28%" / "Rothschild wealth removed whole"
+"91%" / "American money alone removed"
+"87%" / "American wealth removed whole"
 
 Translucent dark-green glass panel with thin gold foil border, white text:
-"Zero is built in: a state needs money, like it needs arms. The real finding is whose money, and when. The early money built the ground; the late money landed on it."
+"Zero is built in: a state needs money, like it needs arms. Money never moves alone: remove a fortune and its connections and standing go with it. The early wealth built the ground; the late wealth landed on it."
 
 Crimson callout bar, white heavy caps: "NO MONEY, NO STATE"
 

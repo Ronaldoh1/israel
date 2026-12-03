@@ -6,7 +6,7 @@ const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.addInitScript(()=>{try{localStorage.setItem('road_model_intro_v1','1')}catch(e){}});
 await p.goto('file:///home/claude/israel/road-network.html');await p.waitForTimeout(4000);
 const out=await p.evaluate(()=>{const base=vRead(vScore(new Set()));
- const rows=vTestResults().map(x=>({id:x.t.id,q:x.t.q,feat:!!x.t.feat,tag:x.t.featTag||'',strict:!!x.t.strict,on:x.rd.on,ever:x.rd.ever,verdict:x.rd.verdict,years:x.rd.years??x.R.years??null,vote:x.vote.passes,n:x.n,lost:x.rd.lost,delay:x.rd.delay,standing:!!x.t.standing,son:x.rs?x.rs.on:null,sever:x.rs?x.rs.ever:null,sverdict:x.rs?x.rs.verdict:null}));
+ const rows=vTestResults().map(x=>({id:x.t.id,q:x.t.q,feat:!!x.t.feat,tag:x.t.featTag||'',strict:!!x.t.strict,on:x.rd.on,ever:x.rd.ever,verdict:x.rd.verdict,years:x.rd.years??x.R.years??null,vote:x.vote.passes,n:x.n,lost:x.rd.lost,delay:x.rd.delay,standing:!!x.t.standing,son:x.rs?x.rs.on:null,sever:x.rs?x.rs.ever:null,sverdict:x.rs?x.rs.verdict:null,mo:x.mo?x.mo.on:null,moever:x.mo?x.mo.ever:null,wp:!!x.t.wp}));
  const disp=vDispResults().map(x=>({id:x.t.id,q:x.t.q,on:x.rd.on,ever:x.rd.ever,lost:x.rd.lost,verdict:x.rd.verdict}));const V=vScore(new Set());const L=V.cap[8],L0=VB.cap0[8];return {legit:[L,L0,V.pc],disp,base:{on:base.on,ever:base.ever,verdict:base.verdict},nodes:(typeof nodes!=='undefined'?nodes.length:null),rows};});
 console.log(JSON.stringify(errs));fs.writeFileSync('/home/claude/israel/tools/stress/tests_live.json',JSON.stringify(out,null,1));
 console.log(JSON.stringify(out.legit),JSON.stringify(out.base),out.nodes,out.rows.length,JSON.stringify(out.rows[0].keys));

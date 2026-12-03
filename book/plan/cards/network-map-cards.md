@@ -318,10 +318,10 @@ GIANT GOLD FOIL NUMBER at the left of the panel: "70%" with an electric cyan sma
 
 PANEL (dark glass with a thick gold border), a small electric cyan spaced-caps header "THE RECORD", then five facts, each starting with a small glowing gold diamond, white text, generous line spacing, thin gold rules between rows:
 1  Without Edmond, his money and his actions: 69% on time, 70% ever, about 13 years of work lost.
-2  Without any Rothschild money: 79% on time.
+2  Without the Rothschilds' wealth, money and connections together: 28% on time (money alone: 79%).
 3  Without the whole Rothschild family: 63% on time, 67% ever.
-4  Without American money alone: 91% on time — it came late.
-5  Without both the Rothschilds and the United States: 14% on time, 39% ever — not possible on this record.
+4  Without American private wealth, money and connections: 87% on time — it came late.
+5  Without both the Rothschilds and the United States: 14% on time, 39% ever — unlikely.
 
 CALLOUT BAR (a full-width crimson red #C8102E bar, white heavy condensed caps): "THE FIRST MONEY BOUGHT TIME NO ONE ELSE COULD"
 Anti-cram rule: if space runs short, shorten fact 5 first; never shrink the URL or the social buttons.

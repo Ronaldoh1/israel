@@ -441,7 +441,7 @@ Type: a small crimson pill with a gold foil edge and white small caps "TEST · O
 
 Anchor stat: a giant antique-gold foil number "63%" with the white small-caps caption "CHANCE OF A STATE IN 1948".
 
-Panel (translucent indigo glass, thin gold border, small gold node icons as bullets), titled "TAKEN OUT": "Every Rothschild house and heir: 63%" · "The Paris house: 67%" · "Edmond, with everything he did: 69%" · "Their funding only: 79%". Second panel, titled "WHAT FALLS WITH IT": "The cost is time: the colonies Edmond funded from 1882, when almost no one else did" · "PICA's land, about 500,000 dunams in 1934, is lost with them; private buyers' land is not". Then a strip of four glossy indigo tiles with foil numbers and white labels: "67%" / "EVER", "16 YRS" / "WORK LOST", "23 YEARS" / "TO REBUILD", "1964" / "BEST YEAR TO RETRY". If the card gets crowded, cut the first panel to its first line.
+Panel (translucent indigo glass, thin gold border, small gold node icons as bullets), titled "TAKEN OUT": "Every Rothschild house and heir: 63%" · "The Paris house: 67%" · "Edmond, with everything he did: 69%" · "Their wealth, removed whole: 28% (money alone: 79%)". Second panel, titled "WHAT FALLS WITH IT": "The cost is time: the colonies Edmond funded from 1882, when almost no one else did" · "PICA's land, about 500,000 dunams in 1934, is lost with them; private buyers' land is not". Then a strip of four glossy indigo tiles with foil numbers and white labels: "67%" / "EVER", "16 YRS" / "WORK LOST", "23 YEARS" / "TO REBUILD", "1964" / "BEST YEAR TO RETRY". If the card gets crowded, cut the first panel to its first line.
 
 Callout: one full-width crimson bar with white heavy caps: "ONE MAN'S MONEY CARRIED DECADES OF IT".
 
