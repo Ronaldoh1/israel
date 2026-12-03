@@ -1,6 +1,6 @@
 # The Baseline (Volume I): Series 2 — 20 more cards
 
-Theme: **Oxblood Archive**, same as the first 30. Twenty claims used as Zionist propaganda or pro-Israel talking points, plus harder facts, each with the verdict from Volume I (checked 1 December 2026). Pill reads "THE BASELINE · VOLUME I · SERIES 2"; counters run 1–20.
+Theme: **Oxblood Archive**, same as the first 30. Twenty claims used as Zionist propaganda or pro-Israel talking points, plus harder facts, each with the verdict from Volume I (checked 2 December 2026; every verdict true or false, all things considered). Pill reads "THE BASELINE · VOLUME I · SERIES 2"; counters run 1–20.
 
 ## Card 1 — THE MOST MORAL ARMY
 
@@ -13,7 +13,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "The IDF is the most moral army in the world." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "A self-description: no independent body ranks armies for morality" ★ "Lavender (six Israeli intelligence officers, +972 and Local Call): about 37,000 Palestinians flagged as targets, roughly a 10% error rate" ★ "Officers described 15 to 20 civilian deaths accepted per junior operative in the war's early weeks" ★ "UN Commission of Inquiry, Sept 2025: Gazans "deliberately deprived" of what they needed to survive; Israel disputes it"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: UNSUPPORTED — A SLOGAN, AND THE RECORD CUTS AGAINST IT".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — A SLOGAN, AND THE RECORD CUTS AGAINST IT".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "37,000" with a white small-caps label "people flagged as targets by the Lavender system".
 
@@ -35,7 +35,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel warns civilians before it strikes." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True of earlier wars: warnings from 2006; "roof-knocking" in 2008–09, 2012 and 2014" ★ "A UN commission: roof-knocking is not an effective warning — people may not understand it or have time to leave" ★ "October 2023: an Israeli official said roof-knocking would no longer be the norm" ★ "Mass evacuation orders took its place — and people who cannot leave remain civilians in law"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — TRUE OF EARLIER WARS, NOT OF THIS ONE".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — TRUE OF EARLIER WARS, NOT OF THIS ONE".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "OCT 2023" with a white small-caps label "roof-knocking no longer the norm".
 
@@ -57,7 +57,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Hamas uses human shields, so the civilian deaths in Gaza are on Hamas." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "US intelligence, Nov 2023: Hamas used some hospitals, including Al-Shifa, and tunnels beneath them" ★ "Israeli soldiers and ex-detainees: units sent Palestinians, including a 16-year-old, into buildings and tunnels ahead of troops" ★ "Breaking the Silence says the practice had a name: the "mosquito protocol"; the army says it is forbidden" ★ "In law, shields never lift the attacker's duties: distinction, proportionality, constant care for civilians"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — THE ACCUSATION HAS SUPPORT; THE CONCLUSION FAILS IN LAW".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE ACCUSATION HAS SUPPORT; THE CONCLUSION FAILS IN LAW".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "MOSQUITO PROTOCOL" with a white small-caps label "the Israeli practice, named by Israeli veterans".
 
@@ -167,7 +167,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Arab citizens of Israel have exactly the same rights as Jewish citizens." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True part: Arab citizens, about 21% of Israel, vote and sit in the Knesset" ★ "1949–66: military rule — permits, curfews; at Kafr Qasim in 1956, 49 villagers were killed" ★ "1950: the Absentees' Property Law took the property even of Arabs who stayed and became citizens" ★ "2018: the Nation-State Law makes self-determination "unique to the Jewish people," with no equality clause"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — CITIZENS, BUT NOT EQUAL IN LAW".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — CITIZENS, BUT NOT EQUAL IN LAW".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "~200,000" with a white small-caps label "present absentees": citizens whose property the state took".
 
@@ -211,7 +211,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Palestinian schoolbooks teach children to hate Jews." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "EU-commissioned study (Georg Eckert Institute, 2021): largely meets UNESCO human-rights standards" ★ "It did find antagonism toward Israel, some antisemitic depictions and content of "escalatory potential" ★ "It found no direct calls for violence against Israelis" ★ "Both sides cite it: IMPACT-se says it confirms incitement; other analysts say it disproves the larger claim"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — REAL PROBLEMS, NOT A CURRICULUM OF INCITEMENT".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — REAL PROBLEMS, NOT A CURRICULUM OF INCITEMENT".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "2021" with a white small-caps label "the most detailed independent textbook study".
 
@@ -233,7 +233,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "The UN is biased against Israel." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "General Assembly, 2024: 17 resolutions on Israel, 7 on all other countries (UN Watch's count)" ★ "Human Rights Council: Israel is the only country with its own permanent agenda item" ★ "The one body that can bind: the US used 45 of its 89 Security Council vetoes to protect Israel, to Dec 2023" ★ "Singled out in some bodies — and shielded in the one that matters"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — SINGLED OUT, AND SHIELDED".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — SINGLED OUT IN SOME BODIES, SHIELDED IN THE ONE THAT BINDS".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "45 of 89" with a white small-caps label "US Security Council vetoes protecting Israel".
 
@@ -255,7 +255,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel is the only progressive state in the region; look at gay rights in Tel Aviv." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The rights are real: decriminalized 1988; open military service since 1993; foreign same-sex marriages registered since 2006" ★ "Hamas executed one of its own commanders in 2016 on charges including "moral turpitude" ★ "Brand Israel" was an official, multimillion-dollar rebranding campaign by 2005" ★ "One group's rights do not answer how another people is treated"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — THE RIGHTS ARE REAL; THEY DON'T ANSWER THE OCCUPATION".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE RIGHTS ARE REAL; THEY DON'T ANSWER THE OCCUPATION".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "2005" with a white small-caps label "Brand Israel" becomes an official campaign".
 
@@ -321,7 +321,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Calling Israel an apartheid state is just a smear." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "B'Tselem, an Israeli rights group, Jan 2021: "an apartheid regime" ★ "Human Rights Watch (2021) and Amnesty International (2022) reached the same conclusion" ★ "World Court, July 2024: Israel's laws in the occupied territory breach the treaty article banning segregation and apartheid" ★ "The judges differ on whether that means apartheid; the opinion is advisory; Israel rejects it"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE WEIGHT OF THE LEGAL RECORD SUPPORTS THE CHARGE; NO COURT HAS RULED ON THE CRIME".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — THE WEIGHT OF THE LEGAL RECORD SUPPORTS THE CHARGE".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "3" with a white small-caps label "major rights groups, one of them Israeli, find apartheid".
 
@@ -409,7 +409,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel wants coexistence; peace is up to the Palestinians." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "Feb 2024: the Knesset voted 99–9 against recognising a Palestinian state" ★ "West Bank settlers outside East Jerusalem: about 110,000 in 1993, about 500,000 by 2025" ★ "Dec 2022 polling: two states backed by 33% of Palestinians and 34% of Israeli Jews" ★ "Palestinian leaders and armed groups bear their own share of the blame"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — ISRAEL'S OWN GOVERNMENTS REJECT A PALESTINIAN STATE".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — ISRAEL'S OWN GOVERNMENTS REJECT A PALESTINIAN STATE".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "110,000 → 500,000" with a white small-caps label "West Bank settlers, 1993 to 2025".
 

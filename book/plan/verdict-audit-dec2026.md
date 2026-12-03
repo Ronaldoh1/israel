@@ -82,6 +82,33 @@ Volume II already carries the book in full (its own section in From the Land); i
 - **Why Britain came:** Balfour's 1919 memo ('not even go through the form of consulting'), King–Crane's 50,000 soldiers, the Mandate's articles with 'Arab' and 'Palestinian' absent, and the 1922 'eventual Jewish state' dinner.
 - **Land without a people:** Yusuf Diya al-Khalidi's 1899 letter, Herzl's reply, the 1895 diary and the 1901 land-company charter.
 
+## Last "misleading" verdicts made definitive (2 Dec 2026, evening)
+
+Ron's rule: no "misleading" either. Every verdict is true or false, all things considered. The supporting sentences after each verdict are unchanged.
+
+| Section | Was | Now |
+|---|---|---|
+| Accepted / rejected | misleading | false: the war began as a civil war, attacks from both sides |
+| Aid keeps Israel alive | misleading | false: own budget many times the aid; the wars since 2023 leaned on US weapons and forces, not the grant |
+| AIPAC buys Congress | misleading | false as worded: no votes bought on the record; it spends, legally, to choose who holds them |
+| Arab citizens equal | misleading | false |
+| Human shields | misleading | false: the accusation has support; the conclusion fails in law |
+| Iran the real enemy | misleading | false: rulers yes, Arab publics name Israel (84%) |
+| Just Iranian proxies | misleading | false |
+| Only democracy | misleading | false |
+| Peace up to them | misleading | false |
+| Pinkwashing | misleading | false |
+| Schoolbooks | misleading | false |
+| UN biased | misleading | false: singled out in some bodies, shielded in the one that binds |
+| Warns civilians | misleading | false as a description of the war since 2023 |
+| Zionists collaborated with Nazis | misleading | false: a transfer deal and a splinter group's offer, not an alliance |
+| Most moral army | unsupported | false |
+| Apartheid | supported by the weight of the legal record | true, on the weight of the legal record; no court has ruled on the crime |
+
+Kept as is: **Epstein ran a Mossad operation** stays "unsupported". No document shows it, and millions of pages are unreleased, so neither true nor false can be shown. The **7 October denial** stays "the denial is false".
+
+Volume II cards: "Pure moral conviction?" (Truman) is now FALSE. "Wealth and connections" is now BOTH FALSE, the largest private factor and not the maker.
+
 ## Standing frame (2 Dec 2026, Ron's position)
 
 - 'Antisemitism' was coined in Germany (1879) for hatred of Germany's Jews, a European community speaking German and Yiddish; it was never about the Semitic-speaking Jews of Palestine. Applied to criticism of a state, it works as a shield. (Volume I, 'A misnomer turned into a shield'; card 26.)

@@ -1,6 +1,6 @@
 # The Baseline (Volume I): 30-card promo series
 
-Theme: **Oxblood Archive**. Navy and yellow-gold, oxblood "told" columns to match the book's cloth, Israeli flag behind the book on every card. Card 1 is the large-cover hero; cards 2–30 use the small thumbnail with two columns. Every figure is from Volume I (checked 1 December 2026). CTA: www.1948scam.com, TikTok @chosenron13, Instagram @chosen.ron13.
+Theme: **Oxblood Archive**. Navy and yellow-gold, oxblood "told" columns to match the book's cloth, Israeli flag behind the book on every card. Card 1 is the large-cover hero; cards 2–30 use the small thumbnail with two columns. Every figure is from Volume I (checked 2 December 2026). CTA: www.1948scam.com, TikTok @chosenron13, Instagram @chosen.ron13.
 
 ## Card 1 — The book (hero)
 
@@ -15,7 +15,7 @@ HEADLINE under the book: huge heavy condensed sans (Montserrat Black) in white w
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You were taught the true story of an ancient people returning home." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then in white: "You were taught one framing of a documented modern political project — and the record behind it is cited, dated and checkable."
 
-STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,256" SOURCES · "671" PAGES.
+STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,312" SOURCES · "680" PAGES.
 
 CALLOUT under the strip: an oxblood bar with white heavy caps "EVERY CLAIM CHECKED — FROM EVERY SIDE".
 
@@ -189,7 +189,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel accepted the UN partition plan; the Arabs rejected it and started the war." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True: Resolution 181 passed 33–13 on 29 Nov 1947; the Jewish Agency accepted, the Arab leadership rejected" ★ "The plan gave the Jewish state about 55% of the land when Jews were about a third of the people" ★ "Jewish-owned land: about 7% of the country" ★ "War began as a civil war from 1 Dec 1947, with attacks by both sides — 5½ months before Arab armies invaded"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — IT BEGAN AS A CIVIL WAR, BOTH SIDES ATTACKING".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — IT BEGAN AS A CIVIL WAR, BOTH SIDES ATTACKING".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "55% vs 7%" with a white small-caps label "land offered vs land owned".
 
@@ -299,7 +299,7 @@ HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in whi
 
 TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Israel is the only democracy in the Middle East." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "True for citizens: free elections, a free press, courts; Arab citizens vote and sit in the Knesset" ★ "About 5.5 million Palestinians under Israel's control cannot vote for the government that rules them" ★ "Not their choice: Israeli military rule since 1967, which the World Court found unlawful in 2024" ★ "And no state of their own: the Knesset voted 99–9 against one (2024); Netanyahu: 'there will be no Palestinian state' (2025)"
 
-VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: MISLEADING — A DEMOCRACY FOR CITIZENS, MILITARY RULE FOR MILLIONS".
+VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — A DEMOCRACY FOR CITIZENS, MILITARY RULE FOR MILLIONS".
 
 ANCHOR STAT beside the verdict bar or just below it: a giant gold-foil number "5.5 MILLION" with a white small-caps label "Palestinians under Israeli rule without a vote".
 
@@ -605,7 +605,7 @@ TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px 
 
 HEADLINE under the top band: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge and soft drop shadow: "THE ROTHSCHILD "MONEY" QUOTE"
 
-TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Mayer Amschel Rothschild said: "Let me issue and control a nation's money and I care not who writes its laws." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "No document from his lifetime contains the words; he died in 1812" ★ "Earliest versions are anonymous sayings from 1908 and 1913" ★ "His name was attached only in the 1930s, with the wording changing each time" ★ "The real record is enough: loans to governments, and the 1875 Suez Canal advance to Britain"
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT column (about 40% width): an oxblood header bar with white heavy caps "WHAT THEY TOLD YOU", then the claim in large white italic serif inside oversized gold quotation marks: "Mayer Amschel Rothschild said: "Let me issue and control a nation's money and I care not who writes its laws." RIGHT column (about 60% width): a gold-foil header bar with navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "No document from his lifetime contains the words; he died in 1812" ★ "Earliest versions are anonymous sayings from 1908 and 1913" ★ "His name was attached only in the 1930s, with the wording changing each time" ★ "The real record is enough: loans to governments, the 1875 Suez advance, and Edmond's colonies from 1882"
 
 VERDICT BAR across the full width under the columns, with a small cyan small-caps label "ALL THINGS CONSIDERED" sitting just above its left end: a deep oxblood (#A3281E) bar with white heavy caps "VERDICT: FALSE — NO EVIDENCE HE SAID IT".
 
@@ -649,9 +649,9 @@ TOP BAND: in the top-left, a small photoreal hardcover of the book, about 300px 
 
 HEADLINE: huge heavy condensed sans (Montserrat Black) in white with a thin gold-foil edge: "CHECK IT YOURSELF."
 
-TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You already know this story." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The land, the names and the peoples before 1948" ★ "Who wrote the textbooks, and what they left out" ★ "87 claims from the street — from every side — checked one by one" ★ "Each one marked true, false or misleading, with its sources"
+TWO COLUMNS in translucent navy-glass panels with thin gold borders. LEFT (about 40%): oxblood header bar, white heavy caps "WHAT THEY TOLD YOU", then in white italic serif inside oversized gold quotation marks: "You already know this story." RIGHT (about 60%): gold-foil header bar, navy heavy caps "WHAT THE DOCUMENTED RECORD SAYS", then these bullets in white, each led by a small gold star: ★ "The land, the names and the peoples before 1948" ★ "Who wrote the textbooks, and what they left out" ★ "87 claims from the street — from every side — checked one by one" ★ "Each one marked true or false, all things considered, with its sources"
 
-STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,256" SOURCES · "671" PAGES.
+STAT STRIP: four glossy navy tiles with gold-foil numbers and white labels: "25" CHAPTERS · "183" SECTIONS · "1,312" SOURCES · "680" PAGES.
 
 CALLOUT: a gold-foil bar with navy heavy caps "FREE TO READ · FREE TO DOWNLOAD AS A PDF".
 
