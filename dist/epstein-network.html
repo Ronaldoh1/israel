@@ -383,6 +383,13 @@ function delPanel0(r){
 
 /* ---------- what-if model (Epstein map); mirrors ep_viability.py ---------- */
 const VB = DATA.viab;
+/* standing_reading_dec3: people who dealt with him for an institution; under the standing reading their ties go with it */
+VB.standing = (()=>{ const ids=new Set((DATA.nodes||[]).map(n=>n.id)), S={"staley": ["jpm"], "erdoes": ["jpm"], "cutler": ["jpm"], "pmorris": ["jpm", "deutsche"], "packard": ["deutsche"], "collardi": ["julius_baer"], "ariane": ["rothschild_group"], "colom": ["rothschild_group"], "ito": ["mit"], "lloyd": ["mit"], "mit_vps": ["mit"], "nowak": ["harvard"], "church": ["harvard"], "starr": ["kirkland"], "lefkowitz": ["kirkland"], "weingarten": ["steptoe"], "cdejongh": ["financial_trust"], "alessi": ["palm_beach"], "rodriguez": ["palm_beach"], "siad": ["mc2"], "routch": ["cbp"], "heil": ["cbp"], "gmartinez": ["cbp"], "churkin": ["russia"], "mbs": ["saudi"]}, out={};
+  for(const [p,via] of Object.entries(S)){ if(!ids.has(p)) continue; const v=via.filter(i=>ids.has(i)); if(!v.length) continue;
+    const why=(DATA.edges||[]).filter(e=>((e.f===p&&v.includes(e.t))||(e.t===p&&v.includes(e.f)))&&e.label).map(e=>e.label);
+    out[p]={via:v, why}; } return out; })();
+let vStanding = false; try{ vStanding = localStorage.getItem('ep_standing_v1')==='1'; }catch(e){}
+function vStandingRem(rem){ if(!vStanding) return rem; const r=new Set(rem); for(const [p,S] of Object.entries(VB.standing)) if(!r.has(p)&&S.via.every(i=>r.has(i))) r.add(p); return r; }
 const VKEY = 'ep_removed_v1', VINTRO = 'ep_model_intro_v1';
 const VENT = new Set(VB.ent), VK = -Math.log(1-VB.cal);
 function vLS(k, v){ try{ if(v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if(v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); }catch(e){ return null; } }
@@ -407,7 +414,7 @@ function vBase(rem, after){ const live=vAlive(rem), cap=VB.channels.map(()=>0);
   pc[6]=ry.reduce((a,b)=>a+b,0)/ry.length;
   const eff=pc.map((p,i)=>VB.cover.includes(i)?0.5+0.5*p:p);
   return {P:100*eff.reduce((a,b)=>a*b,1), pc, cap, gone}; }
-function vScore(rem0){ const rem=new Set(rem0);
+function vScore(rem0){ const rem=vStandingRem(new Set(rem0));
   if(rem.has('epstein')){ const R=vBase(rem); return Object.assign(R,{deal:null, arrest:null, account:null, decisions:[]}); }
   const [D1,D2]=VB.decisions, c=(D,r)=>vDecisionChance(D,r);
   const p10=c(D1,new Set())[0], [p1,d1]=c(D1,rem); let r1=p10?Math.min(1,p1/p10):1; if(rem.has('npa')) r1=0;
@@ -619,6 +626,8 @@ function vIntro(){
   <h4>6. Two decisions</h4>
   <p class="vtxt"><b>${esc(D1.name)}</b>, decided by Alexander Acosta. ${esc(D1.why)} On the record its chance is the push over push plus resistance: ${Math.round(p1*100)}%; the readings show it relative to that. If Acosta is removed an unnamed successor decides, with one unit added to each side, and Lefkowitz's personal approaches to Acosta do not pass to him. Without the deal, the case is taken to go federal in 2008, so the operation's ties that begin after 2008 never happen.</p>
   <p class="vtxt"><b>${esc(D2.name)}</b>, decided by Geoffrey Berman's office. ${esc(D2.why)} On the record: ${Math.round(p2*100)}%. "Brought to account" is the chance of either: a federal case in 2008, or, with the deal, the 2019 arrest.</p>
+  <h4>The standing reading</h4>
+  <p class="vtxt">Some people dealt with him for an institution: a banker on his account, a chief executive whose firm signed with him, a lab director whose lab took his money, a lawyer at the firm that represented him. Remove one of them alone and the institution's own tie stays, because another banker or partner would have handled it. The standing reading, a switch in the tests panel, adds the other half: remove the institution and the ties its people had with him in that capacity go too, because they had them only through it. It is the same principle the Road to 1948 map applies to the Balfour Declaration, which went to Walter Rothschild for his family's standing. ${Object.keys(VB.standing).length} people are listed, each only where the record states the capacity; contested ones are left out (Ruemmler at Latham, which says Epstein was never its client; Karp at Paul Weiss, which says it was adverse to him). It is an assumption, labelled as one.</p>
   <h4>7. The verdict</h4>
   <p class="vtxt">${VB.verdict.map(([c,t],i)=>`<b>${esc(t)}</b>${i<VB.verdict.length-1?` from ${c}%`:''}`).join('; ')}.</p>
   <h4>The heaviest nodes, each removed alone</h4>
@@ -751,17 +760,21 @@ const VTESTS=[
 ];
 let vTestCache=null;
 function vRunScenario(t, fn){ const r0=new Set(removed); removed.clear(); t.ids().forEach(x=>{ if(N.get(x)) removed.add(x); }); const out=fn(); removed.clear(); r0.forEach(x=>removed.add(x)); return out; }
-function vTestResults(){ if(vTestCache) return vTestCache; vTestCache=VTESTS.map(t=>vRunScenario(t,()=>{ const R=vScore(removed); return {t, R, v:vVerdict(R.P)}; })); return vTestCache; }
+function vTestResults(){ if(vTestCache) return vTestCache; vTestCache=VTESTS.map(t=>vRunScenario(t,()=>{ const R=vScore(removed), o={t, R, v:vVerdict(R.P)};
+    const s0=vStanding; vStanding=true; if(vStandingRem(removed).size!==removed.size){ const R2=vScore(removed); if(Math.abs(R2.P-R.P)>=0.5) o.rs=R2; } vStanding=s0;
+    if(!s0&&o.rs===undefined) o.rs=null; return o; })); return vTestCache; }
 function vRing(v, label){ const [lc]=vLight(label), r=15, c=2*Math.PI*r, f=Math.max(0,Math.min(1,v/100));
   return `<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--line)" stroke-width="5"/><circle cx="22" cy="22" r="${r}" fill="none" stroke="${lc}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(c*f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 22 22)"/><text x="22" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">${Math.round(v)}</text></svg>`; }
 function vTestsTable(){
-  const rows=vTestResults().map((x,i)=>`<button class="vtrow" type="button" data-test="${i}">${vRing(x.R.P, x.v)}<span class="vtq"><b>${esc(x.t.q)}</b><small><span class="vtl" style="background:${vLight(x.v)[0]}"></span>${esc(x.v)} · ${Math.round(x.R.P)}% runs${x.R.deal!=null&&x.R.deal<0.995?` · deal ${vPct(x.R.deal)}`:''}${x.R.account!=null&&x.R.account<0.995?` · brought to account ${vPct(x.R.account)}`:''}</small></span><span class="vtgo" aria-hidden="true">›</span></button>`).join('');
+  const rows=vTestResults().map((x,i)=>`<button class="vtrow" type="button" data-test="${i}">${vRing(x.R.P, x.v)}<span class="vtq"><b>${esc(x.t.q)}</b><small><span class="vtl" style="background:${vLight(x.v)[0]}"></span>${esc(x.v)} · ${Math.round(x.R.P)}% runs${x.R.deal!=null&&x.R.deal<0.995?` · deal ${vPct(x.R.deal)}`:''}${x.R.account!=null&&x.R.account<0.995?` · brought to account ${vPct(x.R.account)}`:''}${x.rs?` · standing reading ${Math.round(x.rs.P)}% runs`:''}</small></span><span class="vtgo" aria-hidden="true">›</span></button>`).join('');
   vOpen(`<div class="kind">Tests</div><h3 id="vmH">What would have happened if…</h3>
+  <label class="vtxt" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="vstanding"${vStanding?' checked':''} style="margin-top:3px"><span>Standing reading: people who dealt with him for an institution (a banker on his account, a chief executive whose firm signed with him, a lab director whose lab took his money) lose those ties when the institution is removed, because they had them only through it. An assumption, not a finding; off by default. With it off, a test shows its figure under it where it differs.</span></label>
   <p class="vtxt">Each test removes part of the documented network and recalculates the whole map. The ring shows the chance the operation still runs as the record documents it, 1991–2019; its colour is the verdict (green runs, yellow weakened or crippled, red very unlikely or not at all). Where a test moves the 2008 deal or the 2019 arrest, that is shown too. Tap a test to run it on the map.</p>
   <div class="vtlist">${rows}</div>
   <h3 class="vsec">Who could take over?</h3><p class="vtxt">These tests remove a hub, then ask which documented nodes sit at or beside the ties that were lost. They rank documented position, not who did or would have done anything.</p><div class="vtlist">${succTestRows()}</div>
   <h3 class="vsec">Who could have sat in his place?</h3><p class="vtxt">These tests put someone else in Epstein's place and keep only the ties that would have carried over.</p><div class="vtlist">${seatRows()}</div>
   <div class="vbtns"><button class="vbtn" type="button" data-v="how">How the chances are computed</button><button class="vbtn" type="button" data-v="close">Close</button></div>`); }
+vCard.addEventListener('change', e=>{ if(e.target&&e.target.id==='vstanding'){ const before=vScore(removed).P; vStanding=e.target.checked; try{ localStorage.setItem('ep_standing_v1', vStanding?'1':'0'); }catch(_){} vTestCache=null; vInstCache={}; vRefresh(); vTestsTable(); vSignal('Standing reading '+(vStanding?'on':'off'), before); } });
 vCard.addEventListener('click', e=>{ const sb=e.target.closest('[data-succ]'); if(sb){ vClose(); vRunSucc(+sb.dataset.succ); return; } const b=e.target.closest('[data-test]'); if(!b) return; vClose(); vRunTest(+b.dataset.test); });
 function vAssess(x){ const col=vCollapsed(), R=vScore(removed);
   const ri=VTESTS.indexOf(x.t), rg=EP_RANGES[ri];
@@ -1213,6 +1226,15 @@ function intro(){
 /* ---------- stored node profile + query ---------- */
 const li=a=>a&&a.length?'<ul class="pl">'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'<span class="pn">none on the record</span>';
 const pct=x=>x==null?'—':Math.round(x*100)+'%';
+let vInstCache={};
+function vInst(id){ if(vInstCache[id]) return vInstCache[id]; const s0=vStanding;
+  const a=vRunScenario({ids:()=>[id]}, ()=>{ vStanding=false; return vScore(removed).P; }), b=vRunScenario({ids:()=>[id]}, ()=>{ vStanding=true; return vScore(removed).P; });
+  vStanding=s0; return vInstCache[id]={a,b}; }
+function vStandingLines(id){ let h=''; const S=VB.standing[id];
+  if(S) h+=`<dt>In what capacity</dt><dd>Dealt with him through ${S.via.map(i=>esc((N.get(i)||{}).name||i)).join(' and ')}${S.why.length?': '+S.why.map(esc).join('; '):''}. Under the standing reading these ties go if ${S.via.length>1?'those are':'it is'} removed.</dd>`;
+  const ppl=Object.entries(VB.standing).filter(([p,x])=>x.via.includes(id)).map(([p])=>p);
+  if(ppl.length){ const c=vInst(id); h+=`<dt>Its people's ties</dt><dd>${ppl.map(p=>esc((N.get(p)||{}).name||p)).join(', ')} dealt with him through it. Removed: ${Math.round(c.a)}% runs${Math.round(c.b)!==Math.round(c.a)?`; ${Math.round(c.b)}% under the standing reading, with their ties gone too`:'; the same under the standing reading'}.</dd>`; }
+  return h; }
 function profile(n){
   const q=n.qop; if(!q) return '';
   const deg=x=>x==null?'no documented route':x===0?'—':x+(x===1?' step':' steps');
@@ -1228,6 +1250,7 @@ function profile(n){
   if(q.loops.length) h+=`<dt>Loops</dt><dd>${li(q.loops)}</dd>`;
   const v=Object.entries(q.volumes||{}); if(v.length) h+=`<dt>Elsewhere in the library</dt><dd>${v.map(([k,c])=>esc(k)+' ('+c+')').join(', ')}</dd>`;
   if(q.functions.length) h+=`<dt>Network function</dt><dd>${q.functions.map(esc).join(', ')}</dd>`;
+  h+=vStandingLines(n.id);
   if(q.whatif) h+=`<dt>If removed</dt><dd>${esc(q.whatif.verdict)}: ${q.whatif.P}% runs${q.whatif.drop>=0.5?' (down '+q.whatif.drop+')':''}${q.whatif.deal!=null&&q.whatif.deal<100?' · 2008 deal '+q.whatif.deal+'% as likely':''}${q.whatif.account!=null&&q.whatif.account<100?' · brought to account '+q.whatif.account+'% as likely':''}</dd>`;
   h+=`<dt>Sources</dt><dd>${q.sources.distinct} distinct, ${q.sources.doj_efta} DOJ release documents</dd>`;
   if(q.open_leads.length) h+=`<dt>Open leads</dt><dd>${li(q.open_leads)}</dd>`;
