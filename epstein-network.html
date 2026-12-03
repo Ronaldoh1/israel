@@ -389,6 +389,13 @@ VB.standing = (()=>{ const ids=new Set((DATA.nodes||[]).map(n=>n.id)), S={"stale
     const why=(DATA.edges||[]).filter(e=>((e.f===p&&v.includes(e.t))||(e.t===p&&v.includes(e.f)))&&e.label).map(e=>e.label);
     out[p]={via:v, why}; } return out; })();
 let vStanding = false; try{ vStanding = localStorage.getItem('ep_standing_v1')==='1'; }catch(e){}
+/* wealth_power_dec3: a person of wealth is removed with the vehicles the record says they owned or controlled */
+VB.vehicles = (()=>{ const ids=new Set((DATA.nodes||[]).map(n=>n.id)), V={"wexner": ["new_albany_co", "wexner_foundation"], "black": ["bv70"], "edr_owner": ["rothschild_group"], "barak": ["ergo_ltd"], "kushner": ["observer"], "brunel": ["mc2"], "brockman": ["edge"]}, out={};
+  for(const [p,vs] of Object.entries(V)){ if(!ids.has(p)) continue; const v=vs.filter(i=>ids.has(i)); if(!v.length) continue;
+    const why=(DATA.edges||[]).filter(e=>((e.f===p&&v.includes(e.t))||(e.t===p&&v.includes(e.f)))&&e.label).map(e=>e.label);
+    out[p]={v, why}; } return out; })();
+let vWealth = true;
+function vWealthRem(rem){ if(!vWealth) return rem; const r=new Set(rem); for(const [p,W] of Object.entries(VB.vehicles)) if(r.has(p)) W.v.forEach(x=>r.add(x)); return r; }
 function vStandingRem(rem){ if(!vStanding) return rem; const r=new Set(rem); for(const [p,S] of Object.entries(VB.standing)) if(!r.has(p)&&S.via.every(i=>r.has(i))) r.add(p); return r; }
 const VKEY = 'ep_removed_v1', VINTRO = 'ep_model_intro_v1';
 const VENT = new Set(VB.ent), VK = -Math.log(1-VB.cal);
@@ -414,7 +421,7 @@ function vBase(rem, after){ const live=vAlive(rem), cap=VB.channels.map(()=>0);
   pc[6]=ry.reduce((a,b)=>a+b,0)/ry.length;
   const eff=pc.map((p,i)=>VB.cover.includes(i)?0.5+0.5*p:p);
   return {P:100*eff.reduce((a,b)=>a*b,1), pc, cap, gone}; }
-function vScore(rem0){ const rem=vStandingRem(new Set(rem0));
+function vScore(rem0){ const rem=vStandingRem(vWealthRem(new Set(rem0)));
   if(rem.has('epstein')){ const R=vBase(rem); return Object.assign(R,{deal:null, arrest:null, account:null, decisions:[]}); }
   const [D1,D2]=VB.decisions, c=(D,r)=>vDecisionChance(D,r);
   const p10=c(D1,new Set())[0], [p1,d1]=c(D1,rem); let r1=p10?Math.min(1,p1/p10):1; if(rem.has('npa')) r1=0;
@@ -626,6 +633,8 @@ function vIntro(){
   <h4>6. Two decisions</h4>
   <p class="vtxt"><b>${esc(D1.name)}</b>, decided by Alexander Acosta. ${esc(D1.why)} On the record its chance is the push over push plus resistance: ${Math.round(p1*100)}%; the readings show it relative to that. If Acosta is removed an unnamed successor decides, with one unit added to each side, and Lefkowitz's personal approaches to Acosta do not pass to him. Without the deal, the case is taken to go federal in 2008, so the operation's ties that begin after 2008 never happen.</p>
   <p class="vtxt"><b>${esc(D2.name)}</b>, decided by Geoffrey Berman's office. ${esc(D2.why)} On the record: ${Math.round(p2*100)}%. "Brought to account" is the chance of either: a federal case in 2008, or, with the deal, the 2019 arrest.</p>
+  <h4>Money does not move alone</h4>
+  <p class="vtxt">A fortune is held in companies, foundations and partnerships, and it opens doors through them. So when the model removes a person of wealth, it removes what the record says they owned or controlled with them, as it has always done for Epstein's own trusts and companies: the Wexner Foundation and the New Albany Company with Les Wexner, BV70 with Leon Black, the Edmond de Rothschild group with its owner Benjamin de Rothschild, Ergo Ltd. with Ehud Barak, the New York Observer with Jared Kushner, MC2 with Jean-Luc Brunel and the Edge Foundation with John Brockman. Firms with other owners (Apollo, Valar Ventures) stay. Each test and profile also shows what removing the person alone would give, with those left standing, for comparison.</p>
   <h4>The standing reading</h4>
   <p class="vtxt">Some people dealt with him for an institution: a banker on his account, a chief executive whose firm signed with him, a lab director whose lab took his money, a lawyer at the firm that represented him. Remove one of them alone and the institution's own tie stays, because another banker or partner would have handled it. The standing reading, a switch in the tests panel, adds the other half: remove the institution and the ties its people had with him in that capacity go too, because they had them only through it. It is the same principle the Road to 1948 map applies to the Balfour Declaration, which went to Walter Rothschild for his family's standing. ${Object.keys(VB.standing).length} people are listed, each only where the record states the capacity; contested ones are left out (Ruemmler at Latham, which says Epstein was never its client; Karp at Paul Weiss, which says it was adverse to him). It is an assumption, labelled as one.</p>
   <h4>7. The verdict</h4>
@@ -762,11 +771,13 @@ let vTestCache=null;
 function vRunScenario(t, fn){ const r0=new Set(removed); removed.clear(); t.ids().forEach(x=>{ if(N.get(x)) removed.add(x); }); const out=fn(); removed.clear(); r0.forEach(x=>removed.add(x)); return out; }
 function vTestResults(){ if(vTestCache) return vTestCache; vTestCache=VTESTS.map(t=>vRunScenario(t,()=>{ const R=vScore(removed), o={t, R, v:vVerdict(R.P)};
     const s0=vStanding; vStanding=true; if(vStandingRem(removed).size!==removed.size){ const R2=vScore(removed); if(Math.abs(R2.P-R.P)>=0.5) o.rs=R2; } vStanding=s0;
-    if(!s0&&o.rs===undefined) o.rs=null; return o; })); return vTestCache; }
+    if(!s0&&o.rs===undefined) o.rs=null;
+    if(vWealthRem(removed).size!==removed.size){ vWealth=false; const R3=vScore(removed); vWealth=true; if(Math.abs(R3.P-R.P)>=0.5) o.alone=R3; }
+    return o; })); return vTestCache; }
 function vRing(v, label){ const [lc]=vLight(label), r=15, c=2*Math.PI*r, f=Math.max(0,Math.min(1,v/100));
   return `<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--line)" stroke-width="5"/><circle cx="22" cy="22" r="${r}" fill="none" stroke="${lc}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(c*f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 22 22)"/><text x="22" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">${Math.round(v)}</text></svg>`; }
 function vTestsTable(){
-  const rows=vTestResults().map((x,i)=>`<button class="vtrow" type="button" data-test="${i}">${vRing(x.R.P, x.v)}<span class="vtq"><b>${esc(x.t.q)}</b><small><span class="vtl" style="background:${vLight(x.v)[0]}"></span>${esc(x.v)} · ${Math.round(x.R.P)}% runs${x.R.deal!=null&&x.R.deal<0.995?` · deal ${vPct(x.R.deal)}`:''}${x.R.account!=null&&x.R.account<0.995?` · brought to account ${vPct(x.R.account)}`:''}${x.rs?` · standing reading ${Math.round(x.rs.P)}% runs`:''}</small></span><span class="vtgo" aria-hidden="true">›</span></button>`).join('');
+  const rows=vTestResults().map((x,i)=>`<button class="vtrow" type="button" data-test="${i}">${vRing(x.R.P, x.v)}<span class="vtq"><b>${esc(x.t.q)}</b><small><span class="vtl" style="background:${vLight(x.v)[0]}"></span>${esc(x.v)} · ${Math.round(x.R.P)}% runs${x.R.deal!=null&&x.R.deal<0.995?` · deal ${vPct(x.R.deal)}`:''}${x.R.account!=null&&x.R.account<0.995?` · brought to account ${vPct(x.R.account)}`:''}${x.rs?` · standing reading ${Math.round(x.rs.P)}% runs`:''}${x.alone?` · the person alone, companies left standing: ${Math.round(x.alone.P)}%`:''}</small></span><span class="vtgo" aria-hidden="true">›</span></button>`).join('');
   vOpen(`<div class="kind">Tests</div><h3 id="vmH">What would have happened if…</h3>
   <label class="vtxt" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="vstanding"${vStanding?' checked':''} style="margin-top:3px"><span>Standing reading: people who dealt with him for an institution (a banker on his account, a chief executive whose firm signed with him, a lab director whose lab took his money) lose those ties when the institution is removed, because they had them only through it. An assumption, not a finding; off by default. With it off, a test shows its figure under it where it differs.</span></label>
   <p class="vtxt">Each test removes part of the documented network and recalculates the whole map. The ring shows the chance the operation still runs as the record documents it, 1991–2019; its colour is the verdict (green runs, yellow weakened or crippled, red very unlikely or not at all). Where a test moves the 2008 deal or the 2019 arrest, that is shown too. Tap a test to run it on the map.</p>
@@ -1230,7 +1241,12 @@ let vInstCache={};
 function vInst(id){ if(vInstCache[id]) return vInstCache[id]; const s0=vStanding;
   const a=vRunScenario({ids:()=>[id]}, ()=>{ vStanding=false; return vScore(removed).P; }), b=vRunScenario({ids:()=>[id]}, ()=>{ vStanding=true; return vScore(removed).P; });
   vStanding=s0; return vInstCache[id]={a,b}; }
-function vStandingLines(id){ let h=''; const S=VB.standing[id];
+let vAloneCache={};
+function vAloneLine(id){ const W=VB.vehicles[id]; if(!W) return '';
+  if(!vAloneCache[id]){ const a=vRunScenario({ids:()=>[id]}, ()=>vScore(removed).P), b=vRunScenario({ids:()=>[id]}, ()=>{ vWealth=false; const x=vScore(removed).P; vWealth=true; return x; }); vAloneCache[id]={a,b}; }
+  const c=vAloneCache[id];
+  return `<dt>What goes with this person</dt><dd>${W.v.map(i=>esc((N.get(i)||{}).name||i)).join(' and ')}${W.why.length?' ('+W.why.map(esc).join('; ')+')':''}. Money does not move alone, so removing this person removes what they owned or controlled. Removed whole: ${Math.round(c.a)}% runs${Math.round(c.b)!==Math.round(c.a)?`; the person alone, with these left standing, ${Math.round(c.b)}%`:'; the same as the person alone'}.</dd>`; }
+function vStandingLines(id){ let h=vAloneLine(id); const S=VB.standing[id];
   if(S) h+=`<dt>In what capacity</dt><dd>Dealt with him through ${S.via.map(i=>esc((N.get(i)||{}).name||i)).join(' and ')}${S.why.length?': '+S.why.map(esc).join('; '):''}. Under the standing reading these ties go if ${S.via.length>1?'those are':'it is'} removed.</dd>`;
   const ppl=Object.entries(VB.standing).filter(([p,x])=>x.via.includes(id)).map(([p])=>p);
   if(ppl.length){ const c=vInst(id); h+=`<dt>Its people's ties</dt><dd>${ppl.map(p=>esc((N.get(p)||{}).name||p)).join(', ')} dealt with him through it. Removed: ${Math.round(c.a)}% runs${Math.round(c.b)!==Math.round(c.a)?`; ${Math.round(c.b)}% under the standing reading, with their ties gone too`:'; the same under the standing reading'}.</dd>`; }
