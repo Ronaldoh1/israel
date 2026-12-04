@@ -104,7 +104,7 @@ PREP_JS = r"""
     const id = b.getAttribute('data-go') ? 'bk-' + b.getAttribute('data-go') : b.getAttribute('data-ch') != null ? 'bk-ch-' + b.getAttribute('data-ch') : b.getAttribute('data-go-id') === 'intro' ? 'bk-intro' : '';
     if (id) a.href = '#' + id; a.innerHTML = b.innerHTML; b.replaceWith(a);
   });
-  pg.querySelectorAll('#bk-contents p.d').forEach(p => { if (/Page numbers count|تحتسب أرقام الصفحات/.test(p.textContent)) p.remove(); });
+  pg.querySelectorAll('#bk-contents p.d').forEach(p => { if (/Page numbers count|تحتسب أرقام الصفحات|Los números de página cuentan/.test(p.textContent)) p.remove(); });
   /* links into the simulation are plain words in print */
   pg.querySelectorAll('a.bk-x').forEach(a => { const s = document.createElement('span'); s.textContent = a.textContent; a.replaceWith(s); });
   pg.querySelectorAll('button').forEach(b => { const s = document.createElement('span'); s.innerHTML = b.innerHTML; b.replaceWith(s); });
@@ -157,6 +157,21 @@ def text_hash(b):
 
 def rights_html(b, fp):
     t = esc(b['title'])
+    if b.get('lang') == 'es':
+        return ('<h2>Derechos y permisos</h2>'
+                '<p>© ' + YEAR + ' ' + esc(AUTHOR) + '. Todos los derechos reservados. <i>' + t + '</i> forma parte de la serie <i>La arquitectura de Israel</i> (The Israel Architecture), '
+                'publicada gratuitamente por Observe The System a través de la Biblioteca de la Verdad ✨.</p>'
+                '<p><b>Esta edición en español es una traducción automática</b> revisada con un glosario fijo de términos. Ante cualquier diferencia, la referencia es el texto en inglés, disponible en ' + SITE + '. '
+                'Los títulos de las fuentes en las notas y la bibliografía van en su idioma original.</p>'
+                '<p><b>Puedes</b> leer, imprimir y compartir este PDF completo y sin cambios; citar pasajes breves con atribución a '
+                + esc(AUTHOR) + ' y un enlace a ' + SITE + '; y enlazar cualquier parte del libro.</p>'
+                '<p><b>No puedes</b>, sin permiso por escrito, volver a publicar el libro o partes sustanciales con otro nombre, venderlo, modificarlo ni presentar su investigación, estructura, figuras o diagramas como trabajo propio. '
+                'Las fuentes que cita pertenecen a sus autores y están al alcance de todos; lo protegido aquí es la redacción, la selección, el orden y las figuras de este libro.</p>'
+                '<p><b>Para citar este libro:</b> ' + esc(AUTHOR) + ', <i>' + t + '</i>, La arquitectura de Israel, ' + VL(b) + ' (Observe The System, '
+                + esc(EDITION) + ', edición en español), ' + SITE + '.</p>'
+                '<p><b>Permisos y correcciones:</b> TikTok @chosenron13 · Instagram @chosen.ron13 · ' + SITE + '</p>'
+                '<p><b>Esta edición:</b> ' + esc(EDITION) + '. Huella de su texto (SHA-256), registrada con la fecha en ' + SITE + '/pdf/manifest.json:</p>'
+                '<p class="fp">' + fp + '</p>')
     if b.get('lang') == 'ar':
         return ('<h2>الحقوق والأذونات</h2>'
                 '<p>© ' + YEAR + ' ' + esc(AUTHOR) + '. جميع الحقوق محفوظة. <i>' + t + '</i> جزء من سلسلة <i>هندسة إسرائيل</i> (The Israel Architecture)، '
@@ -190,6 +205,7 @@ def VL(b):
     v = b.get('vol')
     if not v: return 'a volume of the library'
     if b.get('lang') == 'ar': return 'المجلد ' + ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس'][int(v)] if int(v) <= 5 else 'المجلد ' + str(v)
+    if b.get('lang') == 'es': return 'Volumen ' + {1:'I',2:'II',3:'III',4:'IV',5:'V'}.get(int(v), str(v))
     n = int(v); vals = [(1000,'M'),(900,'CM'),(500,'D'),(400,'CD'),(100,'C'),(90,'XC'),(50,'L'),(40,'XL'),(10,'X'),(9,'IX'),(5,'V'),(4,'IV'),(1,'I')]
     r = ''
     for a, s in vals:

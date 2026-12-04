@@ -242,7 +242,8 @@ def translated(src, lang, cfg):
     'sec'(chapter id) -> folder of its sections, 'intro'(chapter id, index) -> path, 'outro'(chapter id, index, last) -> path, 'book_intro' path.
     Paths are relative to book/i18n/<lang>/ and have no .html."""
     D = os.path.join(ROOT, 'book', 'i18n', lang)
-    J = lambda f: json.load(open(os.path.join(D, f), encoding='utf-8')) if f and os.path.exists(os.path.join(D, f)) else {}
+    A = os.path.join(ROOT, 'book', 'i18n', 'ar')  # the English sources and SVGs extracted for translation are shared, under ar/
+    J = lambda f: json.load(open(os.path.join(D, f) if os.path.exists(os.path.join(D, f)) else os.path.join(A, f), encoding='utf-8')) if f and (os.path.exists(os.path.join(D, f)) or os.path.exists(os.path.join(A, f))) and not (f.startswith(('myth_', 'svg_road_')) and not os.path.exists(os.path.join(D, f))) else {}
     meta, myth, svgs = J(cfg['meta']), J(cfg['myth']), J(cfg['svgs'])
     smap = dict(meta.get('svg', {})); smap.update(J(cfg.get('svgmap')))
     tw = sorted(smap.items(), key=lambda kv: -len(kv[0]))
@@ -284,6 +285,10 @@ TRANS = {}
 CFG = {('baseline', 'ar'): {'meta': 'meta.json', 'myth': 'myth_ar.json', 'svgs': 'svgs_en.json', 'sec': lambda c: 'ch01',
                             'intro': lambda c, k: 'ch01/_intro_' + c, 'outro': lambda c, k, last: 'ch01/_outro' if last else '', 'book_intro': 'ch01/_intro'},
        ('road1948', 'ar'): {'meta': 'meta_road.json', 'myth': 'myth_road_ar.json', 'svgs': 'svgs_road_en.json', 'svgmap': 'svg_road_ar.json', 'sec': lambda c: c,
+                            'intro': lambda c, k: c + '/_intro', 'outro': lambda c, k, last: c + '/_outro', 'book_intro': '_book/rd_intro'},
+       ('baseline', 'es'): {'meta': 'meta.json', 'myth': 'myth_es.json', 'svgs': 'svgs_en.json', 'sec': lambda c: 'ch01',
+                            'intro': lambda c, k: 'ch01/_intro_' + c, 'outro': lambda c, k, last: 'ch01/_outro' if last else '', 'book_intro': 'ch01/_intro'},
+       ('road1948', 'es'): {'meta': 'meta_road.json', 'myth': 'myth_road_es.json', 'svgs': 'svgs_road_en.json', 'svgmap': 'svg_road_es.json', 'sec': lambda c: c,
                             'intro': lambda c, k: c + '/_intro', 'outro': lambda c, k, last: c + '/_outro', 'book_intro': '_book/rd_intro'}}
 for b0 in list(books):
     for (bid, lg), cfg in CFG.items():
