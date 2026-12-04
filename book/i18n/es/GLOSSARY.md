@@ -12,7 +12,7 @@ Register: Latin American Spanish (español latinoamericano neutro), clear and pl
 7. Book, newspaper and law titles: use the established Spanish title if one exists, otherwise translate, original in parentheses at first mention in each file.
 8. People's names: keep the standard Spanish spellings (Teodoro Herzl → Theodor Herzl stays Theodor Herzl; Arabic names in their usual Latin forms: Yusuf Diya al-Khalidi, Izz ad-Din al-Qassam, Hajj Amin al-Husseini).
 9. "Sources:" → "Fuentes:"; "Source:" → "Fuente:".
-10. Code: text inside `<pre>` and `<code>` is program code. Leave it exactly as is (you may translate only `//` and `/* */` comments inside it).
+10. Code: text inside `<pre>` is program code. Leave it exactly as is (you may translate only `//` and `/* */` comments inside it). A short `<code>` element is program code only if it holds an identifier or code (camelCase, `objc_msgSend`, `method_exchangeImplementations`); a `<code>` label made of ordinary English words (for example a caption inside a figure) is reader-visible text: translate it.
 11. Arrows and direction: Spanish reads left to right, so keep → as in the English.
 
 ## Terms
