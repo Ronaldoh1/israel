@@ -29,6 +29,15 @@ LIB = json.loads(re.search(r'<script[^>]*id="book_data"[^>]*>(.*?)</script>', sr
 AUTHOR = LIB.get('author') or 'Ron Hernandez'
 EDITION = LIB.get('edition') or ''
 YEAR = str(datetime.date.today().year)
+def edition_in(lang):
+    MON = ['January','February','March','April','May','June','July','August','September','October','November','December']
+    L = {'es': ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+         'ar': ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']}.get(lang)
+    e = LIB.get('edition') or ''
+    if not L: return e
+    for i, m in enumerate(MON):
+        if e.startswith(m + ' '): return (L[i] + ' de ' if lang == 'es' else L[i] + ' ') + e[len(m) + 1:]
+    return e
 
 # ---------- fonts: the reader asks Google Fonts; the PDF gets the same families from tools/pdf_fonts ----------
 FAM = {'literata': 'Literata', 'eb-garamond': 'EB Garamond', 'inter': 'Inter', 'montserrat': 'Montserrat',
@@ -157,6 +166,7 @@ def text_hash(b):
 
 def rights_html(b, fp):
     t = esc(b['title'])
+    EDITION = edition_in(b.get('lang'))
     if b.get('lang') == 'es':
         return ('<h2>Derechos y permisos</h2>'
                 '<p>© ' + YEAR + ' ' + esc(AUTHOR) + '. Todos los derechos reservados. <i>' + t + '</i> forma parte de la serie <i>La arquitectura de Israel</i> (The Israel Architecture), '
