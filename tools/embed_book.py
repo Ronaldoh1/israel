@@ -235,6 +235,53 @@ for c in CH:
         vol += 1
 
 books += sorted(SERIES, key=lambda b: b['vol'])
+
+# ---- Translated editions (book/i18n/<lang>/): hidden from the shelf, opened from the language choice on a volume's downloads ----
+def translated(src, lang, folder):
+    D = os.path.join(ROOT, 'book', 'i18n', lang)
+    if not os.path.isdir(os.path.join(D, folder)): return None
+    meta = json.load(open(os.path.join(D, 'meta.json'), encoding='utf-8'))
+    myth = json.load(open(os.path.join(D, 'myth_%s.json' % lang), encoding='utf-8')) if os.path.exists(os.path.join(D, 'myth_%s.json' % lang)) else {}
+    svgs = json.load(open(os.path.join(D, 'svgs_en.json'), encoding='utf-8')) if os.path.exists(os.path.join(D, 'svgs_en.json')) else {}
+    tw = sorted(meta.get('svg', {}).items(), key=lambda kv: -len(kv[0]))
+    def svg(key):
+        t = svgs.get(key, '')
+        for en, tr in tw:
+            for q in ('>', '"'):  # text nodes and aria-label/title attributes
+                t = t.replace(q + en + ('<' if q == '>' else '"'), q + tr + ('<' if q == '>' else '"'))
+        return t
+    ids = {x['s'] for c in src['chapters'] for x in c['sections']}
+    pre = lang + '__'
+    def fix(h):
+        h = re.sub(r'<!--SVG:([A-Za-z0-9_]+)-->', lambda m: svg(m.group(1)), h)
+        return re.sub(r'\[scene:([^|\]]+)', lambda m: '[scene:' + (pre + m.group(1) if m.group(1) in ids else m.group(1)), h)
+    def rd(name):
+        return read(os.path.join(D, folder, name + '.html'))
+    missing = [x['s'] for c in src['chapters'] for x in c['sections'] if not rd(x['s'])]
+    if missing:
+        print('  %s edition of %s incomplete, %d sections missing (first: %s); not built' % (lang, src['id'], len(missing), missing[0])); return None
+    chs = []
+    for k, c in enumerate(src['chapters']):
+        secs = []
+        for x in c['sections']:
+            t = rd(x['s']); m = re.match(r'\s*<h2>(.*?)</h2>\s*', t, re.S)
+            y = {'s': pre + x['s'], 'scene': x.get('scene') or x['s'], 'h': re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else x['h'], 'html': fix(t[m.end():] if m else t)}
+            if x['s'] in myth: y['myth'] = {'tld': myth[x['s']]['tld'], 'rec': fix(myth[x['s']]['rec'])}
+            secs.append(y)
+        chs.append({'id': pre + c['id'], 'label': 'الفصل %d' % (k + 1), 'title': meta['chapters'].get(c['id'], c['title']), 'span': '',
+                    'intro': fix(rd('_intro_' + c['id']) or ''), 'outro': '', 'sections': secs})
+    chs[-1]['outro'] = fix(rd('_outro')); chs[-1]['outroTitle'] = meta['book'].get('outroTitle', '')
+    b = dict(src); b.update({'id': src['id'] + '-' + lang, 'lang': lang, 'dir': 'rtl' if lang == 'ar' else 'ltr', 'hidden': True, 'orig': src['id'],
+              'title': meta['book']['title'], 'subtitle': meta['book']['subtitle'], 'span': meta['book']['span'],
+              'intro': fix(rd('_intro')), 'chapters': chs, 'first': pre + src['chapters'][0]['sections'][0]['s']})
+    return b
+TRANS = {}
+for b0 in list(books):
+    if b0['id'] == 'baseline':
+        tb = translated(b0, 'ar', 'ch01')
+        if tb: books.append(tb); TRANS.setdefault('baseline', []).append('ar'); print('  Arabic edition of The Baseline: %d chapters, %d sections' % (len(tb['chapters']), sum(len(c['sections']) for c in tb['chapters'])))
+for b0 in books:
+    if TRANS.get(b0['id']): b0['langs'] = TRANS[b0['id']]
 import datetime
 lib = {'edition': datetime.date.today().strftime('%B %Y'), 'author': 'Ron Hernandez', 'cites': CITES, 'title': 'The Israel Architecture', 'tagline': 'A library of the documented record, in reading order. Every volume ties each claim to its source.',
        'note': 'The documented record, told in order, with every claim tied to its source. Tap a note number to see it, a name in a figure for its detail, or the + button for contents, bookmarks and notes.',

@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Check a translated section against its English source: same tag sequence, same [cite:] markers,
+same [scene:id] targets, same SVG placeholders, and Arabic text present.
+Usage: python3 tools/i18n_check.py ar file.html [file2.html ...]   (files under book/i18n/<lang>/ch01)"""
+import sys,re,os
+lang=sys.argv[1]; bad=0
+for f in sys.argv[2:]:
+    f=os.path.basename(f)
+    src=open(f'book/i18n/{lang}/src/{f}').read()
+    p=f'book/i18n/{lang}/ch01/{f}'
+    if not os.path.exists(p): print('MISSING',f); bad+=1; continue
+    out=open(p).read()
+    tags=lambda s:[re.sub(r'\s+(alt|title|aria-label)="[^"]*"','',t) for t in re.findall(r'<[^>]+>',s)]
+    errs=[]
+    if tags(src)!=tags(out): errs.append('tag sequence differs')
+    if re.findall(r'\[cite:[a-z_0-9]+\]',src)!=re.findall(r'\[cite:[a-z_0-9]+\]',out): errs.append('cite markers differ')
+    if re.findall(r'\[scene:([^\]|]+)',src)!=re.findall(r'\[scene:([^\]|]+)',out): errs.append('scene targets differ')
+    if lang=='ar':
+        t=re.sub(r'<[^>]+>|\[[^\]]*\]','',out); ar=len(re.findall(r'[؀-ۿ]',t)); lat=len(re.findall(r'[A-Za-z]',t))
+        if ar < 3*lat: errs.append(f'too little Arabic (ar {ar}, latin {lat})')
+    if errs: bad+=1; print('FAIL',f,'; '.join(errs))
+    else: print('ok',f)
+sys.exit(1 if bad else 0)
