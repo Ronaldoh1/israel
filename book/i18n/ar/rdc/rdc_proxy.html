@@ -1,0 +1,27 @@
+<h2>NSProxy: الوكالة في الوسط</h2>
+<p><code>NSProxy</code> كائن ليس هو الشيء الحقيقي. إنه يقوم مقام كائن آخر ويحيل إليه كل رسالة يتلقاها. ومن يخاطب الوكيل يخاطب في الحقيقة ما يقف خلفه.</p>
+<figure class="fig-code"><figcaption>هيئة واحدة معترف بها بين حكومة الانتداب والحركة</figcaption><div class="cbar"><i></i><i></i><i></i><b>JewishAgency.m</b></div><pre><span class="k">@interface</span> <span class="t">JewishAgency</span> : <span class="t">NSProxy</span>
+<span class="c">// المنظمة الصهيونية؛</span>
+<span class="c">// والوكالة نفسها منذ 1929</span>
+<span class="k">@property</span> (<span class="k">strong</span>) <span class="k">id</span> target;
+<span class="k">@end</span>
+
+<span class="k">@implementation</span> <span class="t">JewishAgency</span>
+- (<span class="k">void</span>)forwardInvocation:
+    (<span class="t">NSInvocation</span> *)call {
+  [call <span class="m">invokeWithTarget</span>:<span class="k">self</span>.target];
+}
+<span class="k">@end</span>
+
+<span class="c">// الإدارة تخاطبها...</span>
+[mandateGov <span class="m">consult</span>:jewishAgency
+  <span class="m">on</span>:<span class="s">@&quot;the national home&quot;</span>]; <span class="c">// المادة 4</span>
+[mandateGov <span class="m">arrange</span>:jewishAgency
+  <span class="k">for</span>:<span class="s">@&quot;public works&quot;</span>];     <span class="c">// المادة 11</span>
+
+<span class="c">// ...وهي تحيل إلى الحركة</span>
+<span class="c">// وإلى القوة التي كانت تقودها:</span>
+[jewishAgency <span class="m">command</span>:<span class="t">Haganah</span>];
+  <span class="c">// قيادة متكافئة منذ 1931</span>
+[jewishAgency.chairman declareState];
+  <span class="c">// بن غوريون، 14 مايو 1948</span></pre><div class="plain"><h5>بلغة بسيطة</h5><p>اعترفت المادة 4 من صك الانتداب بـ«وكالة يهودية مناسبة» هيئةً عامة لتقديم المشورة إلى الإدارة والتعاون معها، وأتاحت المادة 11 للإدارة أن تعقد معها ترتيبات للأشغال العامة. وتولّت المنظمة الصهيونية هذا الدور، ثم أُنشئت الوكالة اليهودية بمعناها الدقيق في 1929.</p><p>وُضعت الهاغاناه تحت قيادة متكافئة في 1931. وأعلن دافيد بن غوريون، رئيس اللجنة التنفيذية للوكالة اليهودية والرئيس الفعلي للمجتمع اليهودي في فلسطين، قيام الدولة في 14 مايو 1948. فالهيئة التي اعترف بها الانتداب شريكاً له صارت حكومة الدولة المنتظرة.</p><p>لم يكن ثمة مقابل عربي. عرضت بريطانيا «وكالة عربية» في 1923، يختار أعضاءها مندوبها السامي، ورُفض العرض في أكتوبر 1923.</p></div><p class="fig-src">المصادر: [cite:rs_md_avalon] [cite:wiki_palestine_office] [cite:rs_rd3_ej_haganah] [cite:mexico_arms_1948] [cite:rs_rd5_jvl_declaration] [cite:rs_lc_cojs_arabagency]</p></figure>

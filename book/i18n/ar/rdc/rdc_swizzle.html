@@ -1,0 +1,32 @@
+<h2>تبديل الأساليب: وطن عمل كدولة</h2>
+<p>يبدّل التبديل الشيفرة الكامنة خلف أسلوب ما بينما يبقى اسمه كما هو. كل من يستدعيه ما زال يطلب الشيء نفسه ويحصل على شيء مختلف، ولا شيء يتغير على السطح.</p>
+<figure class="fig-code"><figcaption>الكلمة العلنية والبرنامج الكامن خلفها</figcaption><div class="cbar"><i></i><i></i><i></i><b>NationalHome.m</b></div><pre><span class="k">@implementation</span> <span class="t">NationalHome</span>
+- (<span class="k">void</span>)build {
+  <span class="c">// الكلمة المنشورة: «وطن»</span>
+  <span class="c">// (بازل 1897، بلفور 1917)</span>
+}
+- (<span class="k">void</span>)build_state {
+  <span class="c">// برنامج كتاب هرتسل</span>
+  <span class="c">// «الدولة اليهودية»، 1896</span>
+}
+<span class="k">@end</span>
+
+<span class="k">static</span> <span class="k">void</span> install(<span class="k">void</span>) {
+  <span class="t">Method</span> home = class_getInstanceMethod(
+    <span class="t">NationalHome</span>.<span class="k">class</span>,
+    <span class="k">@selector</span>(build));
+  <span class="t">Method</span> state = class_getInstanceMethod(
+    <span class="t">NationalHome</span>.<span class="k">class</span>,
+    <span class="k">@selector</span>(build_state));
+  method_exchangeImplementations(
+    home, state);
+}
+
+<span class="c">// الكتاب الأبيض 1922: ليست «يهودية</span>
+<span class="c">//   كما أن إنجلترا إنجليزية»</span>
+<span class="c">//   ‎-&gt; التسمية تصمد</span>
+<span class="c">// بلتيمور 1942: «كومنولث</span>
+<span class="c">//   يهودي»</span>
+<span class="c">//   ‎-&gt; البرنامج يظهر</span>
+<span class="c">// 1948 [nationalHome build]</span>
+<span class="c">//   تُرجع دولة</span></pre><div class="plain"><h5>بلغة بسيطة</h5><p>كان كتيّب هرتسل الصادر في 1896 بعنوان «الدولة اليهودية» (Der Judenstaat) ودعا إلى دولة. أما البرنامج الذي اعتُمد في بازل بعد عام فطلب بدلاً من ذلك «وطناً»، ووعد بلفور في 1917 بـ«وطن قومي». وفي 1922 نصّ الكتاب الأبيض البريطاني على أن فلسطين لن تصبح «يهودية كما أن إنجلترا إنجليزية».</p><p>وفي مايو 1942 دعا برنامج بلتيمور صراحةً إلى «كومنولث يهودي»، وهو أول مطلب علني صريح للحركة بالدولة، والأفضل قراءته بوصفه تتويجاً لبناء المؤسسات الذي سبقه لا بدايته. وبعد ست سنوات كان «الوطن» دولة.</p><p>لم يكن التبديل سرياً: فعنوان هرتسل كان علنياً منذ البداية. ما تسمّيه التقنية هو الفجوة الموثّقة بين الكلمة المستخدمة في الالتزامات العلنية والبرنامج الذي حملته تلك الالتزامات.</p></div><p class="fig-src">المصادر: [cite:herzl_judenstaat_1896] [cite:zionism_founding_1897] [cite:balfour_letter] [cite:wiki_churchill_wp_1922] [cite:biltmore_wiki] [cite:biltmore_medoff]</p></figure>
