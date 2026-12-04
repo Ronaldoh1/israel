@@ -1,0 +1,25 @@
+{
+ "volume": "ch01",
+ "verified": "2026-12-04",
+ "entries": [
+  {
+   "id": "pn_sources",
+   "stage": "ch01",
+   "topic": "The plain-language section on Semitic, antisemitism and the lineages",
+   "claims": [
+    {"text": "Obadiah 1:20 names Sepharad as a place where exiles from Jerusalem lived.", "strength": "primary", "sources": ["pn_obadiah20"]},
+    {"text": "Germany occupied Salonika from April 1941; its 50,000 Jews were deported to Auschwitz-Birkenau and murdered in March-August 1943. The Holocaust wiped out the great European centres of Sephardic (Judeo-Spanish) Jewry.", "strength": "scholarship", "sources": ["pn_ushmm_sephardi"]},
+    {"text": "Havatzelet, a Hebrew newspaper, was published in Jerusalem in 1863 and from 1870 to 1911; it reported on Jewish communities in nearby countries and carried material from the English and Yiddish press.", "strength": "primary", "sources": ["pn_nli_havatzelet"]},
+    {"text": "Britannica: today Ashkenazim make up more than 80 percent of the world's Jews; the name comes from Ashkenaz, Hebrew for Germany.", "strength": "scholarship", "sources": ["pn_britannica_ashkenazi"]},
+    {"text": "Carles Lalueza-Fox (MIT Press Reader, December 2025, adapted from Identity: What DNA Can Tell Us About Ourselves): genetic 'ancestry' is an approximation of genetic similarity to reference populations, which are constructs used for modelling; genetic ancestry is not a definitive marker of identity.", "strength": "scholarship", "sources": ["pn_lalueza_fox"]}
+   ],
+   "sources": [
+    {"key": "pn_obadiah20", "url": "https://www.biblegateway.com/verse/en/Obadiah%201:20", "label": "Obadiah 1:20 (Bible Gateway)"},
+    {"key": "pn_ushmm_sephardi", "url": "https://encyclopedia.ushmm.org/content/en/article/sephardi-jews-during-the-holocaust", "label": "US Holocaust Memorial Museum, Holocaust Encyclopedia — Sephardi Jews during the Holocaust"},
+    {"key": "pn_nli_havatzelet", "url": "https://www.nli.org.il/en/newspapers/hzt", "label": "National Library of Israel, Historical Jewish Press — Havatzelet (Jerusalem, 1863, 1870–1911)"},
+    {"key": "pn_britannica_ashkenazi", "url": "https://www.britannica.com/topic/ashkenazi", "label": "Encyclopaedia Britannica — Ashkenazi"},
+    {"key": "pn_lalueza_fox", "url": "https://thereader.mitpress.mit.edu/dna-and-its-discontents", "label": "Carles Lalueza-Fox, 'Genetic Ancestry Doesn't Tell Your Whole Story', The MIT Press Reader (18 Dec 2025)"}
+   ]
+  }
+ ]
+}

@@ -7210,7 +7210,7 @@ body.book-open #libBanner{display:none}
       f.innerHTML = '<figcaption>' + esc(t) + '</figcaption>' + C.panel(r.sec, {title:false, level:'h4'}) +
         '<p class="fig-src">From the dashboard <i>' + esc(r.d.title) + '</i>, compiled from this book’s sources.<br><button type="button" class="otsc otsc-open" data-dash="' + esc(r.id) + '">Open the full dashboard</button></p>';
     });
-    [].forEach.call(root.querySelectorAll('figure.fig-map'), function(f){
+    [].forEach.call(root.querySelectorAll('figure.fig-map[data-map]'), function(f){
       var id = f.getAttribute('data-map'), m = (window.MAPS || {})[id];
       if(!m){ try{ console.warn('Library figure: unknown map "' + id + '"'); }catch(e){} f.parentNode.removeChild(f); return; }
       f.innerHTML = '<figcaption>' + esc(m.title) + '</figcaption>' + C.map(m) +
