@@ -1,0 +1,39 @@
+{
+ "volume": "coldwar",
+ "verified": "2026-11-29",
+ "entries": [
+  {
+   "id": "cw2_audit",
+   "stage": "cw2",
+   "topic": "Angleton channel: replacement sources for claims formerly lumped under four unrelated cites",
+   "claims": [
+    {
+     "text": "Jerusalem Post, 24 May 1991, 'Agent Kollek in the shadows': Kollek, second-in-command at Israel's new Washington embassy, met Angleton at the Statler hotel; questioned for hours on Israel between East and West; 'gradually won the confidence of Angleton'; Angleton kept the Israel Desk, visited Israel often; Kollek called him 'a valuable friend of Israel, a trusted friend'.",
+     "strength": "reported",
+     "sources": [
+      "cw2_jpost_kollek1991"
+     ]
+    },
+    {
+     "text": "Wikipedia, James Jesus Angleton: from 1951 responsible for 'the Israel desk' as liaison with Mossad and Shin Bet (citing Morley, The Ghost); after his death, current and former heads of Mossad and Shin Bet held a secret tree-planting ceremony in his honour (citing Washington Post 1987); no claim that he passed CIA source identities to Israel; no Rome contacts with Zionist underground.",
+     "strength": "reference",
+     "sources": [
+      "cw2_wiki_angleton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "key": "cw2_jpost_kollek1991",
+     "url": "https://www.jpost.com/features/agent-kollek-in-the-shadows",
+     "label": "'Agent Kollek in the shadows', The Jerusalem Post, 24 May 1991"
+    },
+    {
+     "key": "cw2_wiki_angleton",
+     "url": "https://en.wikipedia.org/wiki/James_Jesus_Angleton",
+     "label": "Wikipedia, 'James Jesus Angleton'"
+    }
+   ]
+  }
+ ]
+}

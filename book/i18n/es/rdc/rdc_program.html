@@ -1,0 +1,33 @@
+<h2>El programa completo</h2>
+<p>Las cinco técnicas funcionaron al mismo tiempo, dentro de una estructura mayor: un Estado necesita dinero, tierra, gente, armas, diplomacia, organización y reconocimiento, y el <a href="road-network.html">mapa de red</a> trata cada uno como necesario. Escrito como un solo programa, con los resultados del propio mapa como salida:</p>
+<figure class="fig-code"><figcaption>El camino a 1948 como un solo programa, con los resultados del mapa de red</figcaption><div class="cbar"><i></i><i></i><i></i><b>Road1948.m</b></div><pre><span class="k">int</span> main(<span class="k">void</span>) {
+  [<span class="t">MandatePalestine</span> load];
+  [<span class="t">NationalHome</span> install];
+  <span class="k">id</span> agency = [<span class="t">JewishAgency</span>
+    <span class="m">proxyFor</span>:zionistOrganization];
+  route(movementMoney,
+        <span class="t">AngloPalestineBank</span>);
+
+  double chance = <span class="n">1.0</span>;
+  <span class="k">for</span> (<span class="t">Channel</span> *c <span class="k">in</span> @[money, land,
+        people, arms, diplomacy,
+        organisation, recognition]) {
+    chance *= [c strength];
+    <span class="c">// cualquier canal en cero: no hay Estado</span>
+  }
+  <span class="t">NSLog</span>(<span class="s">@&quot;State in 1948: %.0f%%&quot;</span>,
+        chance * <span class="n">100</span>);
+  <span class="k">return</span> <span class="n">0</span>;
+}
+
+<span class="c">// Salida según el registro, 26 nov. 2026</span>
+<span class="c">// registro completo ...... 93%</span>
+<span class="c">// sin dinero .............  0%</span>
+<span class="c">// sin grupos armados .....  0%</span>
+<span class="c">// sin los Rothschild ..... 63%</span>
+<span class="c">// sin respaldo británico . 32%</span>
+<span class="c">// sin Estados Unidos ..... 29%</span>
+<span class="c">// sin inmigrantes ........ 17%</span>
+<span class="c">//   (se conserva cada potencia)</span>
+<span class="c">// sin gran potencia ......  1%</span></pre><div class="plain"><h5>En lenguaje sencillo</h5><p>El mapa cuenta lo que un Estado necesitaba y multiplica las partes, de modo que la ausencia de cualquiera de ellas es fatal. Con el registro completo, la probabilidad de un Estado en 1948 es de alrededor del 93 por ciento. Si se quita todo el dinero o todos los grupos armados, es cero; si se quita a la familia Rothschild, cae a alrededor del 63 por ciento; si se quita el respaldo británico o a Estados Unidos, cae a alrededor de un tercio.</p><p>También limita el argumento: sin los inmigrantes, conservando cada potencia, la probabilidad es del 17 por ciento. Las potencias no fundaron el Estado solas; también hizo falta la gente que entró por la puerta que ellas mantuvieron abierta.</p></div><p class="fig-src">Fuentes: [cite:zionism_founding_1897] [cite:balfour_letter] [cite:pp_mandate_text]</p></figure>
+<p>Las pruebas están activas en el <a href="road-network.html">mapa de red</a>, en Pruebas, donde cada una puede ejecutarse y leerse completa.</p>

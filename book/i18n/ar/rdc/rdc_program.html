@@ -1,0 +1,33 @@
+<h2>البرنامج بأكمله</h2>
+<p>عملت التقنيات الخمس في وقت واحد، داخل بنية أكبر واحدة: الدولة تحتاج إلى المال والأرض والناس والسلاح والدبلوماسية والتنظيم والاعتراف، و<a href="road-network.html">خريطة الشبكة</a> تعدّ كلاً منها ضرورياً. وهذا هو الأمر مكتوباً كبرنامج واحد، ومُخرَجه نتائج الخريطة نفسها:</p>
+<figure class="fig-code"><figcaption>الطريق إلى 1948 كبرنامج واحد، مع نتائج خريطة الشبكة</figcaption><div class="cbar"><i></i><i></i><i></i><b>Road1948.m</b></div><pre><span class="k">int</span> main(<span class="k">void</span>) {
+  [<span class="t">MandatePalestine</span> load];
+  [<span class="t">NationalHome</span> install];
+  <span class="k">id</span> agency = [<span class="t">JewishAgency</span>
+    <span class="m">proxyFor</span>:zionistOrganization];
+  route(movementMoney,
+        <span class="t">AngloPalestineBank</span>);
+
+  double chance = <span class="n">1.0</span>;
+  <span class="k">for</span> (<span class="t">Channel</span> *c <span class="k">in</span> @[money, land,
+        people, arms, diplomacy,
+        organisation, recognition]) {
+    chance *= [c strength];
+    <span class="c">// أي قناة عند الصفر: لا دولة</span>
+  }
+  <span class="t">NSLog</span>(<span class="s">@&quot;State in 1948: %.0f%%&quot;</span>,
+        chance * <span class="n">100</span>);
+  <span class="k">return</span> <span class="n">0</span>;
+}
+
+<span class="c">// المُخرَج وفق السجل، 26 نوفمبر 2026</span>
+<span class="c">// السجل كاملاً ............ 93%</span>
+<span class="c">// بلا مال ...............  0%</span>
+<span class="c">// بلا جماعات مسلحة ........  0%</span>
+<span class="c">// بلا آل روتشيلد ......... 63%</span>
+<span class="c">// بلا دعم بريطاني ..... 32%</span>
+<span class="c">// بلا الولايات المتحدة ....... 29%</span>
+<span class="c">// بلا مهاجرين .......... 17%</span>
+<span class="c">//   (مع إبقاء كل القوى)</span>
+<span class="c">// بلا قوة عظمى .........  1%</span></pre><div class="plain"><h5>بلغة بسيطة</h5><p>تُحصي الخريطة ما احتاجت إليه الدولة وتضرب الأجزاء بعضها في بعض، فيكون غياب أي جزء منها قاتلاً. ووفق السجل كاملاً، تبلغ فرصة قيام دولة في 1948 نحو 93 في المئة. انزع المال كله أو الجماعات المسلحة كلها تصبح صفراً؛ وانزع عائلة روتشيلد تهبط إلى نحو 63 في المئة؛ وانزع الدعم البريطاني أو الولايات المتحدة تهبط إلى نحو الثلث.</p><p>وهي تضع حدّاً للحجة أيضاً: من دون المهاجرين، ومع إبقاء كل القوى، تبلغ الفرصة 17 في المئة. لم تؤسّس القوى الدولة وحدها؛ فقد كان الناس الذين عبروا من الباب الذي أبقته مفتوحاً ضروريين أيضاً.</p></div><p class="fig-src">المصادر: [cite:zionism_founding_1897] [cite:balfour_letter] [cite:pp_mandate_text]</p></figure>
+<p>الاختبارات متاحة حيّةً على <a href="road-network.html">خريطة الشبكة</a>، تحت «الاختبارات»، حيث يمكن تشغيل كل منها وقراءته كاملاً.</p>

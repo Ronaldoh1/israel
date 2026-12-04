@@ -1,0 +1,19 @@
+<h2>objc_msgSend: مصرف واحد لمال الحركة</h2>
+<p>في Objective-C تمر كل رسالة بين الكائنات عبر دالة واحدة، هي <code>objc_msgSend</code>. ومن يتحكم في تلك الدالة يتحكم في كل استدعاء.</p>
+<figure class="fig-code"><figcaption>جرى المال عبر مؤسسة واحدة</figcaption><div class="cbar"><i></i><i></i><i></i><b>MovementBank.m</b></div><pre><span class="c">// 1899 الصندوق اليهودي الاستعماري:</span>
+<span class="c">//      مصرف الحركة</span>
+<span class="c">// 1902 ذراعه في فلسطين، لاحقاً</span>
+<span class="c">//      البنك الإنجليزي الفلسطيني</span>
+<span class="k">id</span> objc_msgSend(<span class="k">id</span> bank, <span class="t">SEL</span> op, ...);
+
+<span class="k">for</span> (<span class="t">Transfer</span> *t <span class="k">in</span> movementMoney) {
+  objc_msgSend(<span class="t">AngloPalestineBank</span>,
+    <span class="k">@selector</span>(settle:), t);
+}
+
+<span class="c">// 1933-39 هعفارا: نحو 105 ملايين</span>
+<span class="c">//   مارك ألماني من البضائع الألمانية</span>
+objc_msgSend(<span class="t">AngloPalestineBank</span>,
+  <span class="k">@selector</span>(settle:), haavara);
+
+<span class="c">// 1950-51 أُعيدت تسميته بنك لئومي</span></pre><div class="plain"><h5>بلغة بسيطة</h5><p>أُسّس الصندوق اليهودي الاستعماري (Jewish Colonial Trust) ليكون مصرف الحركة، وصارت شركته في فلسطين البنكَ الإنجليزي الفلسطيني نحو 1930 ثم بنك لئومي في 1950–51. وحمل البنك الإنجليزي الفلسطيني مال الحركة في عهد الانتداب.</p><p>ونقلت اتفاقية النقل (هعفارا) المبرمة في 1933 مع ألمانيا النازية نحو 105 ملايين مارك ألماني من البضائع الألمانية حتى اندلاع الحرب، أي نحو 4 في المئة من كل المال في خريطة الشبكة. وفي الخريطة، يؤدي حذف المال كله إلى عدم قيام دولة؛ وحذف مال آل روتشيلد وحده، وما بناه، يخفض الفرصة في 1948 إلى نحو 79 في المئة؛ وحذف ثروتهم كاملة، أي المال مع ما جلبه من صلات ومكانة، يخفضها إلى نحو 28 في المئة، وفق قراءة موسومة بأنها افتراض.</p></div><p class="fig-src">المصادر: [cite:jewishencyclopedia_colonial_trust] [cite:apc_wiki] [cite:wiki_palestine_pound] [cite:wiki_haavara_agreement] [cite:rs_rd3_frus1939_d828]</p></figure>

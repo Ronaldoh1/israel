@@ -1,0 +1,21 @@
+{
+ "volume": "baseline",
+ "verified": "2026-12-01",
+ "entries": [
+  {
+   "id": "rejected_offers",
+   "stage": "ch01",
+   "topic": "Palestinian acceptances: 1988 two-state turn, 1993 mutual recognition; Israel and the Arab Peace Initiative",
+   "sources": [
+    {"key": "ro_britannica_plo", "url": "https://www.britannica.com/topic/Palestine-Liberation-Organization/Intifada-and-Oslo-peace-process", "label": "Britannica, 'Palestine Liberation Organization: Intifada and Oslo peace process'"},
+    {"key": "ro_jvl_letters", "url": "https://www.jewishvirtuallibrary.org/israel-palestinian-letters-of-mutual-recognition-september-1993", "label": "Jewish Virtual Library, Israel–PLO Letters of Mutual Recognition, 9 September 1993"},
+    {"key": "ro_podeh_api", "url": "https://cris.huji.ac.il/en/publications/israel-and-the-arab-peace-initiative-20022014-a-plausible-missed/", "label": "Elie Podeh, 'Israel and the Arab Peace Initiative, 2002–2014: A Plausible Missed Opportunity', Middle East Journal 68:4 (2014)"}
+   ],
+   "claims": [
+    {"text": "15 November 1988: the PLO proclaimed the State of Palestine, recognized UN Resolutions 242 and 338, tacitly acknowledging Israel's right to exist, and moved to a two-state solution.", "strength": "secondary", "sources": ["ro_britannica_plo"]},
+    {"text": "9 September 1993: Arafat wrote to Rabin that the PLO recognizes the right of the State of Israel to exist in peace and security, accepts 242 and 338 and renounces terrorism; Rabin recognized the PLO as the representative of the Palestinian people.", "strength": "primary-quoted", "sources": ["ro_jvl_letters"]},
+    {"text": "Israeli governments never officially responded to the 2002 Arab Peace Initiative (Podeh 2014).", "strength": "scholarship", "sources": ["ro_podeh_api"]}
+   ]
+  }
+ ]
+}
