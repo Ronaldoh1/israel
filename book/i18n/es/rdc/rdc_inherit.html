@@ -1,0 +1,22 @@
+<h2>Herencia sin sobrescritura: cada línea construida sobre la anterior</h2>
+<p>Una subclase hereda todo de la clase que está por encima de ella. Si no sobrescribe nada, cada límite que fijó la clase padre sigue en pie en el papel y ninguno se aplica; la clase nueva simplemente agrega lo que ella hace.</p>
+<figure class="fig-code"><figcaption>Partición, armisticio y ocupación como una cadena de clases</figcaption><div class="cbar"><i></i><i></i><i></i><b>TheLines.m</b></div><pre><span class="k">@interface</span> <span class="t">FoundingScope</span> : <span class="t">NSObject</span>
+<span class="c">// Balfour, 1917</span>
+- (<span class="k">void</span>)protectRightsOf:
+    (<span class="k">id</span>)existingNonJewishCommunities;
+<span class="k">@end</span>
+
+<span class="c">// 1947: alrededor del 55-56% de la tierra</span>
+<span class="k">@interface</span> <span class="t">Partition181</span>
+  : <span class="t">FoundingScope</span> <span class="k">@end</span>
+<span class="c">// 1949: alrededor del 78%</span>
+<span class="k">@interface</span> <span class="t">Armistice1949</span>
+  : <span class="t">Partition181</span> <span class="k">@end</span>
+<span class="c">// 1967: el resto (Etapa siete)</span>
+<span class="k">@interface</span> <span class="t">Occupation1967</span>
+  : <span class="t">Armistice1949</span> <span class="k">@end</span>
+
+<span class="c">// Ninguna subclase sobrescribe</span>
+<span class="c">// -protectRightsOf:</span>
+<span class="c">// Cada clase hereda la cláusula;</span>
+<span class="c">// ninguna la llama.</span></pre><div class="plain"><h5>En lenguaje sencillo</h5><p>La carta de Balfour prometió que no se haría nada que perjudicara "los derechos civiles y religiosos de las comunidades no judías existentes." La Resolución 181 de 1947 dio al Estado judío propuesto alrededor del 55 al 56 por ciento del territorio, cuando la tierra en propiedad judía era alrededor del 7 por ciento. Para los armisticios de 1949 alrededor del 78 por ciento de la Palestina del Mandato estaba bajo control israelí, y en junio de 1967 Israel tomó el resto.</p><p>Cada línea se construyó sobre la anterior y ninguna fue trazada de nuevo formalmente por quienes tenían la tierra. Aproximadamente de 700,000 a 750,000 palestinos fueron desplazados en la guerra de 1947–49, y la cláusula sobre sus derechos se quedó en la carta fundacional.</p></div><p class="fig-src">Fuentes: [cite:balfour_letter] [cite:britannica_res181] [cite:rs_rd5_yusuf_2002] [cite:morris_1948] [cite:rs_rd6_mfa_armistice_map] [cite:wiki_six_day_war] [cite:wiki_nakba]</p></figure>

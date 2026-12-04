@@ -1,0 +1,32 @@
+<h2>Method swizzling: un hogar que se ejecutó como un Estado</h2>
+<p>El swizzling intercambia el código que está detrás de un método mientras su nombre sigue igual. Cada llamador sigue pidiendo lo mismo y recibe algo distinto, y nada cambia en la superficie.</p>
+<figure class="fig-code"><figcaption>La palabra pública y el programa detrás de ella</figcaption><div class="cbar"><i></i><i></i><i></i><b>NationalHome.m</b></div><pre><span class="k">@implementation</span> <span class="t">NationalHome</span>
+- (<span class="k">void</span>)build {
+  <span class="c">// la palabra publicada: un &quot;hogar&quot;</span>
+  <span class="c">// (Basilea 1897, Balfour 1917)</span>
+}
+- (<span class="k">void</span>)build_state {
+  <span class="c">// el programa de El Estado judío</span>
+  <span class="c">// de Herzl, 1896</span>
+}
+<span class="k">@end</span>
+
+<span class="k">static</span> <span class="k">void</span> install(<span class="k">void</span>) {
+  <span class="t">Method</span> home = class_getInstanceMethod(
+    <span class="t">NationalHome</span>.<span class="k">class</span>,
+    <span class="k">@selector</span>(build));
+  <span class="t">Method</span> state = class_getInstanceMethod(
+    <span class="t">NationalHome</span>.<span class="k">class</span>,
+    <span class="k">@selector</span>(build_state));
+  method_exchangeImplementations(
+    home, state);
+}
+
+<span class="c">// Libro Blanco de 1922: no &quot;tan judía</span>
+<span class="c">//   como Inglaterra es inglesa&quot;</span>
+<span class="c">//   -&gt; la etiqueta se mantiene</span>
+<span class="c">// 1942 Biltmore: &quot;una Mancomunidad</span>
+<span class="c">//   Judía&quot;</span>
+<span class="c">//   -&gt; el programa se muestra</span>
+<span class="c">// 1948 [nationalHome build]</span>
+<span class="c">//   devuelve un Estado</span></pre><div class="plain"><h5>En lenguaje sencillo</h5><p>El folleto de Herzl de 1896 se llamaba El Estado judío (Der Judenstaat) y abogaba por uno. El programa adoptado en Basilea un año después pidió en cambio "un hogar", y la carta de Balfour de 1917 prometió un "hogar nacional". En 1922 el Libro Blanco de Gran Bretaña declaró que Palestina no llegaría a ser "tan judía como Inglaterra es inglesa."</p><p>En mayo de 1942 el Programa Biltmore pidió abiertamente una "Mancomunidad Judía" (Jewish Commonwealth), la primera demanda pública explícita del movimiento de un Estado propio, que se lee mejor como la culminación de la construcción de instituciones que la precedió y no como su comienzo. Seis años después el "hogar" era un Estado.</p><p>El intercambio no fue secreto: el título de Herzl fue público desde el principio. Lo que la técnica nombra es la brecha documentada entre la palabra usada en los compromisos públicos y el programa que esos compromisos llevaban.</p></div><p class="fig-src">Fuentes: [cite:herzl_judenstaat_1896] [cite:zionism_founding_1897] [cite:balfour_letter] [cite:wiki_churchill_wp_1922] [cite:biltmore_wiki] [cite:biltmore_medoff]</p></figure>

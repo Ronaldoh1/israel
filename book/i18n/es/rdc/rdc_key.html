@@ -1,0 +1,17 @@
+<h2>Cómo leer el código</h2>
+<p>Cada sección toma una técnica del entorno de ejecución de Objective-C, la muestra en acción sobre una parte documentada del camino y la traduce de vuelta. Se usan cinco técnicas, una por mecanismo, y la última sección de código las ejecuta juntas como un solo programa.</p>
+<figure class="fig-compare">
+<figcaption>Las cinco técnicas y lo que cada una nombra en el registro</figcaption>
+<table>
+<thead><tr><th>Técnica</th><th>Lo que hace en el software</th><th>Lo que nombra en el camino a 1948</th></tr></thead>
+<tbody>
+<tr><td><code>+load</code></td><td>Se ejecuta mientras el programa se carga, antes de que cualquier parte de su propio código pueda aceptar u objetar</td><td>Compromisos instalados antes de que la gente a la que concernían tuviera voz alguna: Basilea, Balfour, el Mandato</td></tr>
+<tr><td>Method swizzling (intercambio de métodos)</td><td>Conserva el nombre público de un método mientras cambia lo que hace</td><td>Un "hogar" en el lenguaje público, un Estado en el programa</td></tr>
+<tr><td><code>NSProxy</code></td><td>Un objeto que ocupa el lugar de otro y le reenvía cada mensaje</td><td>La Agencia Judía, reconocida por el Mandato, situada entre el gobierno y el movimiento</td></tr>
+<tr><td><code>objc_msgSend</code></td><td>La única función por la que pasa cada mensaje</td><td>Un solo banco que llevaba el dinero del movimiento</td></tr>
+<tr><td>Herencia sin sobrescritura</td><td>Una clase nueva toma todo de la anterior y no cambia nada de lo que recibió</td><td>La partición, las líneas del armisticio y 1967, cada una construida sobre la anterior</td></tr>
+</tbody>
+</table>
+<p class="fig-src">Los nombres de las técnicas son los del entorno de ejecución de Objective-C de Apple. Los mecanismos están documentados en las etapas de este volumen.</p>
+</figure>
+<p>Dos reglas valen en todo momento. La metáfora ilumina y nunca reemplaza: donde el código y el registro difieren, gana el registro. Y el código describe estructuras, no intenciones: una técnica que se ajusta a lo que hizo una institución no dice nada sobre lo que alguien quiso decir en privado.</p>

@@ -1,0 +1,19 @@
+<h2>objc_msgSend: un solo banco para el dinero del movimiento</h2>
+<p>En Objective-C cada mensaje entre objetos pasa por una sola función, <code>objc_msgSend</code>. Quien controla esa función controla cada llamada.</p>
+<figure class="fig-code"><figcaption>El dinero corrió por una sola institución</figcaption><div class="cbar"><i></i><i></i><i></i><b>MovementBank.m</b></div><pre><span class="c">// 1899 el Jewish Colonial Trust:</span>
+<span class="c">//      el banco del movimiento</span>
+<span class="c">// 1902 su rama en Palestina, luego el</span>
+<span class="c">//      Banco Anglo-Palestino</span>
+<span class="k">id</span> objc_msgSend(<span class="k">id</span> bank, <span class="t">SEL</span> op, ...);
+
+<span class="k">for</span> (<span class="t">Transfer</span> *t <span class="k">in</span> movementMoney) {
+  objc_msgSend(<span class="t">AngloPalestineBank</span>,
+    <span class="k">@selector</span>(settle:), t);
+}
+
+<span class="c">// 1933-39 Haavara: unos 105 millones</span>
+<span class="c">//   de Reichsmarks en bienes alemanes</span>
+objc_msgSend(<span class="t">AngloPalestineBank</span>,
+  <span class="k">@selector</span>(settle:), haavara);
+
+<span class="c">// 1950-51 renombrado Bank Leumi</span></pre><div class="plain"><h5>En lenguaje sencillo</h5><p>El Fideicomiso Colonial Judío (Jewish Colonial Trust) se fundó como el banco del movimiento, y su compañía en Palestina se convirtió en el Banco Anglo-Palestino (Anglo-Palestine Bank) alrededor de 1930 y en el Bank Leumi en 1950–51. El Banco Anglo-Palestino llevó el dinero del movimiento bajo el Mandato.</p><p>El acuerdo de transferencia de 1933 con la Alemania nazi, Haavara, movió unos 105 millones de Reichsmarks en bienes alemanes hasta el estallido de la guerra, alrededor del 4 por ciento de todo el dinero del mapa de red. En el mapa, quitar todo el dinero no deja ningún Estado; quitar solo el dinero de los Rothschild, y lo que construyó, reduce la probabilidad en 1948 a alrededor del 79 por ciento; quitar su riqueza entera, el dinero con las conexiones y la posición que trajo, la reduce a alrededor del 28 por ciento, en una lectura marcada como un supuesto.</p></div><p class="fig-src">Fuentes: [cite:jewishencyclopedia_colonial_trust] [cite:apc_wiki] [cite:wiki_palestine_pound] [cite:wiki_haavara_agreement] [cite:rs_rd3_frus1939_d828]</p></figure>

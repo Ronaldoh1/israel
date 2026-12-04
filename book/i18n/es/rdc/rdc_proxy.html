@@ -1,0 +1,27 @@
+<h2>NSProxy: la Agencia en el medio</h2>
+<p>Un <code>NSProxy</code> es un objeto que no es la cosa real. Ocupa el lugar de otro objeto y le reenvía cada mensaje que recibe. Quien le habla al proxy en realidad le está hablando a lo que está detrás de él.</p>
+<figure class="fig-code"><figcaption>Un solo organismo reconocido entre el gobierno del Mandato y el movimiento</figcaption><div class="cbar"><i></i><i></i><i></i><b>JewishAgency.m</b></div><pre><span class="k">@interface</span> <span class="t">JewishAgency</span> : <span class="t">NSProxy</span>
+<span class="c">// la Organización Sionista;</span>
+<span class="c">// la Agencia misma desde 1929</span>
+<span class="k">@property</span> (<span class="k">strong</span>) <span class="k">id</span> target;
+<span class="k">@end</span>
+
+<span class="k">@implementation</span> <span class="t">JewishAgency</span>
+- (<span class="k">void</span>)forwardInvocation:
+    (<span class="t">NSInvocation</span> *)call {
+  [call <span class="m">invokeWithTarget</span>:<span class="k">self</span>.target];
+}
+<span class="k">@end</span>
+
+<span class="c">// La Administración se dirige a ella...</span>
+[mandateGov <span class="m">consult</span>:jewishAgency
+  <span class="m">on</span>:<span class="s">@&quot;the national home&quot;</span>]; <span class="c">// Art. 4</span>
+[mandateGov <span class="m">arrange</span>:jewishAgency
+  <span class="k">for</span>:<span class="s">@&quot;public works&quot;</span>];     <span class="c">// Art. 11</span>
+
+<span class="c">// ...y ella reenvía al movimiento</span>
+<span class="c">// y a la fuerza que comandaba:</span>
+[jewishAgency <span class="m">command</span>:<span class="t">Haganah</span>];
+  <span class="c">// mando paritario desde 1931</span>
+[jewishAgency.chairman declareState];
+  <span class="c">// Ben-Gurión, 14 de mayo de 1948</span></pre><div class="plain"><h5>En lenguaje sencillo</h5><p>El Artículo 4 del Mandato reconoció a "una agencia judía apropiada" como organismo público para asesorar a la Administración y cooperar con ella, y el Artículo 11 permitió a la Administración hacer arreglos con ella para obras públicas. La Organización Sionista cumplió ese papel, y la Agencia Judía propiamente dicha se estableció en 1929.</p><p>La Haganá quedó bajo un mando paritario en 1931. David Ben-Gurión, presidente del Ejecutivo de la Agencia Judía y jefe de facto de la comunidad judía de Palestina, declaró el Estado el 14 de mayo de 1948. El organismo que el Mandato reconoció como su socio se convirtió en el gobierno en espera del Estado.</p><p>No hubo un equivalente árabe. Gran Bretaña ofreció una Agencia Árabe en 1923, con miembros que elegiría su Alto Comisionado, y la oferta fue rechazada en octubre de 1923.</p></div><p class="fig-src">Fuentes: [cite:rs_md_avalon] [cite:wiki_palestine_office] [cite:rs_rd3_ej_haganah] [cite:mexico_arms_1948] [cite:rs_rd5_jvl_declaration] [cite:rs_lc_cojs_arabagency]</p></figure>
