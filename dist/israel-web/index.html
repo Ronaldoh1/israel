@@ -5553,10 +5553,10 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .bk-fig .ed.contested{stroke-dasharray:7 6}
 .bk-fig .ed.financial{stroke:var(--accent)}
 /* writer figures: flow, money, timeline, compare, tree, stats */
-.bk-page figure[class^="fig-"]{margin:1.9em -10px 1.6em;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:16px 16px 12px;font-size:.84em;line-height:1.45;text-align:left;font-family:'Literata',Georgia,serif}
+.bk-page figure[class^="fig-"]{margin:1.9em -10px 1.6em;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:16px 16px 12px;font-size:.84em;line-height:1.45;text-align:start;font-family:'Literata',Georgia,serif}
 .bk-page figure[class^="fig-"] figcaption{font-weight:600;font-size:1.02em;color:var(--ink);margin:0 0 14px;line-height:1.35}
 .bk-page figure[class^="fig-"] figcaption .fnum{color:var(--accent);font-weight:700;margin-right:.35em}
-.bk-page figure[class^="fig-"] p{text-indent:0 !important;text-align:left !important}
+.bk-page figure[class^="fig-"] p{text-indent:0 !important;text-align:start !important}
 .bk-page figure[class^="fig-"] .fig-src{margin:12px 0 0;font-size:.86em;color:var(--muted);font-style:italic;border-top:1px solid var(--rule);padding-top:8px}
 .bk-page figure[class^="fig-"] b{color:var(--fig);font-weight:700}
 .bk-page figure[class^="fig-"] ol,.bk-page figure[class^="fig-"] ul{list-style:none}
@@ -5591,7 +5591,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 /* comparison table */
 .bk-page .fig-compare .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .bk-page .fig-compare table{width:100%;border-collapse:collapse;font-size:.98em;line-height:1.4}
-.bk-page .fig-compare th,.bk-page .fig-compare td{border:0;border-bottom:1px solid var(--rule);padding:8px 8px;vertical-align:top;text-align:left;background:none;color:var(--ink)}
+.bk-page .fig-compare th,.bk-page .fig-compare td{border:0;border-bottom:1px solid var(--rule);padding:8px 8px;vertical-align:top;text-align:start;background:none;color:var(--ink)}
 .bk-page .fig-compare thead th{border-bottom:2px solid var(--fig);color:var(--fig);font-weight:700}
 .bk-page .fig-compare tbody th{font-weight:600;color:var(--muted);width:24%}
 @media (max-width:600px){.bk-page .fig-compare table.stackable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -5656,7 +5656,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .bk-two div+div{border-left:1px solid var(--rule)}
 .bk-two h4{margin:0 0 6px;font-size:.82em;font-variant:small-caps;letter-spacing:.1em;color:var(--muted);font-weight:600}
 .bk-two .bk-told p{font-style:italic}
-.bk-two p{text-indent:0 !important;text-align:left !important}
+.bk-two p{text-indent:0 !important;text-align:start !important}
 @media (max-width:560px){.bk-two{grid-template-columns:1fr}.bk-two div+div{border-left:0;border-top:1px solid var(--rule)}}
 .bk-acts{display:flex;flex-wrap:wrap;gap:8px;margin:1.2em 0 0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 .bk-acts button{font:600 13px/1 inherit;font-family:inherit;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:9px 13px;cursor:pointer}
@@ -5686,7 +5686,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .bk-chs .hint{margin:-4px 0 10px;font:400 13.5px/1.4 system-ui,-apple-system,sans-serif;color:var(--muted)}
 .bk-chs .row .st{display:inline-block;margin-left:6px;font:700 10.5px/1 system-ui,-apple-system,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 .bk-chs .row .st.done{color:var(--muted)}
-.bk-chs-next{display:block;width:100%;margin:0 0 12px;background:var(--ink);color:var(--paper);border:0;border-radius:8px;padding:12px 14px;text-align:left;font:600 15px/1.3 'Literata',Georgia,serif;cursor:pointer}
+.bk-chs-next{display:block;width:100%;margin:0 0 12px;background:var(--ink);color:var(--paper);border:0;border-radius:8px;padding:12px 14px;text-align:start;font:600 15px/1.3 'Literata',Georgia,serif;cursor:pointer}
 .bk-chs-next small{display:block;font:600 11.5px/1.3 system-ui,-apple-system,sans-serif;opacity:.75;letter-spacing:.04em}
 /* chrome */
 .bk-head{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:center;height:52px;padding:env(safe-area-inset-top,0) 64px 0;background:linear-gradient(var(--paper) 70%,transparent);font-size:13px;font-variant:small-caps;letter-spacing:.1em;color:var(--muted);transition:transform .3s,opacity .3s;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -5707,7 +5707,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 @media (min-width:760px){.bk-sheet{left:auto;right:24px;bottom:90px;width:380px;border-radius:14px;border:1px solid var(--rule);max-height:76vh;transform:translateY(16px);opacity:0;transition:transform .25s,opacity .2s,visibility 0s .25s}.bk-sheet.on{opacity:1;transition:transform .25s,opacity .2s}}
 .bk-sheet .grip{width:42px;height:5px;border-radius:3px;background:var(--rule);margin:2px auto 12px}
 .bk-sheet h3{font:700 20px/1.2 'Literata',Georgia,serif;margin:4px 0 12px}
-.bk-sheet .row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--ink);padding:14px 2px;font:500 16px/1.25 inherit;cursor:pointer}
+.bk-sheet .row{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--ink);padding:14px 2px;font:500 16px/1.25 inherit;cursor:pointer}
 .bk-sheet .row:last-child{border-bottom:0}
 .bk-sheet .row i{font-style:normal;width:24px;text-align:center;flex:none}
 .bk-sheet .row small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
@@ -5716,10 +5716,10 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .bk-sheet .seg button{min-width:46px;min-height:40px;border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--ink);font:600 14px/1 inherit;cursor:pointer;padding:0 10px}
 .bk-sheet .seg button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .bk-toc .ch{margin:0 0 6px}
-.bk-toc .ch>button{display:block;width:100%;text-align:left;background:transparent;border:0;color:var(--ink);padding:12px 2px 6px;font:700 17px/1.25 'Literata',Georgia,serif;cursor:pointer}
+.bk-toc .ch>button{display:block;width:100%;text-align:start;background:transparent;border:0;color:var(--ink);padding:12px 2px 6px;font:700 17px/1.25 'Literata',Georgia,serif;cursor:pointer}
 .bk-toc .ch>button small{display:block;font:600 12px/1.3 system-ui,sans-serif;color:var(--accent);font-variant:small-caps;letter-spacing:.08em}
 .bk-toc ol{list-style:none;margin:0 0 8px;padding:0 0 0 2px}
-.bk-toc li button{display:block;width:100%;text-align:left;background:transparent;border:0;border-left:2px solid var(--rule);color:var(--ink);padding:7px 10px;font:400 14.5px/1.35 'Literata',Georgia,serif;cursor:pointer}
+.bk-toc li button{display:block;width:100%;text-align:start;background:transparent;border:0;border-left:2px solid var(--rule);color:var(--ink);padding:7px 10px;font:400 14.5px/1.35 'Literata',Georgia,serif;cursor:pointer}
 .bk-toc li button.cur{border-left-color:var(--accent);color:var(--accent);font-weight:600}
 .bk-toc li button:hover{border-left-color:var(--ink)}
 .bk-note-ta{width:100%;min-height:150px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);padding:12px;font:400 16px/1.5 'Literata',Georgia,serif;resize:vertical}
@@ -5750,17 +5750,17 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .bk-myth .k{display:block;font:700 12.5px/1.2 system-ui,-apple-system,sans-serif;margin-bottom:5px;color:var(--muted)}
 .bk-myth .mr .k{color:var(--ink)}
 .bk-myth .mt p{font-style:italic}
-.bk-myth p{margin:0;text-indent:0 !important;text-align:left !important}
+.bk-myth p{margin:0;text-indent:0 !important;text-align:start !important}
 @media (min-width:760px){.bk-myth .body{display:grid;grid-template-columns:1fr 1.25fr}.bk-myth .mt{border-bottom:0;border-right:1px dashed var(--rule)}}
 /* the lines you've heard */
 .bk-line{border-top:1px solid var(--rule);padding:1.3em 0 1.1em;margin-top:1.1em}
 .bk-line p{text-indent:0 !important}
 .bk-line p+p{margin-top:.6em}
-.bk-line .ln-q{font-size:1.18em;line-height:1.3;font-weight:600;margin:0 0 .45em;text-align:left !important}
+.bk-line .ln-q{font-size:1.18em;line-height:1.3;font-weight:600;margin:0 0 .45em;text-align:start !important}
 .bk-line .ln-q::before{content:'“'}.bk-line .ln-q::after{content:'”'}
 .ln-v{display:inline-block;font:700 12px/1 system-ui,-apple-system,sans-serif;letter-spacing:.03em;padding:6px 10px;border-radius:999px;color:#fff;margin:0 0 .8em;background:#6E6457}
 .ln-f,.ln-o{background:#8A2D1F}.ln-m{background:#B4531F}.ln-h{background:#9A6B14}.ln-t{background:#2F6B45}.ln-d{background:#2F4F86}.ln-u{background:#5C5C66}
-.bk-line .ln-more{font:500 13.5px/1.5 system-ui,-apple-system,sans-serif;margin-top:.8em !important;color:var(--muted);text-align:left !important}
+.bk-line .ln-more{font:500 13.5px/1.5 system-ui,-apple-system,sans-serif;margin-top:.8em !important;color:var(--muted);text-align:start !important}
 .bk-line .ln-more>span:first-child{font-weight:700;color:var(--ink);margin-right:4px}
 .ln-prep{font-style:italic}
 /* the library */
@@ -5822,7 +5822,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .lb-flash{animation:lbFlash 1.6s ease-out 1}
 @keyframes lbFlash{0%{box-shadow:0 0 0 0 rgba(215,38,61,.9)}100%{box-shadow:0 0 0 18px rgba(215,38,61,0)}}
 @media (prefers-reduced-motion:reduce){.lb-flash{animation:none}}
-.lb-cont{display:flex;align-items:center;gap:14px;max-width:640px;margin:0 auto 26px;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card);cursor:pointer;text-align:left;width:100%;color:var(--ink);font-family:inherit}
+.lb-cont{display:flex;align-items:center;gap:14px;max-width:640px;margin:0 auto 26px;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card);cursor:pointer;text-align:start;width:100%;color:var(--ink);font-family:inherit}
 .lb-cont .mini{width:40px;flex:none}
 .lb-cont b{display:block;font-size:16px;line-height:1.3}
 .lb-cont small{display:block;font:600 12px/1.3 system-ui,sans-serif;color:var(--accent);letter-spacing:.04em;margin-bottom:2px}
@@ -5847,7 +5847,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 .lb-metas .meta{cursor:pointer}
 .lb-plank{height:14px;margin:0;border-radius:2px;background:linear-gradient(#9b7a51,#7a5c38 60%,#5f4529);box-shadow:0 8px 14px -6px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25)}
 #bookView[data-theme="night"] .lb-plank{background:linear-gradient(#4a3a28,#382b1d 60%,#2a2016)}
-.lb-book{display:block;width:100%;background:transparent;border:0;padding:0;color:inherit;text-align:left;cursor:pointer;font-family:inherit}
+.lb-book{display:block;width:100%;background:transparent;border:0;padding:0;color:inherit;text-align:start;cursor:pointer;font-family:inherit}
 .lb-book:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
 .lb-metas .meta b{display:block;font-size:15px;line-height:1.25;font-weight:600}
 .lb-metas .meta small{display:block;font:500 12px/1.35 system-ui,sans-serif;color:var(--muted);margin-top:3px}
@@ -5957,7 +5957,7 @@ body.book-open .fab-wrap,body.book-open #sheetToggle,body.book-open #uxToast{dis
 @keyframes mpHalo{0%,100%{opacity:.35;transform:scale(.98)}50%{opacity:.85;transform:scale(1.04)}}
 @keyframes mpIcon{0%,100%{filter:drop-shadow(0 0 6px rgba(232,180,74,.45))}50%{filter:drop-shadow(0 0 16px rgba(255,214,110,.95))}}
 @media (prefers-reduced-motion:reduce){.lb-mapt .cv.mp,.lb-mapt .cv.mp::before,.lb-mapt .cv.mp .vp{animation:none}.lb-mapt .cv.mp{box-shadow:0 0 0 2px rgba(255,214,110,.9),0 0 22px 6px rgba(255,190,70,.5)}}
-.lb-metas .lb-mlink{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.lb-metas .lb-mlink{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:start;cursor:pointer}
 .cv.vd::before{content:'';position:absolute;left:3.2cqw;top:6cqw;bottom:6cqw;width:3cqw;border-radius:1px;background:repeating-linear-gradient(to bottom,rgba(245,216,142,.55) 0 3.2cqw,transparent 3.2cqw 6.4cqw);opacity:.75}
 .cv.vd .vp{display:block;width:44%;aspect-ratio:1;margin:auto 0 6%;flex:none;filter:drop-shadow(0 0 7px rgba(245,216,142,.38));transition:transform .25s}
 .lb-book:hover .cv.vd .vp,.lb-book:focus-visible .cv.vd .vp{transform:scale(1.1)}
@@ -6022,13 +6022,20 @@ body.book-open #libBanner{display:none}
 .cv .maptag b{display:block;font-size:1.7em;line-height:1;margin-bottom:3px}
 .cv .maptag::after{content:'';position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);transform:translateY(-120%);animation:mtShine 3.6s ease-in-out 1.2s 3}
 @keyframes mtShine{0%{transform:translateY(-120%)}45%,100%{transform:translateY(120%)}}
-.lb-metas .lb-map{display:inline-flex;align-items:center;gap:6px;margin-top:7px;padding:6px 11px 6px 9px;border:1px solid #B8432F;border-radius:999px;background:color-mix(in srgb,#B8432F 10%,transparent);color:#B8432F;font:650 12px/1.2 system-ui,sans-serif;cursor:pointer;text-align:left;animation:mapCall 2.4s ease-in-out .8s 4}
+.lb-metas .lb-map{display:inline-flex;align-items:center;gap:6px;margin-top:7px;padding:6px 11px 6px 9px;border:1px solid #B8432F;border-radius:999px;background:color-mix(in srgb,#B8432F 10%,transparent);color:#B8432F;font:650 12px/1.2 system-ui,sans-serif;cursor:pointer;text-align:start;animation:mapCall 2.4s ease-in-out .8s 4}
 #bookView[data-theme="night"] .lb-metas .lb-map{color:#F0A28F;border-color:#F0A28F}
 .lb-pdf{display:inline-flex;align-items:center;margin:7px 0 0 6px;padding:6px 11px;border:1px solid #8A6A22;border-radius:999px;background:color-mix(in srgb,#B8862B 10%,transparent);color:#7A5A12;font:650 12px/1.2 system-ui,sans-serif;text-decoration:none;vertical-align:top}
 .lb-pdf::before{content:"";width:9px;height:11px;margin-right:6px;background:currentColor;clip-path:polygon(35% 0,65% 0,65% 45%,90% 45%,50% 85%,10% 45%,35% 45%);flex:none}
 .lb-metas .lb-pdf:hover{background:color-mix(in srgb,#B8862B 20%,transparent)}
 #bookView[data-theme="night"] .lb-metas .lb-pdf{color:#E3B65A;border-color:#E3B65A}
 .bk-go a.alt{text-decoration:none}
+.bk-dl{display:inline-block;position:relative;vertical-align:top}.bk-dl>summary{list-style:none;cursor:pointer}.bk-dl>summary::-webkit-details-marker{display:none}
+.bk-dl>summary::after{content:" ▾"}.bk-dlm{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.bk-dlm a{display:inline-block;padding:7px 14px;border:1px solid var(--rule,#8A6A22);border-radius:999px;text-decoration:none;color:inherit;font:600 13px/1.2 system-ui,-apple-system,sans-serif;background:color-mix(in srgb,#B8862B 8%,transparent)}
+.lb-pdf-dl .bk-dlm{justify-content:flex-start;margin:4px 0 0 6px}.lb-pdf-dl .bk-dlm a{padding:5px 10px;font-size:12px}
+#bkPage[dir=rtl]{font-family:"Noto Naskh Arabic","Amiri","Geeza Pro","Times New Roman",serif}#bkPage[dir=rtl] .bk-n{margin:0 1px 0 0}
+#bkPage[dir=rtl] .fig-time ol{padding-left:0;padding-right:22px}#bkPage[dir=rtl] .fig-time ol::before{left:auto;right:6px}#bkPage[dir=rtl] .fig-time li::before{left:auto;right:-21px}#bkPage[dir=rtl] .fig-time time{margin:0 0 4px 8px}
+#bkPage .mt-note{font-size:.8em;max-width:30em;margin:1.2em auto 0;opacity:.85}
 .lb-metas .lb-map:hover{background:color-mix(in srgb,#B8432F 18%,transparent)}
 .lb-metas .lb-map:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @keyframes mapCall{0%,100%{box-shadow:0 0 0 0 rgba(184,67,47,.45)}50%{box-shadow:0 0 0 7px rgba(184,67,47,0)}}
@@ -6093,13 +6100,13 @@ body.book-open #libBanner{display:none}
 /* contents with page numbers */
 .bk-cn{list-style:none;margin:0;padding:0}
 .bk-cn > li{margin:0 0 1.15em}
-.bk-cn .r{display:flex;align-items:baseline;gap:6px;width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.bk-cn .r{display:flex;align-items:baseline;gap:6px;width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:start;cursor:pointer}
 .bk-cn .r .t{font-weight:600}
 .bk-cn .cl{display:block;font-variant:small-caps;letter-spacing:.1em;color:var(--accent);font-size:.8em}
 .bk-page .otsc-tw{background:linear-gradient(90deg,var(--card) 30%,transparent) left/40px 100% no-repeat local,linear-gradient(270deg,var(--card) 30%,transparent) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(60,40,10,.22),transparent) left/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(60,40,10,.22),transparent) right/12px 100% no-repeat scroll}
 .bk-cn .r .ld{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
 .bk-cn .r .pg{font-variant-numeric:oldstyle-nums tabular-nums;color:var(--ink)}
-.bk-cn .d{font-size:.86em;line-height:1.5;color:var(--muted);font-style:italic;margin:.25em 0 .4em;text-align:left !important}
+.bk-cn .d{font-size:.86em;line-height:1.5;color:var(--muted);font-style:italic;margin:.25em 0 .4em;text-align:start !important}
 .bk-cn ol{list-style:none;margin:.3em 0 0;padding:0 0 0 1em}
 .bk-cn ol .r{font-size:.86em;padding:2px 0}
 .bk-cn ol .r .t{font-weight:400}
@@ -6169,7 +6176,7 @@ body.book-open #libBanner{display:none}
 .bk-page .fig-code .cbar i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 .bk-page .fig-code .cbar i:nth-child(1){background:#FF5F57}.bk-page .fig-code .cbar i:nth-child(2){background:#FEBC2E}.bk-page .fig-code .cbar i:nth-child(3){background:#28C840}
 .bk-page .fig-code .cbar b{margin-left:6px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bk-page .fig-code pre{margin:0;padding:12px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;font:500 12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:pre;tab-size:4;text-align:left;hyphens:none}
+.bk-page .fig-code pre{margin:0;padding:12px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;font:500 12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:pre;tab-size:4;text-align:start;hyphens:none}
 .bk-page .fig-code pre .k{color:var(--c-plum);font-weight:700}.bk-page .fig-code pre .t{color:var(--c-teal)}.bk-page .fig-code pre .s{color:var(--c-red)}.bk-page .fig-code pre .c{color:var(--c-green);font-style:italic}.bk-page .fig-code pre .m{color:var(--c-navy);font-weight:600}.bk-page .fig-code pre .n{color:var(--c-rust)}
 .bk-page .fig-code .plain{background:color-mix(in srgb,var(--c-navy) 9%,var(--card));border-top:1px solid var(--rule);padding:12px 14px 14px}
 .bk-page .fig-code .plain h5{margin:0 0 6px;font:700 11px/1.3 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--c-navy)}
@@ -6425,7 +6432,7 @@ body.book-open #libBanner{display:none}
     <div class="lt-card" id="ltCard" role="dialog" aria-modal="true" aria-labelledby="ltTitle"><div class="lt-step" id="ltStep"></div><h3 id="ltTitle"></h3><p id="ltBody"></p>
       <div class="lt-btns"><button type="button" class="lt-skip" id="ltSkip">Skip</button><span></span><button type="button" id="ltBack">Back</button><button type="button" class="pri" id="ltNext">Next</button></div></div></div>
 </div>
-<script>__otsFetch("book_data",6)</script>
+<script>__otsFetch("book_data",7)</script>
 <script>
 /* the chart engine (tools/charts.js, inlined by embed_book.py) */
 /* OTSCharts: the chart engine for the Israel Architecture library and its standalone modules.
@@ -6945,12 +6952,13 @@ body.book-open #libBanner{display:none}
     var ep = BOOKS.filter(function(b){ return b.id === 'epstein'; })[0];
     if(ep && ep.ser !== SER_EP){
       BOOKS.splice(BOOKS.indexOf(ep), 1);
-      var n = 0; BOOKS.forEach(function(b){ if(!b.ser) b.vol = ++n; });
+      var n = 0; BOOKS.forEach(function(b){ if(!b.ser && !b.hidden) b.vol = ++n; });
       ep.ser = SER_EP; ep.vol = 1; ep.serCover = 'Epstein Network';
       var at = 0; while(at < BOOKS.length && !BOOKS[at].ser) at++;
       BOOKS.splice(at, 0, ep);
     }
   })();
+  BOOKS.forEach(function(b){ if(b.orig){ var o = BOOKS.filter(function(x){ return x.id === b.orig; })[0]; if(o){ b.vol = o.vol; b.color = b.color || o.color; } } });
   /* cover colours for videos, used in order when a video has no color of its own */
   var VPAL = ['#5A2340','#1F5A4A','#6B4A12','#3A2A6B','#7A2E1E','#1E4A6B'];
   /* videos on the shelf: add one object per video (optional color:'#hex' sets its tile colour). sec is the section it sits in; url opens in a new tab. */
@@ -6962,10 +6970,24 @@ body.book-open #libBanner{display:none}
     {video:true, sec:'epstein', tag:'Esoteric', id:'0bWeENFuR_Q', title:"The Depraved ‘Illuminati Party’ of Madame Rothschild", by:'Esoteric Guardian', url:'https://www.youtube.com/watch?v=0bWeENFuR_Q'},
     {video:true, sec:'epstein', tag:'Esoteric', id:'HsLczJ2Aorc', title:"The Enigma of the All-Seeing Eye – The Great Architect of the Universe and Global Control", by:'Esoteric Guardian', url:'https://www.youtube.com/watch?v=HsLczJ2Aorc'}
   ];
+/* I18N_dec4: translated editions (book/i18n/<lang>) reuse this reader; T() gives the edition's own words for the reader's labels */
+  var I18N = {ar:{"Introduction": "المقدمة", "Continue where you stopped": "تابع من حيث توقفت", "Start from the beginning": "ابدأ من البداية", "Start reading": "ابدأ القراءة", "Contents": "المحتويات", "Swipe or tap the right edge to turn the page.": "اسحب أو اضغط على الحافة لقلب الصفحة.", "Keep scrolling: the whole book runs on, part after part.": "تابع التمرير: الكتاب كله متصل، جزءاً بعد جزء.", "by": "تأليف", "Written and researched by": "كتابة وبحث", "Published by": "الناشر", "Observe The System, with Sophia": "Observe The System، مع صوفيا", "Follow": "تابِع", "This edition": "هذه الطبعة", "Corrections": "التصحيحات", "edition_note": ". تعكس السجل الموثّق كما بُحث حتى ذلك التاريخ، وتُحدَّث كلما وصلت وثائق وتصحيحات جديدة.", "corrections_note": "إن وجدت خطأً فأرسله مع مصدرك إلى @chosen.ron13. يُفحص كل تصحيح مقابل الوثائق؛ وإن ثبت، يُعدَّل النص.", "Page numbers count a printed page of about 300 words, so they are the same on every screen.": "تحتسب أرقام الصفحات صفحة مطبوعة من نحو 300 كلمة، لذا فهي واحدة على كل شاشة.", "How to read this book": "كيف تقرأ هذا الكتاب", "figkey_note": "يحمل كل شكل وسماً ملوّناً يبيّن نوعه، وسطراً بالمصادر تحته.", "Pages": "الصفحات", "sections": "أقسام", "In sum": "خلاصة", "Notes": "الهوامش", "Figure": "الشكل", "Bibliography": "المراجع", "THE CLAIM AND THE RECORD": "الادعاء والسجل", "What you were told": "ما قيل لك", "What the record shows": "ما يُظهره السجل", "What you were told, and what the record shows": "ما قيل لك، وما يُظهره السجل", "Diagram: ": "مخطط (بالإنجليزية): ", "Money: ": "المال (بالإنجليزية): ", "See this in the simulation": "شاهد هذا في المحاكاة (بالإنجليزية)", "Process": "مسار", "Money trail": "مسار المال", "Timeline": "خط زمني", "Comparison": "مقارنة", "Power structure": "بنية السلطة", "Key figures": "أرقام أساسية", "Data": "بيانات", "Map": "خريطة", "System architecture": "بنية النظام", "Code": "شيفرة", "Entity diagram": "مخطط الكيانات", "Network": "شبكة", "How a decision or mechanism moved, step by step.": "كيف تحرّك قرار أو آلية، خطوة خطوة.", "Five steps, one colour each: where the money came from, how it moved, what multiplied it, who gained, and who bore the cost.": "خمس خطوات، لكل منها لون: من أين جاء المال، وكيف تحرّك، وما الذي ضاعفه، ومن ربح، ومن تحمّل الكلفة.", "Dated events in order.": "أحداث مؤرّخة بالترتيب.", "Two or more accounts, documents or periods side by side.": "روايتان أو أكثر، أو وثائق أو فترات، جنباً إلى جنب.", "Who sat above whom.": "من كان فوق من.", "The numbers a section turns on.": "الأرقام التي يقوم عليها القسم.", "Who was connected, and how. Box colours show the kind of party, line colours the kind of tie; dashed means disputed.": "من كان مرتبطاً بمن، وكيف. ألوان المربعات تبيّن نوع الطرف، وألوان الخطوط نوع الصلة؛ والخط المتقطع يعني أنها محل خلاف.", "Download the PDF": "تنزيل ملف PDF", "Download PDF": "تنزيل PDF", "Read in": "اقرأ بـ", "States and politics": "الدول والسياسة", "Money and companies": "المال والشركات", "Armed force and intelligence": "القوة المسلحة والاستخبارات", "Faith, scholarship, press, civic groups": "الدين والعلم والصحافة والجمعيات", "Events and documents": "أحداث ووثائق", "Disputed": "محل خلاف", "Led to": "أدّى إلى", "Political": "سياسية", "Money": "مالية", "Founding": "تأسيسية", "Force": "قوة", "Covert": "سرية", "Other": "أخرى", "machine_note": "ترجمة آلية روجعت مقابل مسرد ثابت للمصطلحات. النص الإنجليزي هو المرجع عند أي اختلاف."}}, LANGN = {"en": "English", "ar": "العربية", "es": "Español"};
+  function T(t){ var d = BOOK && BOOK.lang && I18N[BOOK.lang]; return (d && d[t] != null) ? d[t] : t; }
+  function TE(t){ var d = BOOK && BOOK.lang && I18N[BOOK.lang]; return (d && d[t] != null) ? d[t] : ''; }
+  var AR_ORD = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر'];
+  /* the editions of a volume, original first: [[book index, lang]] */
+  function editions(b){ var o = b.orig ? BOOKS.filter(function(x){ return x.id === b.orig; })[0] : b; if(!o || !o.langs || !o.langs.length) return null;
+    var r = [[BOOKS.indexOf(o), 'en']]; o.langs.forEach(function(l){ BOOKS.forEach(function(x, i){ if(x.orig === o.id && x.lang === l) r.push([i, l]); }); }); return r; }
+  /* download link: a language choice when a volume has translated editions */
+  function dlLink(b, cls, small){ var E = editions(b), lab = small ? T('Download PDF') : T('Download the PDF');
+    if(!E) return '<a class="' + cls + '" href="pdf/' + esc(b.id) + '.pdf" download onclick="event.stopPropagation()">' + lab + '</a>';
+    return '<details class="bk-dl ' + cls + '-dl" onclick="event.stopPropagation()"><summary class="' + cls + '">' + lab + '</summary><span class="bk-dlm">' +
+      E.map(function(e){ return '<a href="pdf/' + esc(BOOKS[e[0]].id) + '.pdf" download lang="' + e[1] + '">' + esc(LANGN[e[1]] || e[1]) + '</a>'; }).join('') + '</span></details>'; }
+  function readOther(b){ var E = editions(b); if(!E) return ''; return E.filter(function(e){ return BOOKS[e[0]] !== b; }).map(function(e){ return '<button class="alt" type="button" data-book="' + e[0] + '" lang="' + e[1] + '">' + (e[1] === 'en' ? 'Read in English' : esc(T('Read in')) + ' ' + esc(LANGN[e[1]] || e[1])) + '</button>'; }).join(''); }
   var CLOTH = ['#5B1F1A','#1E2D4F','#23402F','#6B4A1B','#3A2F4A','#2F3E46','#4A2328','#1F3A3D','#4B3B1E','#2B2F4A'];
-  function SERN(b){ return (b && b.ser) || 'The Israel Architecture'; }
-  function VL(b){ return b && b.cs ? b.kind + ' ' + roman(b.vol) : (b && b.ser ? 'Book ' : 'Volume ') + roman(b.vol); }
-  function VLs(b){ return b && b.cs ? b.kind + ' ' + roman(b.vol) : (b && b.ser ? 'Book ' : 'Vol. ') + roman(b.vol); }
+  function SERN(b){ return (b && b.lang === 'ar') ? 'هندسة إسرائيل' : (b && b.ser) || 'The Israel Architecture'; }
+  function VL(b){ if(b && b.lang === 'ar') return 'المجلد ' + (AR_ORD[b.vol] || b.vol); return b && b.cs ? b.kind + ' ' + roman(b.vol) : (b && b.ser ? 'Book ' : 'Volume ') + roman(b.vol); }
+  function VLs(b){ if(b && b.lang === 'ar') return 'المجلد ' + (AR_ORD[b.vol] || b.vol); return b && b.cs ? b.kind + ' ' + roman(b.vol) : (b && b.ser ? 'Book ' : 'Vol. ') + roman(b.vol); }
   function roman(n){ var r = '', m = [[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]; m.forEach(function(x){ while(n >= x[0]){ r += x[1]; n -= x[0]; } }); return r; }
   /* ---------- cover emblems: one sacred-geometry figure per volume, drawn as inline SVG ---------- */
   var SIG = (function(){
@@ -7085,7 +7107,7 @@ body.book-open #libBanner{display:none}
     P.total = p - 1; return (B._pg = P);
   }
   function chDesc(c){ var t = String(c.intro || '').replace(/\[cite:[^\]]+\]/g, '').replace(/\[scene:[^|\]]+\|([^\]]+)\]/g, '$1').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); if(!t) return ''; var m = t.match(/^(.{60,240}?[.!?])(\s|$)/); return m ? m[1] : t.slice(0, 220).replace(/\s+\S*$/, '') + '…'; }
-  function chN(l){ var W = {one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12}, m = String(l || '').match(/(?:chapter|stage|part)\s+(\w+)/i); if(!m) return null; var n = +m[1] || W[m[1].toLowerCase()]; return n || null; }
+  function chN(l){ var W = {one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12}, m = String(l || '').match(/(?:chapter|stage|part|الفصل)\s+(\w+)/i); if(!m) return null; var n = +m[1] || W[m[1].toLowerCase()]; return n || null; }
   function cloth(k){ return CLOTH[(k + BOOK.vol * 3) % CLOTH.length]; }
   var KN = {'fig-flow':'Process','fig-money':'Money trail','fig-time':'Timeline','fig-compare':'Comparison','fig-tree':'Power structure','fig-stats':'Key figures','fig-dash':'Data','fig-map':'Map','fig-arch':'System architecture','fig-code':'Code','fig-erd':'Entity diagram','bk-fig':'Network'};
   /* network colours: kinds of party, kinds of tie */
@@ -7096,53 +7118,53 @@ body.book-open #libBanner{display:none}
   function ng(e){ return NG[e.ty] || 'event'; }
   function eg(c){ return EG[c.ty] || 'other'; }
   function legend(nodes, edges){
-    var a = (nodes || Object.keys(NGL)).map(function(g){ return '<span class="' + NGL[g][0] + '"><i class="box' + (g === 'disp' ? ' dash' : '') + '"></i><em>' + NGL[g][1] + '</em></span>'; });
-    var b = (edges || Object.keys(EGL)).map(function(g){ return '<span class="' + EGL[g][0] + '"><i' + (g === 'disp' ? ' class="dash"' : '') + '></i><em>' + EGL[g][1] + '</em></span>'; });
+    var a = (nodes || Object.keys(NGL)).map(function(g){ return '<span class="' + NGL[g][0] + '"><i class="box' + (g === 'disp' ? ' dash' : '') + '"></i><em>' + T(NGL[g][1]) + '</em></span>'; });
+    var b = (edges || Object.keys(EGL)).map(function(g){ return '<span class="' + EGL[g][0] + '"><i' + (g === 'disp' ? ' class="dash"' : '') + '></i><em>' + T(EGL[g][1]) + '</em></span>'; });
     return '<div class="bk-key" aria-label="Key">' + a.concat(b).join('') + '</div>';
   }
 
   /* ---------- front matter: title page, credits, contents, how to read the figures ---------- */
   /* where to begin: shown on the title page and under the contents */
-  function firstStop(){ var c0 = BOOK.chapters[0]; return BOOK.intro ? {id:'intro', t:'Introduction'} : {id:'top-' + c0.id, t:c0.label + ': ' + c0.title}; }
+  function firstStop(){ var c0 = BOOK.chapters[0]; return BOOK.intro ? {id:'intro', t:T('Introduction')} : {id:'top-' + c0.id, t:c0.label + ': ' + c0.title}; }
   function savedPos(){ var p = ls('ots_book_pos_' + BOOK.id); return (p && BOOK.chapters[p.ch] && (p.ch > 0 || p.sec)) ? p : null; }
   function startCard(low){
     var f = firstStop(), p = savedPos(), h = '<div class="bk-go"' + (low ? '' : ' id="bk-start"') + '>';
     if(p){ var c = BOOK.chapters[p.ch], sh = p.sec ? (c.sections.filter(function(x){ return x.s === p.sec; })[0] || {}).h : '';
-      h += '<button class="bk-next" type="button" data-resume="1"><small>Continue where you stopped</small>' + esc(c.label) + ': ' + esc(c.title) + (sh ? '<br><span style="font-weight:400;font-size:.8em">' + esc(plain(sh)) + '</span>' : '') + ' ›</button>' +
-        '<button class="alt" type="button" data-go-id="' + f.id + '">Start from the beginning</button>';
-    } else h += '<button class="bk-next" type="button" data-go-id="' + f.id + '"><small>Start reading</small>' + esc(f.t) + ' ›</button>';
-    if(!low) h += '<button class="alt" type="button" data-go-id="contents">Contents</button>' +
-      '<a class="alt bk-pdf" href="pdf/' + esc(BOOK.id) + '.pdf" download>Download the PDF</a>' +
-      '<p class="how">' + (paged() ? 'Swipe or tap the right edge to turn the page.' : 'Keep scrolling: the whole book runs on, part after part.') + '</p>';
+      h += '<button class="bk-next" type="button" data-resume="1"><small>' + T('Continue where you stopped') + '</small>' + esc(c.label) + ': ' + esc(c.title) + (sh ? '<br><span style="font-weight:400;font-size:.8em">' + esc(plain(sh)) + '</span>' : '') + ' ›</button>' +
+        '<button class="alt" type="button" data-go-id="' + f.id + '">' + T('Start from the beginning') + '</button>';
+    } else h += '<button class="bk-next" type="button" data-go-id="' + f.id + '"><small>' + T('Start reading') + '</small>' + esc(f.t) + ' ›</button>';
+    if(!low) h += '<button class="alt" type="button" data-go-id="contents">' + T('Contents') + '</button>' +
+      dlLink(BOOK, 'alt bk-pdf') + readOther(BOOK) +
+      '<p class="how">' + T(paged() ? 'Swipe or tap the right edge to turn the page.' : 'Keep scrolling: the whole book runs on, part after part.') + '</p>';
     return h + '</div>';
   }
   function frontMatter(){
     var au = LIB.author || 'Ron Hernandez', P = paginate(BOOK), h = '';
-    h += '<div class="bk-bt bk-full bk-leaf" id="bk-title">' + cover(BOOK) + '<p class="t1">' + esc(SERN(BOOK)) + ' · ' + VL(BOOK) + '</p><h1>' + esc(BOOK.title) + '</h1><p class="t2">' + esc(BOOK.subtitle) + '</p><p class="by">by <b>' + esc(au) + '</b></p><p class="pub">Observe The System</p></div>' + startCard();
+    h += '<div class="bk-bt bk-full bk-leaf" id="bk-title">' + cover(BOOK) + '<p class="t1">' + esc(SERN(BOOK)) + ' · ' + VL(BOOK) + '</p><h1>' + esc(BOOK.title) + '</h1><p class="t2">' + esc(BOOK.subtitle) + '</p><p class="by">' + T('by') + ' <b>' + esc(au) + '</b></p><p class="pub">Observe The System</p>' + (TE('machine_note') ? '<p class="sm mt-note">' + TE('machine_note') + '</p>' : '') + '</div>' + startCard();
     h += '<section class="bk-fm bk-cred bk-leaf" id="bk-credits" aria-label="Credits">' +
       '<p class="rl">' + esc(SERN(BOOK)) + '</p><p class="nm">' + esc(BOOK.title) + '</p><p>' + VL(BOOK) + (BOOK.span ? ' · ' + esc(BOOK.span) : '') + '</p>' +
-      '<p class="rl">Written and researched by</p><p class="nm">' + esc(au) + '</p>' +
-      '<p class="rl">Published by</p><p>Observe The System, with Sophia</p>' +
-      '<p class="rl">Follow</p><p>TikTok @chosenron13<br>Instagram @chosen.ron13</p>' +
-      '<p class="rl">This edition</p><p class="sm">' + esc(LIB.edition || '') + '. It reflects the documented record as researched to that date, and is updated as new documents and corrections come in.</p>' +
-      '<p class="rl">Corrections</p><p class="sm">If you find an error, send it with your source to @chosen.ron13. Each correction is checked against the documents; if it holds, the text is changed.</p></section>';
-    h += '<section class="bk-fm bk-leaf" id="bk-contents" aria-label="Contents"><h2>Contents</h2><ol class="bk-cn">' +
-      (BOOK.intro ? '<li><button class="r" type="button" data-go-id="intro"><span class="t">Introduction</span><span class="ld"></span><span class="pg">1</span></button></li>' : '') +
+      '<p class="rl">' + T('Written and researched by') + '</p><p class="nm">' + esc(au) + '</p>' +
+      '<p class="rl">' + T('Published by') + '</p><p>' + T('Observe The System, with Sophia') + '</p>' +
+      '<p class="rl">' + T('Follow') + '</p><p>TikTok @chosenron13<br>Instagram @chosen.ron13</p>' +
+      '<p class="rl">' + T('This edition') + '</p><p class="sm">' + esc(LIB.edition || '') + (TE('edition_note') || '. It reflects the documented record as researched to that date, and is updated as new documents and corrections come in.') + (TE('machine_note') ? ' ' + TE('machine_note') : '') + '</p>' +
+      '<p class="rl">' + T('Corrections') + '</p><p class="sm">' + (TE('corrections_note') || 'If you find an error, send it with your source to @chosen.ron13. Each correction is checked against the documents; if it holds, the text is changed.') + '</p></section>';
+    h += '<section class="bk-fm bk-leaf" id="bk-contents" aria-label="Contents"><h2>' + T('Contents') + '</h2><ol class="bk-cn">' +
+      (BOOK.intro ? '<li><button class="r" type="button" data-go-id="intro"><span class="t">' + T('Introduction') + '</span><span class="ld"></span><span class="pg">1</span></button></li>' : '') +
       BOOK.chapters.map(function(c, k){ var d = chDesc(c);
         return '<li><small class="cl">' + esc(c.label) + ' · ' + esc(c.span) + '</small><button class="r" type="button" data-ch="' + k + '"><span class="t">' + esc(c.title) + '</span><span class="ld"></span><span class="pg">' + P.ch[k].start + '</span></button>' + (d ? '<p class="d">' + esc(d) + '</p>' : '') +
           '<ol>' + c.sections.map(function(x){ return '<li><button class="r" type="button" data-go="' + esc(x.s) + '"><span class="t">' + esc(plain(x.h)) + '</span><span class="ld"></span><span class="pg">' + P.sec[x.s].start + '</span></button></li>'; }).join('') + '</ol></li>'; }).join('') +
-      '</ol><p class="d" style="margin-top:1em">Page numbers count a printed page of about 300 words, so they are the same on every screen.</p></section>';
+      '</ol><p class="d" style="margin-top:1em">' + T('Page numbers count a printed page of about 300 words, so they are the same on every screen.') + '</p></section>';
     
     var FK = [['fk-flow','Process','How a decision or mechanism moved, step by step.'],['fk-money','Money trail','Five steps, one colour each: where the money came from, how it moved, what multiplied it, who gained, and who bore the cost.'],['fk-time','Timeline','Dated events in order.'],['fk-compare','Comparison','Two or more accounts, documents or periods side by side.'],['fk-tree','Power structure','Who sat above whom.'],['fk-stats','Key figures','The numbers a section turns on.'],['fk-arch','System architecture','How the technical systems are built and wired: layers of components, with each link marked documented (solid), reported (dashed), possible but not shown connected (dotted), or blocked by law or a court (red, crossed).'],['fk-net','Network','Who was connected, and how. Box colours show the kind of party, line colours the kind of tie; dashed means disputed.']];
-    h += '<section class="bk-fm bk-leaf" id="bk-figkey" aria-label="How to read this book"><h2>How to read this book</h2><p>' + esc(LIB.note || '') + '</p><p>Every figure carries a coloured tag that says what kind of figure it is, and a line of sources underneath. Each network diagram also has a plain-words reading under it: open “Read this diagram in words.”</p><ul class="bk-fkey">' +
-      FK.map(function(x){ return '<li class="' + x[0] + '"><span class="fkind">' + x[1] + '</span><span>' + x[2] + '</span></li>'; }).join('') + '</ul>' + legend(null, null) + '</section>';
+    h += '<section class="bk-fm bk-leaf" id="bk-figkey" aria-label="How to read this book"><h2>' + T('How to read this book') + '</h2>' + (BOOK.lang ? '<p>' + TE('figkey_note') + '</p>' : '<p>' + esc(LIB.note || '') + '</p><p>Every figure carries a coloured tag that says what kind of figure it is, and a line of sources underneath. Each network diagram also has a plain-words reading under it: open “Read this diagram in words.”</p>') + '<ul class="bk-fkey">' +
+      FK.map(function(x){ return '<li class="' + x[0] + '"><span class="fkind">' + T(x[1]) + '</span><span>' + T(x[2]) + '</span></li>'; }).join('') + '</ul>' + legend(null, null) + '</section>';
     return h;
   }
   function chapterCover(c, k){
     var P = paginate(BOOK), n = chN(c.label), d = chDesc(c);
     return '<header class="bk-cc bk-full bk-leaf" id="bk-top-' + esc(c.id) + '" style="--cc:' + cloth(k) + '"><div class="fr"><div class="lab">' + esc(c.label) + '</div>' +
       (n ? '<div class="num" aria-hidden="true">' + roman(n) + '</div>' : '<span class="orn" aria-hidden="true">❦</span>') + '<h1>' + esc(c.title) + '</h1><div class="span">' + esc(c.span) + '</div><span class="orn" aria-hidden="true">❦</span>' +
-      (d ? '<p class="desc">' + esc(d) + '</p>' : '') + '<p class="pp">Pages ' + P.ch[k].start + '–' + P.ch[k].end + ' · ' + c.sections.length + ' sections</p></div></header>';
+      (d ? '<p class="desc">' + esc(d) + '</p>' : '') + '<p class="pp">' + T('Pages') + ' ' + P.ch[k].start + '–' + P.ch[k].end + ' · ' + c.sections.length + ' ' + T('sections') + '</p></div></header>';
   }
 
   /* ---------- rendering ---------- */
@@ -7235,10 +7257,13 @@ body.book-open #libBanner{display:none}
     txt.forEach(function(t){ re.lastIndex = 0; while((m = re.exec(t))){ if(!seen[m[1]] && (CIT[m[1]] || LBL[m[1]])){ seen[m[1]] = 1; keys.push(m[1]); } } });
     if(!keys.length) return '';
     keys.sort(function(a, b){ var x = String(srcLabel(a)).replace(/^[^A-Za-z0-9]+/, '').toLowerCase(), y = String(srcLabel(b)).replace(/^[^A-Za-z0-9]+/, '').toLowerCase(); return x < y ? -1 : x > y ? 1 : 0; });
-    return '<section class="bk-notes bk-bib bk-pgbreak" id="bk-bibliography" aria-label="Bibliography"><h3>Bibliography</h3><p class="sm" style="text-indent:0;margin:0 0 1em">Every source cited in ' + VL(BOOK) + ', ' + keys.length + ' in all, in alphabetical order.</p><ul style="list-style:none;padding-left:0">' +
+    return '<section class="bk-notes bk-bib bk-pgbreak" id="bk-bibliography" aria-label="Bibliography"><h3>' + T('Bibliography') + '</h3><p class="sm" style="text-indent:0;margin:0 0 1em">' + (BOOK.lang === 'ar' ? 'كل مصدر استُشهد به في ' + VL(BOOK) + '، وعددها ' + keys.length + '، مرتّبة أبجدياً (العناوين بلغتها الأصلية).' : 'Every source cited in ' + VL(BOOK) + ', ' + keys.length + ' in all, in alphabetical order.') + '</p><ul style="list-style:none;padding-left:0">' +
       keys.map(function(key){ var u = CIT[key], l = srcLabel(key); return '<li>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(l) + '</a>' : esc(l)) + '</li>'; }).join('') + '</ul></section>';
   }
   function keepCard(k){
+    if(BOOK.lang === 'ar'){ var cA = BOOK.chapters[k], nA = BOOK.chapters[k + 1];
+      if(nA) return '<div class="bk-keep"><p class="lab">نهاية ' + esc(cA.label) + ' · ' + (k + 1) + ' من ' + BOOK.chapters.length + '</p><button class="bk-next" type="button" data-ch="' + (k + 1) + '"><small>تابع إلى ' + esc(nA.label) + '</small>' + esc(nA.title) + ' ‹</button><p class="sub">مصادر هذا الفصل مدرجة أدناه.</p></div>';
+      return '<div class="bk-keep"><p class="lab">أنهيت ' + esc(BOOK.title) + '</p><button class="alt" type="button" data-lib="1">العودة إلى المكتبة</button><p class="sub">مصادر هذا الفصل وقائمة المراجع أدناه.</p></div>'; }
     var c = BOOK.chapters[k], nx = BOOK.chapters[k + 1], nb = BOOKS[curBook + 1], unit = BOOK.unit === 'stages' ? 'stage' : BOOK.unit === 'chapters' ? 'chapter' : 'part';
     if(nb && (nb.ser || '') !== (BOOK.ser || '')) nb = null;
     var n = +(ls('ots_book_keep_n') || 0), cls = n < 2 ? ' pulse' : '';
@@ -7254,7 +7279,7 @@ body.book-open #libBanner{display:none}
     var c = BOOK.chapters[k]; buildCh = k; notesMap = {}; noteList = [];
     var h = '';
     if(k === 0) h += frontMatter() +
-      (BOOK.intro ? '<div class="bk-open" id="bk-intro"><div class="lab">Introduction</div></div><div class="bk-intro">' + prose(BOOK.intro).replace('<p>', '<p class="first bk-drop">') + '</div><div class="bk-fl" aria-hidden="true">❦</div>' : '');
+      (BOOK.intro ? '<div class="bk-open" id="bk-intro"><div class="lab">' + T('Introduction') + '</div></div><div class="bk-intro">' + prose(BOOK.intro).replace('<p>', '<p class="first bk-drop">') + '</div><div class="bk-fl" aria-hidden="true">❦</div>' : '');
     h += chapterCover(c, k);
     if(c.intro) h += '<div class="bk-intro">' + prose(c.intro).replace('<p>', '<p class="first' + (k === 0 && BOOK.intro ? '' : ' bk-drop') + '">') + '</div>';
     var chFig = []; var mp = (window.MAP_CHAPTERS || {})[c.id], db = (window.DASH_CHAPTERS || {})[c.id];
@@ -7263,17 +7288,18 @@ body.book-open #libBanner{display:none}
     if(chFig.length) h += '<div class="bk-acts" style="justify-content:center;margin-top:1.6em">' + chFig.join('') + '</div>';
     c.sections.forEach(function(s, i){
       var sc = scene(s.scene || s.s) || {id:s.s};
-      var myth = (sc.tld && sc.rec && !/^\s*n\/a/i.test(sc.tld)) ? '<aside class="bk-myth" aria-label="What you were told, and what the record shows"><div class="mh">⚑ THE CLAIM AND THE RECORD</div><div class="body"><div class="mt"><span class="k">What you were told</span><p>' + esc(sc.tld) + '</p></div><div class="mr"><span class="k">What the record shows</span><p>' + prose(sc.rec) + '</p></div></div></aside>' : '';
+      var my = BOOK.lang ? (s.myth || {}) : sc;
+      var myth = (my.tld && my.rec && !/^\s*n\/a/i.test(my.tld)) ? '<aside class="bk-myth" aria-label="' + T('What you were told, and what the record shows') + '"><div class="mh">⚑ ' + T('THE CLAIM AND THE RECORD') + '</div><div class="body"><div class="mt"><span class="k">' + T('What you were told') + '</span><p>' + esc(my.tld) + '</p></div><div class="mr"><span class="k">' + T('What the record shows') + '</span><p>' + prose(my.rec) + '</p></div></div></aside>' : '';
       h += '<div class="bk-fl" aria-hidden="true">· · ·</div><section class="bk-sec" id="bk-' + esc(s.s) + '" data-s="' + esc(s.s) + '"><h2>' + esc(plain(s.h)) + '</h2>' + myth + prose(s.html);
-      h += network(sc, (k + 1) + '.' + (i + 1));
+      if(!BOOK.lang) h += network(sc, (k + 1) + '.' + (i + 1));  /* a translated edition leaves out the network diagrams, whose names are in English */
       var acts = [], m2 = (window.MAP_SCENES || {})[s.scene || s.s], d2 = (window.DASH_SCENES || {})[s.scene || s.s];
-      if(m2 && m2 !== mp && window.MAPS && MAPS[m2]) acts.push('<button type="button" data-map="' + m2 + '">Diagram: ' + esc(MAPS[m2].title) + '</button>');
-      if(d2 && d2 !== db && window.DASHBOARDS && DASHBOARDS[d2]) acts.push('<button type="button" data-dash="' + d2 + '">Money: ' + esc(DASHBOARDS[d2].title) + '</button>');
-      if(sceneIdx(s.scene || s.s) >= 0) acts.push('<button type="button" class="sim" data-sim="' + esc(s.scene || s.s) + '">See this in the simulation</button>');
+      if(m2 && m2 !== mp && window.MAPS && MAPS[m2]) acts.push('<button type="button" data-map="' + m2 + '">' + T('Diagram: ') + esc(MAPS[m2].title) + '</button>');
+      if(d2 && d2 !== db && window.DASHBOARDS && DASHBOARDS[d2]) acts.push('<button type="button" data-dash="' + d2 + '">' + T('Money: ') + esc(DASHBOARDS[d2].title) + '</button>');
+      if(sceneIdx(s.scene || s.s) >= 0) acts.push('<button type="button" class="sim" data-sim="' + esc(s.scene || s.s) + '">' + T('See this in the simulation') + '</button>');
       h += '<div class="bk-acts">' + acts.join('') + '</div></section>';
     });
-    if(c.outro) h += '<div class="bk-fl" aria-hidden="true">❦</div><div class="bk-out"><h3>' + esc(c.outroTitle || 'In sum') + '</h3>' + prose(c.outro).replace('<p>', '<p class="first">') + '</div>';
-    h += '<section class="bk-notes bk-pgbreak" aria-label="Notes"><h3>Notes</h3><ol>' + noteList.map(function(key, i){ var u = CIT[key], l = srcLabel(key);
+    if(c.outro) h += '<div class="bk-fl" aria-hidden="true">❦</div><div class="bk-out"><h3>' + esc(c.outroTitle || T('In sum')) + '</h3>' + prose(c.outro).replace('<p>', '<p class="first">') + '</div>';
+    h += '<section class="bk-notes bk-pgbreak" aria-label="Notes"><h3>' + T('Notes') + '</h3><ol>' + noteList.map(function(key, i){ var u = CIT[key], l = srcLabel(key);
       return '<li id="bkn-' + k + '-' + (i + 1) + '">' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(l) + '</a>' : esc(l)) + '</li>'; }).join('') + '</ol></section>';
     return h;
   }
@@ -7282,16 +7308,18 @@ body.book-open #libBanner{display:none}
     BOOK.chapters.forEach(function(c, k){ h += '<div class="bk-chap" id="bk-ch-' + k + '" data-ch="' + k + '">' + chapterHtml(k) + '</div>'; });
     var nx = null, nb = BOOKS[curBook + 1]; if(nb && (nb.ser || '') !== (BOOK.ser || '')) nb = null;
     if(!nx) h += bibliography();
-    if(nb && nb.status === 'ready') h += '<p style="text-align:center;color:var(--muted);margin-top:3em;font-style:italic;text-indent:0">End of ' + VL(BOOK) + '.</p><button class="bk-next" type="button" data-book="' + (curBook + 1) + '"><small>Next: ' + (nb.ser && !BOOK.ser ? esc(nb.ser) + ', ' : '') + VL(nb) + '</small>' + esc(nb.title) + '</button>';
+    if(BOOK.lang === 'ar') h += '<p style="text-align:center;color:var(--muted);margin-top:3em;font-style:italic;text-indent:0">نهاية ' + VL(BOOK) + '.</p><button class="bk-next" type="button" data-lib="1"><small>العودة إلى</small>المكتبة</button>';
+    else if(nb && nb.status === 'ready') h += '<p style="text-align:center;color:var(--muted);margin-top:3em;font-style:italic;text-indent:0">End of ' + VL(BOOK) + '.</p><button class="bk-next" type="button" data-book="' + (curBook + 1) + '"><small>Next: ' + (nb.ser && !BOOK.ser ? esc(nb.ser) + ', ' : '') + VL(nb) + '</small>' + esc(nb.title) + '</button>';
     else h += '<p style="text-align:center;color:var(--muted);margin-top:3em;font-style:italic;text-indent:0">End of ' + VL(BOOK) + '.' + (BOOK.ser ? '' : ' The volumes after it are being written; the simulation carries the full record in the meantime.') + '</p>' +
       '<button class="bk-next" type="button" data-lib="1"><small>Back to</small>The library</button>';
+    page.setAttribute('dir', BOOK.dir || 'ltr'); page.setAttribute('lang', BOOK.lang || 'en');
     page.innerHTML = h;
     fillCharts(page);
     [].forEach.call(page.querySelectorAll('.bk-chap'), function(box){ var k = +box.getAttribute('data-ch'), c = BOOK.chapters[k];
     /* number every figure in reading order; wrap wide tables so they scroll instead of overflowing */
     [].forEach.call(box.querySelectorAll('figure'), function(f, i){
-      var cap = f.querySelector('figcaption'); if(!cap) return; var cn = chN(c.label), lab = 'Figure ' + (cn != null ? cn : (/prelude/i.test(c.label) ? 0 : k + 1)) + '.' + (i + 1) + '.';
-      var kc = Object.keys(KN).filter(function(x){ return f.classList.contains(x); })[0], chip = (f.getAttribute('data-kind') || kc) ? '<span class="fkind">' + esc(f.getAttribute('data-kind') || KN[kc]) + '</span>' : '';
+      var cap = f.querySelector('figcaption'); if(!cap) return; var cn = chN(c.label), lab = T('Figure') + ' ' + (cn != null ? cn : (/prelude/i.test(c.label) ? 0 : k + 1)) + '.' + (i + 1) + '.';
+      var kc = Object.keys(KN).filter(function(x){ return f.classList.contains(x); })[0], chip = (f.getAttribute('data-kind') || kc) ? '<span class="fkind">' + esc(T(f.getAttribute('data-kind') || KN[kc])) + '</span>' : '';
       var fn = cap.querySelector('.fnum'); if(fn){ fn.textContent = lab; if(chip) fn.insertAdjacentHTML('afterend', ' ' + chip); } else cap.insertAdjacentHTML('afterbegin', '<span class="fnum">' + lab + '</span>' + chip); });
     });
     [].forEach.call(page.querySelectorAll('figure.fig-arch'), function(f){ if(f.querySelector('.arch-key')) return; var has = function(s){ return !!f.querySelector(s); }, k = '<em>Documented link</em>' + (has('.lk.rep') ? '<em class="rep">Reported link</em>' : '') + (has('.lk.pos,.nd.pos') ? '<em class="pos">Possible join, not shown connected</em>' : '') + (has('.lk.none') ? '<em class="none">Blocked by law or a court</em>' : '') + (has('.nd.hub') ? '<em class="hub">Hub that other systems feed</em>' : ''); var src = f.querySelector('.fig-src'), d = document.createElement('p'); d.className = 'arch-key'; d.innerHTML = k; if(src) f.insertBefore(d, src); else f.appendChild(d); });
@@ -7515,7 +7543,7 @@ body.book-open #libBanner{display:none}
         var bi = BOOKS.indexOf(b), p = pr[b.id] || 0, cnt = b.status === 'ready' ? (b.total && b.chapters.length < b.total ? (b.chapters.length === 1 ? 'Part 1' : 'Parts 1\u2013' + b.chapters.length) + ' of ' + b.total + ' · in progress' : b.chapters.length + ' ' + (b.unit || 'chapters')) : b.count + ' parts in the simulation';
         if(b.cs) return '<div class="meta soon"><b>' + esc(b.title) + '</b><small>' + esc(b.kind) + (b.span ? ' · ' + esc(b.span) : '') + '</small><div>' + (b.labels || []).map(function(l){ return '<span class="lbl">' + esc(l) + '</span>'; }).join('') + '</div><span class="chip">Coming soon</span></div>';
         if(b.status !== 'ready') return '<div class="meta soon"><b>' + esc(b.title) + '</b><small>Vol. ' + roman(b.vol) + ' · ' + esc(b.span || '') + '</small><span class="chip">In progress</span></div>';
-        return '<div class="meta" data-b="' + bi + '"><b>' + esc(b.title) + '</b><small>' + VLs(b) + ' · ' + esc(b.span || '') + '</small><small>' + esc(cnt) + '</small>' + (MAPS[b.id] ? '<button class="lb-map" type="button" data-epmap="' + b.id + '" aria-label="Explore the ' + esc(MAPS[b.id].n) + '">🏷️ 🕸 Network map</button>' : '') + '<a class="lb-pdf" href="pdf/' + esc(b.id) + '.pdf" download onclick="event.stopPropagation()" aria-label="Download ' + esc(b.title) + ' as a PDF">Download PDF</a>' + (p > 0 ? '<div class="pbar"><i style="width:' + Math.round(p * 100) + '%"></i></div>' : '') + '</div>'; }).join('') + '</div>';
+        return '<div class="meta" data-b="' + bi + '"><b>' + esc(b.title) + '</b><small>' + VLs(b) + ' · ' + esc(b.span || '') + '</small><small>' + esc(cnt) + '</small>' + (MAPS[b.id] ? '<button class="lb-map" type="button" data-epmap="' + b.id + '" aria-label="Explore the ' + esc(MAPS[b.id].n) + '">🏷️ 🕸 Network map</button>' : '') + dlLink(b, 'lb-pdf', true) + (p > 0 ? '<div class="pbar"><i style="width:' + Math.round(p * 100) + '%"></i></div>' : '') + '</div>'; }).join('') + '</div>';
     }
     return h;
   }
@@ -7542,7 +7570,7 @@ body.book-open #libBanner{display:none}
   }
   var SHOW_SOON = 10;  /* unwritten volumes shown on the shelf before "+N more"; search still finds all of them */
   function renderLib(){
-    var q = libQ.trim().toLowerCase(), list = BOOKS.slice();
+    var q = libQ.trim().toLowerCase(), list = BOOKS.filter(function(b){ return !b.hidden; });
     if(q) list = list.filter(function(b){ return q.split(/\s+/).every(function(w){ return libText(b).indexOf(w) >= 0; }); });
     var last = ls('ots_lib_last') || {};
     if(libSort === 'title') list.sort(function(a, b){ return a.title.localeCompare(b.title); });
@@ -7566,7 +7594,7 @@ body.book-open #libBanner{display:none}
         (!q && prep.length > SHOW_SOON ? '<p class="lb-more"><b>+' + (prep.length - SHOW_SOON) + ' more volumes</b> in progress. Search above to find any of them.</p>' : '') + '</section>' : '') +
       (!ready.length && !prep.length && !epShelf.length && !deB.length && !csHtml ? '<p class="lb-empty">No volume matches “' + esc(libQ) + '”.</p>' : '');
     paintStats();
-    $('lbCount').textContent = q ? (list.length + (list.length === 1 ? ' volume' : ' volumes') + ' match') : (function(){ var r = BOOKS.filter(function(b){ return b.status === 'ready'; }).length; return r + ' volumes ready to read · ' + (BOOKS.length - r) + ' in preparation'; })();
+    $('lbCount').textContent = q ? (list.length + (list.length === 1 ? ' volume' : ' volumes') + ' match') : (function(){ var V = BOOKS.filter(function(b){ return !b.hidden; }), r = V.filter(function(b){ return b.status === 'ready'; }).length; return r + ' volumes ready to read · ' + (V.length - r) + ' in preparation'; })();
   }
 
   /* ---------- first-visit banners: a stack of phone-style notifications pinned to the top while the library scrolls; swipe one away or tap × ---------- */

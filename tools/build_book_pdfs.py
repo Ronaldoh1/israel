@@ -104,7 +104,7 @@ PREP_JS = r"""
     const id = b.getAttribute('data-go') ? 'bk-' + b.getAttribute('data-go') : b.getAttribute('data-ch') != null ? 'bk-ch-' + b.getAttribute('data-ch') : b.getAttribute('data-go-id') === 'intro' ? 'bk-intro' : '';
     if (id) a.href = '#' + id; a.innerHTML = b.innerHTML; b.replaceWith(a);
   });
-  pg.querySelectorAll('#bk-contents p.d').forEach(p => { if (/Page numbers count/.test(p.textContent)) p.remove(); });
+  pg.querySelectorAll('#bk-contents p.d').forEach(p => { if (/Page numbers count|تحتسب أرقام الصفحات/.test(p.textContent)) p.remove(); });
   /* links into the simulation are plain words in print */
   pg.querySelectorAll('a.bk-x').forEach(a => { const s = document.createElement('span'); s.textContent = a.textContent; a.replaceWith(s); });
   pg.querySelectorAll('button').forEach(b => { const s = document.createElement('span'); s.innerHTML = b.innerHTML; b.replaceWith(s); });
@@ -157,6 +157,21 @@ def text_hash(b):
 
 def rights_html(b, fp):
     t = esc(b['title'])
+    if b.get('lang') == 'ar':
+        return ('<h2>الحقوق والأذونات</h2>'
+                '<p>© ' + YEAR + ' ' + esc(AUTHOR) + '. جميع الحقوق محفوظة. <i>' + t + '</i> جزء من سلسلة <i>هندسة إسرائيل</i> (The Israel Architecture)، '
+                'ينشرها Observe The System مجاناً عبر مكتبة الحقيقة ✨.</p>'
+                '<p><b>هذه الطبعة العربية ترجمة آلية</b> روجعت مقابل مسرد ثابت للمصطلحات. النص الإنجليزي هو المرجع عند أي اختلاف، وهو متاح في ' + SITE + '. '
+                'عناوين المصادر في الهوامش وقائمة المراجع بلغتها الأصلية.</p>'
+                '<p><b>يجوز لك</b> قراءة ملف PDF هذا وطباعته ومشاركته كاملاً ودون تعديل؛ واقتباس مقاطع قصيرة مع نسبتها إلى '
+                + esc(AUTHOR) + ' ورابط إلى ' + SITE + '؛ والربط بأي جزء من الكتاب.</p>'
+                '<p><b>لا يجوز لك</b>، دون إذن كتابي، إعادة نشر الكتاب أو أجزاء كبيرة منه باسم آخر، أو بيعه، أو تعديله، أو تقديم بحثه أو بنيته أو أشكاله أو مخططاته على أنها من عملك. '
+                'المصادر التي يستشهد بها ملك لمؤلفيها ومتاحة للجميع؛ أما المحمي هنا فهو كتابة هذا الكتاب واختياره وترتيبه وأشكاله.</p>'
+                '<p><b>للاستشهاد بهذا الكتاب:</b> ' + esc(AUTHOR) + '، <i>' + t + '</i>، هندسة إسرائيل، ' + VL(b) + ' (Observe The System، '
+                + esc(EDITION) + '، الطبعة العربية)، ' + SITE + '.</p>'
+                '<p><b>الأذونات والتصحيحات:</b> TikTok @chosenron13 · Instagram @chosen.ron13 · ' + SITE + '</p>'
+                '<p><b>هذه الطبعة:</b> ' + esc(EDITION) + '. بصمة نصّها (SHA-256)، مدرجة مع التاريخ في ' + SITE + '/pdf/manifest.json:</p>'
+                '<p class="fp" dir="ltr">' + fp + '</p>')
     return ('<h2>Rights and permissions</h2>'
             '<p>© ' + YEAR + ' ' + esc(AUTHOR) + '. All rights reserved. <i>' + t + '</i> is part of <i>The Israel Architecture</i>, '
             'published free by Observe The System through the Library of Truth ✨.</p>'
@@ -174,6 +189,7 @@ def rights_html(b, fp):
 def VL(b):
     v = b.get('vol')
     if not v: return 'a volume of the library'
+    if b.get('lang') == 'ar': return 'المجلد ' + ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس'][int(v)] if int(v) <= 5 else 'المجلد ' + str(v)
     n = int(v); vals = [(1000,'M'),(900,'CM'),(500,'D'),(400,'CD'),(100,'C'),(90,'XC'),(50,'L'),(40,'XL'),(10,'X'),(9,'IX'),(5,'V'),(4,'IV'),(1,'I')]
     r = ''
     for a, s in vals:
@@ -181,6 +197,9 @@ def VL(b):
     return ('Volume ' + r) if not b.get('ser') else (esc(b['ser']) + ', Volume ' + r)
 
 def footer(b):
+    if b.get('lang') == 'ar':
+        return ('<div dir="rtl" style="width:100%;font-family:\'DejaVu Sans\',Arial,sans-serif;font-size:7.5pt;color:#5F5A52;padding:0 0.9in;display:flex;justify-content:space-between">'
+                '<span>' + esc(b['title']) + ' · ' + esc(AUTHOR) + ' · ' + SITE + '</span><span dir="ltr"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>')
     return ('<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:7.5pt;color:#5F5A52;padding:0 0.9in;display:flex;justify-content:space-between">'
             '<span>' + esc(b['title']) + ' · ' + esc(AUTHOR) + ' · ' + SITE + '</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>')
 
