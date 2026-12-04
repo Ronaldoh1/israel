@@ -86,3 +86,27 @@ Register: Modern Standard Arabic (الفصحى المعاصرة), clear and plai
 | What is still argued | ما زال موضع خلاف |
 
 Site and handles stay in Latin script: www.1948scam.com, TikTok @chosenron13, Instagram @chosen.ron13.
+
+## Volume II, "The Road to 1948" (الطريق إلى 1948)
+| English | Arabic |
+|---|---|
+| The Road to 1948 (Volume II title) | الطريق إلى 1948 |
+| The Stages That Built a State | المراحل التي بنت دولة |
+| Stage One … Stage Seven / Prelude / Appendix | المرحلة الأولى … المرحلة السابعة / تمهيد / ملحق |
+| Conceive / Secure / Build / Pivot to America / Execute / Consolidate and Account | التصوّر / التأمين / البناء / التحوّل إلى أمريكا / التنفيذ / التثبيت والحساب |
+| the standing reading / the record reading (map tests) | القراءة القائمة على المكانة / القراءة القائمة على السجل |
+| on time / ever (test results) | في موعده / في أي وقت |
+| money alone | المال وحده |
+| Keren Hayesod | كيرين هايسود (صندوق التأسيس) |
+| Jewish Colonization Association (JCA) / PICA | جمعية الاستعمار اليهودي (JCA) / بيكا (PICA) |
+| Uganda Scheme | مشروع أوغندا |
+| Peel Commission | لجنة بيل |
+| UNSCOP | لجنة الأمم المتحدة الخاصة بفلسطين (UNSCOP) |
+| Deir Yassin | دير ياسين |
+| Plan Dalet | الخطة دالت |
+| Biltmore Program | برنامج بلتيمور |
+| Transfer Agreement (Haavara) | اتفاقية النقل (هعفارا) |
+| Sykes–Picot | سايكس–بيكو |
+| McMahon–Hussein correspondence | مراسلات الحسين–مكماهون |
+
+Code: text inside `<pre>` and `<code>` is program code. Leave it exactly as is (you may translate only `//` and `/* */` comments inside it). Such files may fail the "too little Arabic" check; say so in your reply instead of translating code.

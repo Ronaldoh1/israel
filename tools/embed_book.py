@@ -237,49 +237,59 @@ for c in CH:
 books += sorted(SERIES, key=lambda b: b['vol'])
 
 # ---- Translated editions (book/i18n/<lang>/): hidden from the shelf, opened from the language choice on a volume's downloads ----
-def translated(src, lang, folder):
+def translated(src, lang, cfg):
+    """cfg: 'meta' (file), 'myth' (file), 'svgs' (English SVGs file), 'svgmap' (optional file of en->tr strings),
+    'sec'(chapter id) -> folder of its sections, 'intro'(chapter id, index) -> path, 'outro'(chapter id, index, last) -> path, 'book_intro' path.
+    Paths are relative to book/i18n/<lang>/ and have no .html."""
     D = os.path.join(ROOT, 'book', 'i18n', lang)
-    if not os.path.isdir(os.path.join(D, folder)): return None
-    meta = json.load(open(os.path.join(D, 'meta.json'), encoding='utf-8'))
-    myth = json.load(open(os.path.join(D, 'myth_%s.json' % lang), encoding='utf-8')) if os.path.exists(os.path.join(D, 'myth_%s.json' % lang)) else {}
-    svgs = json.load(open(os.path.join(D, 'svgs_en.json'), encoding='utf-8')) if os.path.exists(os.path.join(D, 'svgs_en.json')) else {}
-    tw = sorted(meta.get('svg', {}).items(), key=lambda kv: -len(kv[0]))
+    J = lambda f: json.load(open(os.path.join(D, f), encoding='utf-8')) if f and os.path.exists(os.path.join(D, f)) else {}
+    meta, myth, svgs = J(cfg['meta']), J(cfg['myth']), J(cfg['svgs'])
+    smap = dict(meta.get('svg', {})); smap.update(J(cfg.get('svgmap')))
+    tw = sorted(smap.items(), key=lambda kv: -len(kv[0]))
     def svg(key):
         t = svgs.get(key, '')
         for en, tr in tw:
-            for q in ('>', '"'):  # text nodes and aria-label/title attributes
-                t = t.replace(q + en + ('<' if q == '>' else '"'), q + tr + ('<' if q == '>' else '"'))
+            e = re.escape(en)
+            t = re.sub(r'>(\s*)' + e + r'(\s*)<', lambda m: '>' + m.group(1) + tr + m.group(2) + '<', t)
+            t = re.sub(r'((?:aria-label|title)=")' + e + '"', lambda m: m.group(1) + tr + '"', t)
         return t
     ids = {x['s'] for c in src['chapters'] for x in c['sections']}
     pre = lang + '__'
     def fix(h):
-        h = re.sub(r'<!--SVG:([A-Za-z0-9_]+)-->', lambda m: svg(m.group(1)), h)
+        h = re.sub(r'<!--SVG:([A-Za-z0-9_]+)-->', lambda m: svg(m.group(1)), h or '')
         return re.sub(r'\[scene:([^|\]]+)', lambda m: '[scene:' + (pre + m.group(1) if m.group(1) in ids else m.group(1)), h)
-    def rd(name):
-        return read(os.path.join(D, folder, name + '.html'))
-    missing = [x['s'] for c in src['chapters'] for x in c['sections'] if not rd(x['s'])]
+    def rd(rel):
+        return read(os.path.join(D, rel + '.html')) if rel else ''
+    missing = [x['s'] for c in src['chapters'] for x in c['sections'] if not rd(cfg['sec'](c['id']) + '/' + x['s'])]
     if missing:
         print('  %s edition of %s incomplete, %d sections missing (first: %s); not built' % (lang, src['id'], len(missing), missing[0])); return None
-    chs = []
+    chs = []; MC = meta.get('chapters', {}); n = len(src['chapters'])
     for k, c in enumerate(src['chapters']):
         secs = []
         for x in c['sections']:
-            t = rd(x['s']); m = re.match(r'\s*<h2>(.*?)</h2>\s*', t, re.S)
+            t = rd(cfg['sec'](c['id']) + '/' + x['s']); m = re.match(r'\s*<h2>(.*?)</h2>\s*', t, re.S)
             y = {'s': pre + x['s'], 'scene': x.get('scene') or x['s'], 'h': re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else x['h'], 'html': fix(t[m.end():] if m else t)}
             if x['s'] in myth: y['myth'] = {'tld': myth[x['s']]['tld'], 'rec': fix(myth[x['s']]['rec'])}
             secs.append(y)
-        chs.append({'id': pre + c['id'], 'label': 'الفصل %d' % (k + 1), 'title': meta['chapters'].get(c['id'], c['title']), 'span': '',
-                    'intro': fix(rd('_intro_' + c['id']) or ''), 'outro': '', 'sections': secs})
-    chs[-1]['outro'] = fix(rd('_outro')); chs[-1]['outroTitle'] = meta['book'].get('outroTitle', '')
+        mc = MC.get(c['id'], {}); mc = {'title': mc} if isinstance(mc, str) else mc
+        ch = {'id': pre + c['id'], 'label': mc.get('label') or 'الفصل %d' % (k + 1), 'title': mc.get('title', c['title']), 'span': mc.get('span', c.get('span', '')),
+              'intro': fix(rd(cfg['intro'](c['id'], k))), 'outro': fix(rd(cfg['outro'](c['id'], k, k == n - 1))), 'sections': secs}
+        if ch['outro']: ch['outroTitle'] = mc.get('outroTitle') or (meta['book'].get('outroTitle', '') if k == n - 1 else '')
+        chs.append(ch)
     b = dict(src); b.update({'id': src['id'] + '-' + lang, 'lang': lang, 'dir': 'rtl' if lang == 'ar' else 'ltr', 'hidden': True, 'orig': src['id'],
               'title': meta['book']['title'], 'subtitle': meta['book']['subtitle'], 'span': meta['book']['span'],
-              'intro': fix(rd('_intro')), 'chapters': chs, 'first': pre + src['chapters'][0]['sections'][0]['s']})
+              'intro': fix(rd(cfg['book_intro'])), 'chapters': chs, 'first': pre + src['chapters'][0]['sections'][0]['s']})
     return b
 TRANS = {}
+CFG = {('baseline', 'ar'): {'meta': 'meta.json', 'myth': 'myth_ar.json', 'svgs': 'svgs_en.json', 'sec': lambda c: 'ch01',
+                            'intro': lambda c, k: 'ch01/_intro_' + c, 'outro': lambda c, k, last: 'ch01/_outro' if last else '', 'book_intro': 'ch01/_intro'},
+       ('road1948', 'ar'): {'meta': 'meta_road.json', 'myth': 'myth_road_ar.json', 'svgs': 'svgs_road_en.json', 'svgmap': 'svg_road_ar.json', 'sec': lambda c: c,
+                            'intro': lambda c, k: c + '/_intro', 'outro': lambda c, k, last: c + '/_outro', 'book_intro': '_book/rd_intro'}}
 for b0 in list(books):
-    if b0['id'] == 'baseline':
-        tb = translated(b0, 'ar', 'ch01')
-        if tb: books.append(tb); TRANS.setdefault('baseline', []).append('ar'); print('  Arabic edition of The Baseline: %d chapters, %d sections' % (len(tb['chapters']), sum(len(c['sections']) for c in tb['chapters'])))
+    for (bid, lg), cfg in CFG.items():
+        if b0['id'] != bid: continue
+        tb = translated(b0, lg, cfg)
+        if tb: books.append(tb); TRANS.setdefault(bid, []).append(lg); print('  %s edition of %s: %d chapters, %d sections' % (lg, b0['title'], len(tb['chapters']), sum(len(c['sections']) for c in tb['chapters'])))
 for b0 in books:
     if TRANS.get(b0['id']): b0['langs'] = TRANS[b0['id']]
 import datetime

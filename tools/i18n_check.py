@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Check a translated section against its English source: same tag sequence, same [cite:] markers,
 same [scene:id] targets, same SVG placeholders, and Arabic text present.
-Usage: python3 tools/i18n_check.py ar file.html [file2.html ...]   (files under book/i18n/<lang>/ch01)"""
+Usage: python3 tools/i18n_check.py ar file.html [file2.html ...]   (Volume I: files under book/i18n/<lang>/ch01)
+       python3 tools/i18n_check.py ar rd1/rd1_x.html ...           (Volume II: book/i18n/<lang>/<stage>/, source in src_road/)"""
 import sys,re,os
 lang=sys.argv[1]; bad=0
 for f in sys.argv[2:]:
-    f=os.path.basename(f)
-    src=open(f'book/i18n/{lang}/src/{f}').read()
-    p=f'book/i18n/{lang}/ch01/{f}'
+    f=f.split(f'book/i18n/{lang}/')[-1]
+    if '/' in f and not f.startswith('ch01/'):
+        src=open(f'book/i18n/{lang}/src_road/{f}').read(); p=f'book/i18n/{lang}/{f}'
+    else:
+        f=os.path.basename(f); src=open(f'book/i18n/{lang}/src/{f}').read(); p=f'book/i18n/{lang}/ch01/{f}'
     if not os.path.exists(p): print('MISSING',f); bad+=1; continue
     out=open(p).read()
     tags=lambda s:[re.sub(r'\s+(alt|title|aria-label)="[^"]*"','',t) for t in re.findall(r'<[^>]+>',s)]
