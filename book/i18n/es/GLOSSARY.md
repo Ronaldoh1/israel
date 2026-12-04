@@ -7,7 +7,7 @@ Register: Latin American Spanish (español latinoamericano neutro), clear and pl
 2. Keep every `[cite:key]` marker exactly as is, in the same position relative to the sentence it supports.
 3. `[scene:id|link text]`: keep `scene:id` exactly; translate only the link text after `|`. `[scene:id]` with no text: keep as is.
 4. Keep `<!--SVG:...-->` placeholders exactly where they are.
-5. Numbers: Latin American style with a comma for thousands and a point for decimals, exactly as in the English (75,000; 1.5). Percent: "28 por ciento" in prose, "28%" in tables. Dates: "9 de abril de 1948", "noviembre de 1917". Centuries: "el siglo XIX". Money stays in its currency: "$60 millones", "£1 millón".
+5. Numbers: Latin American style with a comma for thousands and a point for decimals, exactly as in the English (75,000; 1.5). Percent: "28 por ciento" in prose, "28%" in tables. Dates: "9 de abril de 1948", "noviembre de 1917". Centuries: "el siglo XIX". Money stays in its currency: "$60 millones", "£1 millón". An English "billion" is a thousand million: "$3.8 billion" → "$3,800 millones" (never "billones").
 6. Quotations: Spanish uses « » or " "; use quotation marks “ ” as in the English. Translate the meaning; if a quoted phrase is a famous English/Hebrew/German title, give the Spanish and keep the original in parentheses the first time in that file, e.g. *El Estado judío* (Der Judenstaat).
 7. Book, newspaper and law titles: use the established Spanish title if one exists, otherwise translate, original in parentheses at first mention in each file.
 8. People's names: keep the standard Spanish spellings (Teodoro Herzl → Theodor Herzl stays Theodor Herzl; Arabic names in their usual Latin forms: Yusuf Diya al-Khalidi, Izz ad-Din al-Qassam, Hajj Amin al-Husseini).
@@ -68,6 +68,10 @@ Register: Latin American Spanish (español latinoamericano neutro), clear and pl
 | Uganda Scheme / Peel Commission / UNSCOP | el Plan Uganda / la Comisión Peel / la UNSCOP |
 | Plan Dalet / Biltmore Program / Transfer Agreement (Haavara) | el Plan Dalet / el Programa Biltmore / el Acuerdo de Transferencia (Haavara) |
 | Sykes–Picot / McMahon–Hussein correspondence | Sykes-Picot / la correspondencia Husayn-McMahon |
+| Lovers of Zion / Hovevei Zion | los Amantes de Sion (Hovevei Zion) |
+| Pale of Settlement | la Zona de Asentamiento |
+| Alliance Israélite Universelle | la Alianza Israelita Universal (Alliance Israélite Universelle) |
+| other volumes of the library (e.g. The Hamas Architecture) | Spanish title with the English in parentheses: *La arquitectura de Hamás* (The Hamas Architecture) |
 | Stage One … Stage Seven / Prelude / Appendix | Etapa uno … Etapa siete / Preludio / Apéndice |
 | Conceive / Secure / Build / Pivot to America / Execute / Consolidate and Account | Concebir / Asegurar / Construir / El giro hacia Estados Unidos / Ejecutar / Consolidar y rendir cuentas |
 | the standing reading / the record reading | la lectura por posición / la lectura por registro |
